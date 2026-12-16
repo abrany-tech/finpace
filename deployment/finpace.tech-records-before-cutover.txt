@@ -1,9 +1,10 @@
-; finpace.tech public DNS snapshot, 16 December 2026.
-; This is a verified starting set, not a complete Wix zone export.
-; Compare against Wix's DNS records before changing nameservers.
+; finpace.tech DNS records before the hosting cutover, 16 December 2026.
+; Compared with the complete Wix DNS settings: all 10 service records match.
+; Recheck against the provider if restoring this snapshot on a later date.
 ; Import initially with A/CNAME records set to DNS only.
 ; Keep the Wix web records until the Cloudflare preview is verified.
-; Existing delegation: ns6.wixdns.net and ns7.wixdns.net.
+; Former delegation: ns6.wixdns.net and ns7.wixdns.net.
+; Registry now delegates to monika.ns.cloudflare.com and syeef.ns.cloudflare.com.
 ; Do not import Wix apex NS records into the Cloudflare zone.
 $ORIGIN finpace.tech.
 $TTL 3600

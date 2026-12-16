@@ -6,20 +6,20 @@ Updated 16 December 2026.
 - Preview: https://finpace.poul-shumskiy.workers.dev/
 - GitHub repository: https://github.com/abrany-tech/finpace (production branch `main`).
 - The `finpace.tech` DNS zone has been created on the Free plan.
-- Ten known Wix DNS records have been imported. All imported A/CNAME records were set to DNS only while Wix remains the origin; iCloud MX/TXT records are retained.
+- All ten service records in Wix's complete DNS settings have been compared with Cloudflare and match: three apex A records, three CNAMEs (www, Mintlify docs and iCloud DKIM), two iCloud MX records and two TXT records. Wix lists no SRV records. Imported A/CNAME records remain DNS only while Wix is the origin.
 - Assigned Cloudflare nameservers: `monika.ns.cloudflare.com` and `syeef.ns.cloudflare.com`.
-- Existing public nameservers at setup: `ns6.wixdns.net` and `ns7.wixdns.net`.
+- The user saved the Namecheap nameserver change. The .tech registry RDAP now publishes `monika.ns.cloudflare.com` and `syeef.ns.cloudflare.com`, with no DNSSEC delegation. Cloudflare activation was still pending at the latest dashboard check.
+- Former Wix nameservers: `ns6.wixdns.net` and `ns7.wixdns.net`.
 - The `Finpace root to www` 301 redirect rule is saved and enabled, preserving paths and query strings. It takes effect when Cloudflare handles the domain traffic.
 - The preview homepage, blog and corrected self-hosted whitepaper link were checked in Chrome.
-- The contact-form delivery test timed out without a provider response; email delivery is not yet verified.
+- The contact-form delivery test timed out without a provider response; email delivery is not yet verified. The user confirmed that no FormSubmit activation email reached `missioncontrol@finpace.tech`, including Junk. Retest after the custom domain is connected.
 
 Still to complete:
 
-1. Compare Cloudflare's imported records with the full Wix DNS record list, including any uncommon subdomains.
-2. Change the nameservers at Namecheap and wait for Cloudflare activation.
-3. Replace only the Wix web records with the Worker's custom domains, switch the deploy command to the production config and verify the prepared root-to-www redirect.
-4. Activate FormSubmit for `missioncontrol@finpace.tech` if required and verify inbox delivery.
-5. Recheck the live domain, email and Mintlify docs before stopping Wix hosting.
+1. Wait for Cloudflare to mark the DNS zone Active; a nameserver check has been requested.
+2. Replace only the Wix web records with the Worker's custom domains, switch the deploy command to the production config and verify the prepared root-to-www redirect.
+3. Retest FormSubmit from the custom domain, activate it if requested and verify inbox delivery.
+4. Recheck the live domain, email and Mintlify docs before stopping Wix hosting.
 
 The exported footer contains a disabled newsletter signup. It needs a mailing-list provider connection if newsletter subscriptions are required; the contact-form integration is separate.
 
