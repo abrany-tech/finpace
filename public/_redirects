@@ -2,3 +2,7 @@
 /pages-sitemap.xml /sitemap-0.xml 301
 /blog-posts-sitemap.xml /sitemap-0.xml 301
 /blog-categories-sitemap.xml /sitemap-0.xml 301
+
+# Keep previously shared Wix download URLs working after the domain cutover.
+/_files/ugd/89a094_c50e31e3b10642939ec00f81d0726ab9.pdf /media/efa1a312948c-89a094_c50e31e3b10642939ec00f81d0726ab9.pdf 301
+/_files/ugd/89a094_b474364ae9284c5fa0bd83e49cb83b8b.pdf /media/f0bb8df31cd1-89a094_b474364ae9284c5fa0bd83e49cb83b8b.pdf 301

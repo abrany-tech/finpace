@@ -2,6 +2,8 @@
 
 Prepared on 16 December 2026 for `abrany-tech/finpace` and `finpace.tech`.
 
+See [deployment/STATUS.md](deployment/STATUS.md) for completed setup, the actual preview URL, assigned nameservers and remaining steps.
+
 This repository contains the website. Namecheap can remain the registrar. Cloudflare will provide DNS and website hosting; iCloud will continue to receive email; `docs.finpace.tech` will continue to use Mintlify.
 
 ## 1. What is prepared
