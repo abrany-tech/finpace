@@ -18,8 +18,14 @@ import BaseLayout from '@/layouts/BaseLayout.astro';
     <div class="mx-auto max-w-3xl px-6 py-24 md:py-32" data-ps="src/pages/contact.astro:lx8n1o">
       <h2 class="text-h2 font-bold tracking-tight" data-ps="src/pages/contact.astro:j8hhta">How can we help?</h2>
 
-      <form id="contact-form" class="mt-14 space-y-10" aria-label="Contact Form">
-        <input type="hidden" name="_formId" value="contact" />
+      <form id="contact-form" action="https://formsubmit.co/missioncontrol@finpace.tech" method="POST" class="mt-14 space-y-10" aria-label="Contact Form">
+        <input type="hidden" name="_subject" value="New Finpace website enquiry" />
+        <input type="hidden" name="_template" value="table" />
+        <input type="hidden" name="_url" value="https://www.finpace.tech/contact" />
+        <div hidden aria-hidden="true">
+          <label for="contact-website">Leave this field empty</label>
+          <input id="contact-website" type="text" name="_honey" tabindex="-1" autocomplete="off" />
+        </div>
 
         <div class="grid gap-10 md:grid-cols-2 md:gap-12" data-ps="src/pages/contact.astro:lx8n1n">
           <div data-ps="src/pages/contact.astro:lx8n1m">
@@ -74,12 +80,6 @@ import BaseLayout from '@/layouts/BaseLayout.astro';
           ></textarea>
         </div>
 
-        <altcha-widget
-          challenge="/psapi-internal-v1/altcha/challenge"
-          display="invisible"
-          auto="onfocus"
-        ></altcha-widget>
-
         <div data-ps="src/pages/contact.astro:lx8n1i">
           <button
             type="submit"
@@ -93,16 +93,16 @@ import BaseLayout from '@/layouts/BaseLayout.astro';
         <p
           id="contact-status"
           role="status"
+          aria-live="polite"
           class="hidden rounded-md border-2 border-foreground bg-background px-4 py-3 text-base text-foreground"
          data-ps="src/pages/contact.astro:wmga0d"></p>
       </form>
+      <p class="mt-8 text-base">You can also email <a href="mailto:missioncontrol@finpace.tech" class="underline underline-offset-4">missioncontrol@finpace.tech</a>.</p>
     </div>
   </section>
 </BaseLayout>
 
 <script>
-  import 'altcha';
-
   const form = document.getElementById('contact-form') as HTMLFormElement | null;
   const status = document.getElementById('contact-status') as HTMLParagraphElement | null;
   const submitBtn = document.getElementById('contact-submit') as HTMLButtonElement | null;
@@ -115,48 +115,66 @@ import BaseLayout from '@/layouts/BaseLayout.astro';
 
   form?.addEventListener('submit', async (event) => {
     event.preventDefault();
-    if (!submitBtn) return;
-
-    submitBtn.disabled = true;
-    const originalLabel = submitBtn.textContent;
-    submitBtn.textContent = 'Sending...';
+    if (!form || !submitBtn || submitBtn.disabled) return;
 
     const formData = new FormData(form);
     const firstName = String(formData.get('first_name') ?? '').trim();
     const lastName = String(formData.get('last_name') ?? '').trim();
+    const email = String(formData.get('email') ?? '').trim();
+    const message = String(formData.get('message') ?? '').trim();
+    if (!firstName || !lastName || !email) {
+      showStatus('Please enter your first name, last name and email address.');
+      return;
+    }
+
+    submitBtn.disabled = true;
+    const originalLabel = submitBtn.textContent;
+    submitBtn.textContent = 'Sending...';
+    form.setAttribute('aria-busy', 'true');
+    showStatus('Submitting your enquiry...');
+    const controller = new AbortController();
+    const timeout = window.setTimeout(() => controller.abort(), 30000);
+    const fallbackMessage = 'Your message could not be submitted. Please try again or email missioncontrol@finpace.tech.';
 
     try {
-      const response = await fetch('/psapi-internal-v1/forms/submit', {
+      const response = await fetch('https://formsubmit.co/ajax/missioncontrol@finpace.tech', {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        signal: controller.signal,
         body: JSON.stringify({
-          _formId: formData.get('_formId'),
+          _subject: 'New Finpace website enquiry',
+          _template: 'table',
+          _url: 'https://www.finpace.tech/contact',
+          _honey: String(formData.get('_honey') ?? ''),
+          _replyto: email,
           name: `${firstName} ${lastName}`.trim(),
           first_name: firstName,
           last_name: lastName,
-          email: formData.get('email'),
-          message: formData.get('message'),
-          altcha: formData.get('altcha'),
+          email,
+          message,
         }),
       });
 
-      const result = await response.json().catch(() => ({}));
-
-      if (response.ok && result.success) {
-        form.reset();
-        showStatus('Thank you! Your message has been sent.');
-      } else {
-        throw new Error(result.error || 'Failed to send');
+      const payload = await response.json().catch(() => null);
+      const result = payload && typeof payload === 'object' ? payload : {};
+      const providerMessage = String(result.message ?? result.error ?? '');
+      const accepted = result.success === true || result.success === 'true';
+      const needsActivation = /activat|not\s+active|confirm.*(?:email|address)/i.test(providerMessage);
+      console.info('Finpace contact delivery', JSON.stringify({ httpStatus: response.status, accepted, activationRequired: needsActivation, message: providerMessage }));
+      if (!response.ok || !accepted || needsActivation) {
+        throw new Error(fallbackMessage);
       }
+
+      form.reset();
+      showStatus('Thank you! Your enquiry has been submitted.');
     } catch (err) {
-      showStatus(
-        err instanceof Error && err.message !== 'Failed to send'
-          ? err.message
-          : 'Your message could not be sent. Please try again.',
-      );
+      console.warn('Finpace contact delivery request failed', err instanceof Error ? err.message : 'Unknown request error');
+      showStatus(fallbackMessage);
     } finally {
+      window.clearTimeout(timeout);
       submitBtn.disabled = false;
       submitBtn.textContent = originalLabel;
+      form.removeAttribute('aria-busy');
     }
   });
 </script>

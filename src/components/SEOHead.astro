@@ -39,7 +39,7 @@ const slug = pathname === '/' ? 'index' : pathname.replace(/^\/|\/$/g, '');
 
 const autoImage = (ACCOUNT_ID && SITE_ID)
   ? `${OG_IMAGE_CDN_URL}/${ACCOUNT_ID}/${SITE_ID}/${slug}-og.png`
-  : `/${slug === 'index' ? 'home' : slug.split('/')[0]}-og.jpg`;
+  : "/media/52078686ced0-89a094_3f6dcf3b14c44b38ba18d128aeee1a59-mv2.png";
 const finalImage = image || autoImage;
 
 // Use provided canonical URL or generate from current path
@@ -50,6 +50,7 @@ const ogImageURL = finalImage.startsWith('http') ? finalImage : new URL(finalIma
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <meta name="generator" content={Astro.generator} />
+<meta name="google-site-verification" content="l79dxti_irABT2_D1tbIpXBzgvBKO5_qKdYi7EcaHHk" />
 <meta name="description" content={description} />
 {noIndex && <meta name="robots" content="noindex, nofollow" />}
 
@@ -80,4 +81,4 @@ const ogImageURL = finalImage.startsWith('http') ? finalImage : new URL(finalIma
   <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
 )}
 
-<link rel="icon" href="https://pagesmith-cdn.com/1c8ab545/images/89a094_768d757c4c4f488f95e42a0d4ab98141~mv2-cf5712-192.webp" />
+<link rel="icon" href="/media/34505abd2689-89a094_768d757c4c4f488f95e42a0d4ab98141-mv2-cf5712-192.webp" />

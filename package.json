@@ -2,9 +2,11 @@
   "name": "stunning-astro-template",
   "type": "module",
   "version": "0.0.1",
+  "packageManager": "pnpm@9.10.0",
+  "engines": { "node": "24.x" },
   "scripts": {
-    "dev": "astro dev",
-    "build": "astro build",
+    "dev": "node scripts/restore-large-assets.mjs && astro dev",
+    "build": "node scripts/restore-large-assets.mjs && astro build",
     "preview": "astro preview",
     "check": "astro check",
     "astro": "astro"
@@ -20,12 +22,11 @@
     "glob": "^13.0.6",
     "tailwindcss": "^4.3.0",
     "@tailwindcss/typography": "^0.5.19",
-    "@astrojs/cloudflare": "^14.1.4",
-    "remark-gfm": "^4.0.1",
-    "altcha": "latest"
+    "remark-gfm": "^4.0.1"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.9",
-    "typescript": "^6.0.3"
+    "typescript": "^6.0.3",
+    "wrangler": "4.173.1"
   }
 }

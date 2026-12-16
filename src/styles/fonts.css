@@ -36,8 +36,7 @@
   src: url('/fonts/avenir-lt-w01-35-light1475496-400-0ddce0e6.woff2') format('woff2');
 }
 
-/* Pagesmith platform fonts — served from /_pagesmith/fonts/* via dispatcher.
-   Edit this file to change typography. Never import from fonts.googleapis.com. */
+/* Inter fonts are bundled in public/_pagesmith/fonts/ for standalone hosting. */
 
 @font-face {
   font-family: 'Inter';

@@ -1,0 +1,4 @@
+# Preserve sitemap URLs previously published by Wix.
+/pages-sitemap.xml /sitemap-0.xml 301
+/blog-posts-sitemap.xml /sitemap-0.xml 301
+/blog-categories-sitemap.xml /sitemap-0.xml 301

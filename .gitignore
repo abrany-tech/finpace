@@ -6,3 +6,6 @@ dist/
 .env.*
 !.env.example
 .DS_Store
+
+# Restored byte-for-byte from deployment/assets by the dev/build commands.
+public/media/efa1a312948c-89a094_c50e31e3b10642939ec00f81d0726ab9.pdf

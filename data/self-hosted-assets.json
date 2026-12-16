@@ -1,0 +1,1781 @@
+{
+  "source_repository_commit": "5f038b48d5a0449edd15287b9a4db44e0f02e985",
+  "assets": [
+    {
+      "source": "https://89a09438-8ef1-47e6-a48d-00202bcff3ee.usrfiles.com/ugd/89a094_b474364ae9284c5fa0bd83e49cb83b8b.pdf",
+      "downloaded_from": "https://89a09438-8ef1-47e6-a48d-00202bcff3ee.usrfiles.com/ugd/89a094_b474364ae9284c5fa0bd83e49cb83b8b.pdf",
+      "local": "/media/f0bb8df31cd1-89a094_b474364ae9284c5fa0bd83e49cb83b8b.pdf",
+      "sha256": "f0bb8df31cd17c3d8a79df745226639cb8324c8c5d3f5ce06a2853e4246aa4e0",
+      "bytes": 6187795,
+      "mime": "application/pdf"
+    },
+    {
+      "source": "https://89a09438-8ef1-47e6-a48d-00202bcff3ee.usrfiles.com/ugd/89a094_c50e31e3b10642939ec00f81d0726ab9.pdf",
+      "downloaded_from": "https://89a09438-8ef1-47e6-a48d-00202bcff3ee.usrfiles.com/ugd/89a094_c50e31e3b10642939ec00f81d0726ab9.pdf",
+      "local": "/media/efa1a312948c-89a094_c50e31e3b10642939ec00f81d0726ab9.pdf",
+      "sha256": "efa1a312948c035b4e9af19f5747980bd5a6c4e3e8c3e7c77e4f8480f26394b9",
+      "bytes": 17442403,
+      "mime": "application/pdf"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/01-hero-mcp-architecture-e253cf-268.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/01-hero-mcp-architecture-e253cf-268.webp",
+      "local": "/media/2120de0259f5-01-hero-mcp-architecture-e253cf-268.webp",
+      "sha256": "2120de0259f53060cadd9bacfd1ad67b3f668cb40c77a1b54bc498fce681f469",
+      "bytes": 5648,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/04-halcyon-shared-service-layer-2408fc-268.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/04-halcyon-shared-service-layer-2408fc-268.webp",
+      "local": "/media/26c993fa7589-04-halcyon-shared-service-layer-2408fc-268.webp",
+      "sha256": "26c993fa75895f3e39226532f78db91331ffc3ccc41fb7d073bc12a2800696da",
+      "bytes": 4810,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/6f0831_0ce03f4610b645fa943a28f5c27660e1~mv2-398c3b-140.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/6f0831_0ce03f4610b645fa943a28f5c27660e1~mv2-398c3b-140.webp",
+      "local": "/media/0b5214f4b24d-6f0831_0ce03f4610b645fa943a28f5c27660e1-mv2-398c3b-140.webp",
+      "sha256": "0b5214f4b24d133bd90a96d5896c73be6a289c4f8e5006accd538961b9f06770",
+      "bytes": 3408,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/6f0831_0f4f81131ef444dbafe99eac2dcae03a~mv2-2e97f9-136.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/6f0831_0f4f81131ef444dbafe99eac2dcae03a~mv2-2e97f9-136.webp",
+      "local": "/media/41a506d015b0-6f0831_0f4f81131ef444dbafe99eac2dcae03a-mv2-2e97f9-136.webp",
+      "sha256": "41a506d015b072bf23100f730fbac8521e9d4a7f994ac41cf4f920d3b42435e0",
+      "bytes": 3754,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/6f0831_394535ed204d4ba5b8fee1b5f45869bd~mv2-6e0b56-183.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/6f0831_394535ed204d4ba5b8fee1b5f45869bd~mv2-6e0b56-183.webp",
+      "local": "/media/a7f89891f28f-6f0831_394535ed204d4ba5b8fee1b5f45869bd-mv2-6e0b56-183.webp",
+      "sha256": "a7f89891f28ff2d2aa13db14afb58443a8eef76d97439fcf0d62f5fe11e98ce3",
+      "bytes": 2026,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/6f0831_85a229f44d86465ab2dda491492d83b3~mv2-a6d53e-156.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/6f0831_85a229f44d86465ab2dda491492d83b3~mv2-a6d53e-156.webp",
+      "local": "/media/2d6a073aa05f-6f0831_85a229f44d86465ab2dda491492d83b3-mv2-a6d53e-156.webp",
+      "sha256": "2d6a073aa05faa1d1a4ed644de3a6f4b75ff658579afd5ddb3882aa3dfc5d799",
+      "bytes": 2722,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/6f0831_b3851f7089c64128abf868a2aeb43d81~mv2-b4d109-980.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/6f0831_b3851f7089c64128abf868a2aeb43d81~mv2-b4d109-980.webp",
+      "local": "/media/d092914e4d95-6f0831_b3851f7089c64128abf868a2aeb43d81-mv2-b4d109-980.webp",
+      "sha256": "d092914e4d958d462aa89d1ab29cd4f41a37635d82c884d66c64d9ef47ac8da8",
+      "bytes": 61516,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/6f0831_b85b93706d5548beafa000b40f6f3eac~mv2-d6b7ab-130.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/6f0831_b85b93706d5548beafa000b40f6f3eac~mv2-d6b7ab-130.webp",
+      "local": "/media/b7187a2c64d4-6f0831_b85b93706d5548beafa000b40f6f3eac-mv2-d6b7ab-130.webp",
+      "sha256": "b7187a2c64d4233718667efdf58af8ba7b420f2417348e3724e543c7ea755dea",
+      "bytes": 2314,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/6f0831_d433a0df2dea4229b0709000e7809a42~mv2-067917-174.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/6f0831_d433a0df2dea4229b0709000e7809a42~mv2-067917-174.webp",
+      "local": "/media/0f5b8499ffb5-6f0831_d433a0df2dea4229b0709000e7809a42-mv2-067917-174.webp",
+      "sha256": "0f5b8499ffb51a179bcafeaafff8845d166aaa79a57bdc03b58d5f91e1532fd8",
+      "bytes": 2358,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/6f0831_fc8cf0257bf34808b394bbc842f78cb4~mv2-dd3beb-111.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/6f0831_fc8cf0257bf34808b394bbc842f78cb4~mv2-dd3beb-111.webp",
+      "local": "/media/36cce53862f9-6f0831_fc8cf0257bf34808b394bbc842f78cb4-mv2-dd3beb-111.webp",
+      "sha256": "36cce53862f95ad8e3b894b6b435f3d2178bd01317871ef455432531d19fe279",
+      "bytes": 1540,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_0012088f59c744fa9694cc96f8dc373f~mv2-4019de-920.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_0012088f59c744fa9694cc96f8dc373f~mv2-4019de-920.webp",
+      "local": "/media/e410b760fae8-89a094_0012088f59c744fa9694cc96f8dc373f-mv2-4019de-920.webp",
+      "sha256": "e410b760fae8fffffbeefd6fd3675dfc6b363e4eff3989e919dd359cf98224ba",
+      "bytes": 8188,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_0177c4a5ebea41e783f5d212fbaa66cf~mv2-f4d931-617.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_0177c4a5ebea41e783f5d212fbaa66cf~mv2-f4d931-617.webp",
+      "local": "/media/bb2a42b350a4-89a094_0177c4a5ebea41e783f5d212fbaa66cf-mv2-f4d931-617.webp",
+      "sha256": "bb2a42b350a4758c660711b90fb55d2675d3f9f8305e38d84fc149dff4244f88",
+      "bytes": 33994,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_0c1416355b8e4a968d07036eb84fe396~mv2-58e8f0-1000.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_0c1416355b8e4a968d07036eb84fe396~mv2-58e8f0-1000.webp",
+      "local": "/media/046c560d6b71-89a094_0c1416355b8e4a968d07036eb84fe396-mv2-58e8f0-1000.webp",
+      "sha256": "046c560d6b714c38c512fba7f3accf2cbe87ad354114901574da0dfa26db4e5c",
+      "bytes": 1720,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_0c1416355b8e4a968d07036eb84fe396~mv2-72bcfe-1000.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_0c1416355b8e4a968d07036eb84fe396~mv2-72bcfe-1000.webp",
+      "local": "/media/52f88dc136e7-89a094_0c1416355b8e4a968d07036eb84fe396-mv2-72bcfe-1000.webp",
+      "sha256": "52f88dc136e72b8ca72ebba2e9643bd3017cd1ec9356add73164ed0c9c5865a3",
+      "bytes": 2140,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_0c1416355b8e4a968d07036eb84fe396~mv2-837f2c-1000.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_0c1416355b8e4a968d07036eb84fe396~mv2-837f2c-1000.webp",
+      "local": "/media/9616e9eddd2e-89a094_0c1416355b8e4a968d07036eb84fe396-mv2-837f2c-1000.webp",
+      "sha256": "9616e9eddd2e1296af1df886cbed13595d57777c7955aff3bd06327fee7e0871",
+      "bytes": 2928,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_0c1416355b8e4a968d07036eb84fe396~mv2-a885b3-1000.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_0c1416355b8e4a968d07036eb84fe396~mv2-a885b3-1000.webp",
+      "local": "/media/ec2582d68843-89a094_0c1416355b8e4a968d07036eb84fe396-mv2-a885b3-1000.webp",
+      "sha256": "ec2582d68843a190b55c6225431110c1e4858a77739a35b09ff0a7e8f6d8561a",
+      "bytes": 2434,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_0c1416355b8e4a968d07036eb84fe396~mv2-ab28a8-1000.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_0c1416355b8e4a968d07036eb84fe396~mv2-ab28a8-1000.webp",
+      "local": "/media/c7f0857abe95-89a094_0c1416355b8e4a968d07036eb84fe396-mv2-ab28a8-1000.webp",
+      "sha256": "c7f0857abe95efe35bc30a7a10a6919101c49a576612b105444cef341cfc535f",
+      "bytes": 1746,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_10fbdcd5885d4bfd82382ac6311fe85c~mv2-07706c-980.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_10fbdcd5885d4bfd82382ac6311fe85c~mv2-07706c-980.webp",
+      "local": "/media/7cab7912f3b3-89a094_10fbdcd5885d4bfd82382ac6311fe85c-mv2-07706c-980.webp",
+      "sha256": "7cab7912f3b31d0b961162b7dd2587181b633f099cce00bb751196262b50b70b",
+      "bytes": 51498,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_188dd69590f44621bb525bfb94e10953~mv2-5ed54f-1536.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_188dd69590f44621bb525bfb94e10953~mv2-5ed54f-1536.webp",
+      "local": "/media/05afebe38b5b-89a094_188dd69590f44621bb525bfb94e10953-mv2-5ed54f-1536.webp",
+      "sha256": "05afebe38b5b169516e4e63164860f66bb15cf9e7ffa7243a7c52560e1827992",
+      "bytes": 2706,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_1c22b162a1944296ae8958f45406c55b~mv2-d3b49c-442.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_1c22b162a1944296ae8958f45406c55b~mv2-d3b49c-442.webp",
+      "local": "/media/75e548aafbb2-89a094_1c22b162a1944296ae8958f45406c55b-mv2-d3b49c-442.webp",
+      "sha256": "75e548aafbb28ea8da11b2030f8e56e5fa93028c5b5947b4489c7b65f225f26d",
+      "bytes": 22450,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_1d52f4d2eea2411ab26d3254d4bc3060~mv2-2a8c62-740.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_1d52f4d2eea2411ab26d3254d4bc3060~mv2-2a8c62-740.webp",
+      "local": "/media/06f53e0abcdd-89a094_1d52f4d2eea2411ab26d3254d4bc3060-mv2-2a8c62-740.webp",
+      "sha256": "06f53e0abcddffd20047303593b14c7fa7f8c176e7060ac311d64f0351f4c8b1",
+      "bytes": 13060,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_25814323abcc43128b9c78464e3fef67~mv2-193006-1536.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_25814323abcc43128b9c78464e3fef67~mv2-193006-1536.webp",
+      "local": "/media/82bc84282fb2-89a094_25814323abcc43128b9c78464e3fef67-mv2-193006-1536.webp",
+      "sha256": "82bc84282fb2264b1b00022f7fa6673cb2928747dacdbf12faa5fb0f9e3840e3",
+      "bytes": 2624,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_25f419cec7f14c61b292351fbe74981a~mv2-3e90f5-1276.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_25f419cec7f14c61b292351fbe74981a~mv2-3e90f5-1276.webp",
+      "local": "/media/260f6cca428d-89a094_25f419cec7f14c61b292351fbe74981a-mv2-3e90f5-1276.webp",
+      "sha256": "260f6cca428dbfb4a90fc60063032d062db54064c4bd69a19324d8d326c89d56",
+      "bytes": 93512,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_25f419cec7f14c61b292351fbe74981a~mv2-825135-442.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_25f419cec7f14c61b292351fbe74981a~mv2-825135-442.webp",
+      "local": "/media/985b175d5859-89a094_25f419cec7f14c61b292351fbe74981a-mv2-825135-442.webp",
+      "sha256": "985b175d5859ce84d1bd5b88d9fff52650c5b22e02cab86337f32dc5f57a1bee",
+      "bytes": 17724,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_2c21e481e3c64c9db2dd3e248306eb55~mv2-5e0936-980.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_2c21e481e3c64c9db2dd3e248306eb55~mv2-5e0936-980.webp",
+      "local": "/media/78d6b835d6eb-89a094_2c21e481e3c64c9db2dd3e248306eb55-mv2-5e0936-980.webp",
+      "sha256": "78d6b835d6ebaf26d86cf8fb9569dab0361497db34a638639d9293d18f31ba44",
+      "bytes": 27698,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_3702c00c97a4416889b3a93573c51127~mv2-446582-442.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_3702c00c97a4416889b3a93573c51127~mv2-446582-442.webp",
+      "local": "/media/7581c9afc52e-89a094_3702c00c97a4416889b3a93573c51127-mv2-446582-442.webp",
+      "sha256": "7581c9afc52ee7245d672444c67862e04c346717af74230b97736f0d0033077d",
+      "bytes": 32186,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_37a3122281d54067b7f9cd3d9a072991~mv2-ebdf8a-980.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_37a3122281d54067b7f9cd3d9a072991~mv2-ebdf8a-980.webp",
+      "local": "/media/67db2065f0f7-89a094_37a3122281d54067b7f9cd3d9a072991-mv2-ebdf8a-980.webp",
+      "sha256": "67db2065f0f7ca8771c869dd1b674a3eda6e6848cd9739de06eeb91daeade3ab",
+      "bytes": 19344,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_38e55f859e1b46129fb2d8c01e86d2ec~mv2-32e8e3-442.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_38e55f859e1b46129fb2d8c01e86d2ec~mv2-32e8e3-442.webp",
+      "local": "/media/2cd53e85af61-89a094_38e55f859e1b46129fb2d8c01e86d2ec-mv2-32e8e3-442.webp",
+      "sha256": "2cd53e85af61c5848305da493f7ddd4ed5fa1c9987d25c203f9c3b2b959d4cb3",
+      "bytes": 32646,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_3a8c581324234cb2bd1998f91865b87e~mv2-fa46de-740.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_3a8c581324234cb2bd1998f91865b87e~mv2-fa46de-740.webp",
+      "local": "/media/a32e9a7ee14e-89a094_3a8c581324234cb2bd1998f91865b87e-mv2-fa46de-740.webp",
+      "sha256": "a32e9a7ee14e1493b3f323d70dd8d241b7d4998d47c216ae2330f98b67f26a84",
+      "bytes": 33994,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_3f6dcf3b14c44b38ba18d128aeee1a59~mv2-ee7627-473.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_3f6dcf3b14c44b38ba18d128aeee1a59~mv2-ee7627-473.webp",
+      "local": "/media/2a6e0227f96f-89a094_3f6dcf3b14c44b38ba18d128aeee1a59-mv2-ee7627-473.webp",
+      "sha256": "2a6e0227f96f3491baee24e90ad4432a759a6714f88b84b9cb390d23d42389a9",
+      "bytes": 72116,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_4150ee793f4c4dbca047d5eecb74d662~mv2-f76d9f-322.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_4150ee793f4c4dbca047d5eecb74d662~mv2-f76d9f-322.webp",
+      "local": "/media/1dd0d6a5b73c-89a094_4150ee793f4c4dbca047d5eecb74d662-mv2-f76d9f-322.webp",
+      "sha256": "1dd0d6a5b73c5b7dcbba4b32ccd6e25065d8a386ff4c3bb82671f39e89c56b1d",
+      "bytes": 5478,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_43ec392ed56e411cb3560bde86628243~mv2-a20ccd-442.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_43ec392ed56e411cb3560bde86628243~mv2-a20ccd-442.webp",
+      "local": "/media/39d9f2ea3770-89a094_43ec392ed56e411cb3560bde86628243-mv2-a20ccd-442.webp",
+      "sha256": "39d9f2ea377033cba6a518853d26cde927b3b68ba56aa5a923d8c9a7d0a0b69a",
+      "bytes": 30516,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_46e5145ccc4741b1b988bb8f0de88e54~mv2-e3bb5a-442.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_46e5145ccc4741b1b988bb8f0de88e54~mv2-e3bb5a-442.webp",
+      "local": "/media/feb43519f00b-89a094_46e5145ccc4741b1b988bb8f0de88e54-mv2-e3bb5a-442.webp",
+      "sha256": "feb43519f00be86b03c883be3f62f325e0f2bdbc6d7d2e891f820e6ad4eba025",
+      "bytes": 21916,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_46f03b3d9e0745bdae1872cf6c614eed~mv2-e10729-740.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_46f03b3d9e0745bdae1872cf6c614eed~mv2-e10729-740.webp",
+      "local": "/media/2b1b44e9faf2-89a094_46f03b3d9e0745bdae1872cf6c614eed-mv2-e10729-740.webp",
+      "sha256": "2b1b44e9faf2d84cba306a88f6888494a5f6cd8b68e687072f17fd54026791e6",
+      "bytes": 5992,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_53931eca4fce4de98d5ca74d32cfa05d~mv2-aea322-1536.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_53931eca4fce4de98d5ca74d32cfa05d~mv2-aea322-1536.webp",
+      "local": "/media/d08ee23704de-89a094_53931eca4fce4de98d5ca74d32cfa05d-mv2-aea322-1536.webp",
+      "sha256": "d08ee23704de17b01e9f3500e954771a75305875af1605a025c8965eb6a925ac",
+      "bytes": 2512,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_5fe7f5b4b4d9456eafa356e279dc4019~mv2-e610e4-442.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_5fe7f5b4b4d9456eafa356e279dc4019~mv2-e610e4-442.webp",
+      "local": "/media/36d9b16f72b1-89a094_5fe7f5b4b4d9456eafa356e279dc4019-mv2-e610e4-442.webp",
+      "sha256": "36d9b16f72b1d1428dca5401aede0e07997e6e5381d6c44c0932745d39e17aec",
+      "bytes": 35742,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_6014d0f0098544f69a1dae8e157b7a57~mv2-d294d5-740.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_6014d0f0098544f69a1dae8e157b7a57~mv2-d294d5-740.webp",
+      "local": "/media/f414630ba7bf-89a094_6014d0f0098544f69a1dae8e157b7a57-mv2-d294d5-740.webp",
+      "sha256": "f414630ba7bf4e3c88b5dbd5ea3e94bea238feb36ea8576890d5069c879719d8",
+      "bytes": 43386,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_616ea83e4a47439db6d3b2d117ba4024~mv2-5439b7-115.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_616ea83e4a47439db6d3b2d117ba4024~mv2-5439b7-115.webp",
+      "local": "/media/803d2ad8cd33-89a094_616ea83e4a47439db6d3b2d117ba4024-mv2-5439b7-115.webp",
+      "sha256": "803d2ad8cd3384e173f0e9580ffc8b1b541ff54bf240bda0b99523b5dc9179cf",
+      "bytes": 2374,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_616ea83e4a47439db6d3b2d117ba4024~mv2-5c6fe4-123.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_616ea83e4a47439db6d3b2d117ba4024~mv2-5c6fe4-123.webp",
+      "local": "/media/b53a6059087c-89a094_616ea83e4a47439db6d3b2d117ba4024-mv2-5c6fe4-123.webp",
+      "sha256": "b53a6059087c7d22cdb147e49b1d17588bc58d00c3f3d9034dcb585afc0490fb",
+      "bytes": 2294,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_663dd81236054bfa815e15abb780f924~mv2-35859b-1536.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_663dd81236054bfa815e15abb780f924~mv2-35859b-1536.webp",
+      "local": "/media/d9cde40bb530-89a094_663dd81236054bfa815e15abb780f924-mv2-35859b-1536.webp",
+      "sha256": "d9cde40bb530c4e46b2ea6bea9bf8318ac16901bde74ed823832b8c0b60f3963",
+      "bytes": 138036,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_768d757c4c4f488f95e42a0d4ab98141~mv2-cf5712-192.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_768d757c4c4f488f95e42a0d4ab98141~mv2-cf5712-192.webp",
+      "local": "/media/34505abd2689-89a094_768d757c4c4f488f95e42a0d4ab98141-mv2-cf5712-192.webp",
+      "sha256": "34505abd26898e46bbd0bbcb72f01d2b69ae602f93fbb18bc0dc73e54793837c",
+      "bytes": 3706,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_768d757c4c4f488f95e42a0d4ab98141~mv2-ed410b-20.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_768d757c4c4f488f95e42a0d4ab98141~mv2-ed410b-20.webp",
+      "local": "/media/022c932bb6f8-89a094_768d757c4c4f488f95e42a0d4ab98141-mv2-ed410b-20.webp",
+      "sha256": "022c932bb6f8f78a1278961752e637071f0ce0fb8f675571e6a1fa06a850f264",
+      "bytes": 546,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_7dc5d82600bd43bd8032bcfa46c950a8~mv2-18e559-740.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_7dc5d82600bd43bd8032bcfa46c950a8~mv2-18e559-740.webp",
+      "local": "/media/29e9f60f6ee1-89a094_7dc5d82600bd43bd8032bcfa46c950a8-mv2-18e559-740.webp",
+      "sha256": "29e9f60f6ee1338f5a46bb7427262d534b55b14ad870957a52979f8b55816b27",
+      "bytes": 22204,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_8c2435d019ef400cb356d916c1d494c9~mv2-ba0a06-700.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_8c2435d019ef400cb356d916c1d494c9~mv2-ba0a06-700.webp",
+      "local": "/media/e89070150d9c-89a094_8c2435d019ef400cb356d916c1d494c9-mv2-ba0a06-700.webp",
+      "sha256": "e89070150d9c337ac474b87969c4b5a9347af745f19fe7140bdcc58603b0ee6d",
+      "bytes": 50540,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_8c3623702e3b4ef49c1d9e8160ab001f~mv2-e1df32-740.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_8c3623702e3b4ef49c1d9e8160ab001f~mv2-e1df32-740.webp",
+      "local": "/media/e163e61f982b-89a094_8c3623702e3b4ef49c1d9e8160ab001f-mv2-e1df32-740.webp",
+      "sha256": "e163e61f982b76b7ed9b56b3dd763a12a950c0aa0b1db506acc8fc24b16e2d33",
+      "bytes": 15620,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_914a6949037c4761ad75682909362684~mv2-7124d8-740.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_914a6949037c4761ad75682909362684~mv2-7124d8-740.webp",
+      "local": "/media/b7c9c38331ba-89a094_914a6949037c4761ad75682909362684-mv2-7124d8-740.webp",
+      "sha256": "b7c9c38331ba309aaf6fe6fe09b9d02dcc7634c2fe42eb6563a8e1b840df7a05",
+      "bytes": 35524,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_93c4dd0c1c7c4f849a3a4c5a5825be9d~mv2-582ba0-442.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_93c4dd0c1c7c4f849a3a4c5a5825be9d~mv2-582ba0-442.webp",
+      "local": "/media/17962833d5e9-89a094_93c4dd0c1c7c4f849a3a4c5a5825be9d-mv2-582ba0-442.webp",
+      "sha256": "17962833d5e9fd38f4747373ea53ab4ac2508ff1b9603c62662faf0eadd77d30",
+      "bytes": 37284,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_a611b7d62db14447a1a0a3d407ce9384~mv2-01e133-141.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_a611b7d62db14447a1a0a3d407ce9384~mv2-01e133-141.webp",
+      "local": "/media/3f9ccba4b278-89a094_a611b7d62db14447a1a0a3d407ce9384-mv2-01e133-141.webp",
+      "sha256": "3f9ccba4b2785f0acfaac71c9209e90015cbc27a8c6659416831203174cae148",
+      "bytes": 3280,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_a611b7d62db14447a1a0a3d407ce9384~mv2-2904aa-128.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_a611b7d62db14447a1a0a3d407ce9384~mv2-2904aa-128.webp",
+      "local": "/media/7b66031fc16d-89a094_a611b7d62db14447a1a0a3d407ce9384-mv2-2904aa-128.webp",
+      "sha256": "7b66031fc16dc4eaf9c3b39bfc7fcf2700845cd95341a13c9fb1bcd19551e106",
+      "bytes": 2650,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_a611b7d62db14447a1a0a3d407ce9384~mv2-32bee0-167.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_a611b7d62db14447a1a0a3d407ce9384~mv2-32bee0-167.webp",
+      "local": "/media/aad23dbce80c-89a094_a611b7d62db14447a1a0a3d407ce9384-mv2-32bee0-167.webp",
+      "sha256": "aad23dbce80c80644ced129b1005996335bb2799705b27982dc3845cab622472",
+      "bytes": 3506,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_a611b7d62db14447a1a0a3d407ce9384~mv2-7f12c7-158.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_a611b7d62db14447a1a0a3d407ce9384~mv2-7f12c7-158.webp",
+      "local": "/media/2365ce7e9810-89a094_a611b7d62db14447a1a0a3d407ce9384-mv2-7f12c7-158.webp",
+      "sha256": "2365ce7e9810130cd2446d5c052d373fb1a98a0c79787c61ecdd8f2af247ab27",
+      "bytes": 3430,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_a611b7d62db14447a1a0a3d407ce9384~mv2-86ed61-116.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_a611b7d62db14447a1a0a3d407ce9384~mv2-86ed61-116.webp",
+      "local": "/media/dc4d856c3ebf-89a094_a611b7d62db14447a1a0a3d407ce9384-mv2-86ed61-116.webp",
+      "sha256": "dc4d856c3ebf8b192ddc1457349fa5fb5702c147ee6164cd8a723bef861d4498",
+      "bytes": 2290,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_a611b7d62db14447a1a0a3d407ce9384~mv2-9b0338-140.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_a611b7d62db14447a1a0a3d407ce9384~mv2-9b0338-140.webp",
+      "local": "/media/f158152794fb-89a094_a611b7d62db14447a1a0a3d407ce9384-mv2-9b0338-140.webp",
+      "sha256": "f158152794fb419b2799c9a253def463265de2028d1ad30ac40c7dd02838b2d2",
+      "bytes": 2850,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_a611b7d62db14447a1a0a3d407ce9384~mv2-9d248d-117.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_a611b7d62db14447a1a0a3d407ce9384~mv2-9d248d-117.webp",
+      "local": "/media/9a2afad262b4-89a094_a611b7d62db14447a1a0a3d407ce9384-mv2-9d248d-117.webp",
+      "sha256": "9a2afad262b46f181849713787b8111f72a2e5e2fb97296272fc62623614ceb3",
+      "bytes": 2302,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_a611b7d62db14447a1a0a3d407ce9384~mv2-e55fdf-146.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_a611b7d62db14447a1a0a3d407ce9384~mv2-e55fdf-146.webp",
+      "local": "/media/5e75acb00b72-89a094_a611b7d62db14447a1a0a3d407ce9384-mv2-e55fdf-146.webp",
+      "sha256": "5e75acb00b72d7b3deeb049611667462a2c05062c7cee928917b9f6543102849",
+      "bytes": 2968,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_bc0245cb60d9434988e00190b76e72f5~mv2-666cef-740.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_bc0245cb60d9434988e00190b76e72f5~mv2-666cef-740.webp",
+      "local": "/media/9e12a9ed95dd-89a094_bc0245cb60d9434988e00190b76e72f5-mv2-666cef-740.webp",
+      "sha256": "9e12a9ed95dd62ddcdd2e86587236b278e357c57b5660815bd6a0cc4bd780023",
+      "bytes": 31084,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_bcc05c3be731477faf5b5af7c8f5517d~mv2-1cd545-442.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_bcc05c3be731477faf5b5af7c8f5517d~mv2-1cd545-442.webp",
+      "local": "/media/5181987e9536-89a094_bcc05c3be731477faf5b5af7c8f5517d-mv2-1cd545-442.webp",
+      "sha256": "5181987e953612fdca6b2ea95f2ba57799083539a77d682087f27522bc299aa3",
+      "bytes": 16716,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_bcc05c3be731477faf5b5af7c8f5517d~mv2-595738-1272.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_bcc05c3be731477faf5b5af7c8f5517d~mv2-595738-1272.webp",
+      "local": "/media/62bf907a3f9f-89a094_bcc05c3be731477faf5b5af7c8f5517d-mv2-595738-1272.webp",
+      "sha256": "62bf907a3f9fd1d4b8087db26ded488c5abb92f06016087cd911e39bc91ff745",
+      "bytes": 92084,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_c42db7454b69404fb03bc878b62e2b0a~mv2-9af3a1-740.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_c42db7454b69404fb03bc878b62e2b0a~mv2-9af3a1-740.webp",
+      "local": "/media/ec6ce578c08a-89a094_c42db7454b69404fb03bc878b62e2b0a-mv2-9af3a1-740.webp",
+      "sha256": "ec6ce578c08a6d63961513f98b7993285acba547bbcaad847e8ac26e2192ac06",
+      "bytes": 16754,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_c729192d21fb4c978a70accc249152f4~mv2-aa5d97.gif",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_c729192d21fb4c978a70accc249152f4~mv2-aa5d97.gif",
+      "local": "/media/2d97f147df58-89a094_c729192d21fb4c978a70accc249152f4-mv2-aa5d97.gif",
+      "sha256": "2d97f147df583380ebc26b468578b5e883115be416c23807d056fa848eefbdf2",
+      "bytes": 1666115,
+      "mime": "image/gif"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_d3d6b675c1a3406990e1ec811c58bd60~mv2-4c3b82-442.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_d3d6b675c1a3406990e1ec811c58bd60~mv2-4c3b82-442.webp",
+      "local": "/media/b19184041500-89a094_d3d6b675c1a3406990e1ec811c58bd60-mv2-4c3b82-442.webp",
+      "sha256": "b19184041500b3f3737d459f5f3cef0853c78c91e64b4c470ee71d998eddca59",
+      "bytes": 22044,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_daecc49b8ea84988a39816da2978289c~mv2-d23e9e-442.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_daecc49b8ea84988a39816da2978289c~mv2-d23e9e-442.webp",
+      "local": "/media/52a59cb27914-89a094_daecc49b8ea84988a39816da2978289c-mv2-d23e9e-442.webp",
+      "sha256": "52a59cb279140d9bd0b42d2dac0790d3aeae521f3fab405eb980bc1f2de13be9",
+      "bytes": 29934,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_e436a7d7dc7f48dd8a6f65c5b1249b8e~mv2-8ddc71-442.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_e436a7d7dc7f48dd8a6f65c5b1249b8e~mv2-8ddc71-442.webp",
+      "local": "/media/ca890a725d00-89a094_e436a7d7dc7f48dd8a6f65c5b1249b8e-mv2-8ddc71-442.webp",
+      "sha256": "ca890a725d009be5cb25a83eb934c71dd4c5cff968e3e09bb5b96e402b3dde21",
+      "bytes": 20454,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_e6d7f2b32fef403785bea32026efeec6~mv2-dd62d7-740.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_e6d7f2b32fef403785bea32026efeec6~mv2-dd62d7-740.webp",
+      "local": "/media/dd5023e39600-89a094_e6d7f2b32fef403785bea32026efeec6-mv2-dd62d7-740.webp",
+      "sha256": "dd5023e39600fa4712b97b0ea7a2fc0727ba629d37d3326aa61beaeacdc8e1c0",
+      "bytes": 95688,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_e87ae52983a146418f35a098e2dd49f6~mv2-fcbe22-740.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_e87ae52983a146418f35a098e2dd49f6~mv2-fcbe22-740.webp",
+      "local": "/media/228884462cc4-89a094_e87ae52983a146418f35a098e2dd49f6-mv2-fcbe22-740.webp",
+      "sha256": "228884462cc4d6c64879f362b27c0b7d18d6f52b1e8d21283ec06f3f2cd83b9c",
+      "bytes": 16302,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_ee94cf884acb4847868f15f5c08f9060~mv2-16ea81-1276.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_ee94cf884acb4847868f15f5c08f9060~mv2-16ea81-1276.webp",
+      "local": "/media/9fbf43a9a220-89a094_ee94cf884acb4847868f15f5c08f9060-mv2-16ea81-1276.webp",
+      "sha256": "9fbf43a9a220f86155533ae680358fb419556726b5e6d9ac8ca722fac688101b",
+      "bytes": 100404,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_ee94cf884acb4847868f15f5c08f9060~mv2-600422-442.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_ee94cf884acb4847868f15f5c08f9060~mv2-600422-442.webp",
+      "local": "/media/a4b2074a9cfd-89a094_ee94cf884acb4847868f15f5c08f9060-mv2-600422-442.webp",
+      "sha256": "a4b2074a9cfd0c9b607d110c4b95cb18f206183c55adb5ebcb16b290f730c34e",
+      "bytes": 19222,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_f080f11eab384a8b86a270ab875e5512~mv2-01f07c-1536.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_f080f11eab384a8b86a270ab875e5512~mv2-01f07c-1536.webp",
+      "local": "/media/f18b7f2d5945-89a094_f080f11eab384a8b86a270ab875e5512-mv2-01f07c-1536.webp",
+      "sha256": "f18b7f2d59459be2d23479567c2cbdb8eb3b184ec92c7233aaad814ab53b54e1",
+      "bytes": 15208,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_f080f11eab384a8b86a270ab875e5512~mv2-03845d-1536.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_f080f11eab384a8b86a270ab875e5512~mv2-03845d-1536.webp",
+      "local": "/media/64175b73e755-89a094_f080f11eab384a8b86a270ab875e5512-mv2-03845d-1536.webp",
+      "sha256": "64175b73e755bc41ceb403c644b545198eb15bcec7b29129f034021ce7c2fce6",
+      "bytes": 9104,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_f080f11eab384a8b86a270ab875e5512~mv2-102d16-1536.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_f080f11eab384a8b86a270ab875e5512~mv2-102d16-1536.webp",
+      "local": "/media/821a278799ab-89a094_f080f11eab384a8b86a270ab875e5512-mv2-102d16-1536.webp",
+      "sha256": "821a278799abb8d3c982f08e431b9b66c52c4e6dd8e0c1532c631d7c8149907f",
+      "bytes": 8884,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_f080f11eab384a8b86a270ab875e5512~mv2-3b8006-1536.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_f080f11eab384a8b86a270ab875e5512~mv2-3b8006-1536.webp",
+      "local": "/media/830532637707-89a094_f080f11eab384a8b86a270ab875e5512-mv2-3b8006-1536.webp",
+      "sha256": "830532637707a07befd177e1b1702e65e02a2fc4fc34f8bc854e0a586094a31e",
+      "bytes": 12388,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_f080f11eab384a8b86a270ab875e5512~mv2-572be3-1536.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_f080f11eab384a8b86a270ab875e5512~mv2-572be3-1536.webp",
+      "local": "/media/c4c3ed776bb5-89a094_f080f11eab384a8b86a270ab875e5512-mv2-572be3-1536.webp",
+      "sha256": "c4c3ed776bb5d64799ed6e80d7c7c558eac099886646f78edbc3892cc9f38f72",
+      "bytes": 11060,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_f080f11eab384a8b86a270ab875e5512~mv2-6f400f-1536.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_f080f11eab384a8b86a270ab875e5512~mv2-6f400f-1536.webp",
+      "local": "/media/1bd504d68f56-89a094_f080f11eab384a8b86a270ab875e5512-mv2-6f400f-1536.webp",
+      "sha256": "1bd504d68f56dcda41e7cb45e4c704b7ee07ff0de082581915a8ad31b4b1dea3",
+      "bytes": 9906,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_f080f11eab384a8b86a270ab875e5512~mv2-805d08-1536.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_f080f11eab384a8b86a270ab875e5512~mv2-805d08-1536.webp",
+      "local": "/media/06d5710bd936-89a094_f080f11eab384a8b86a270ab875e5512-mv2-805d08-1536.webp",
+      "sha256": "06d5710bd93654ebee75e8474b77c398d74c8a2898d1fb0b414071f25ab99804",
+      "bytes": 9448,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_f080f11eab384a8b86a270ab875e5512~mv2-9f2049-1536.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_f080f11eab384a8b86a270ab875e5512~mv2-9f2049-1536.webp",
+      "local": "/media/e8c5c304ac9b-89a094_f080f11eab384a8b86a270ab875e5512-mv2-9f2049-1536.webp",
+      "sha256": "e8c5c304ac9b73d0fea76fa7d4fc74f9d738c6b242ace3333a587e9ffc7330c7",
+      "bytes": 9060,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_f080f11eab384a8b86a270ab875e5512~mv2-a5a1ef-1536.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_f080f11eab384a8b86a270ab875e5512~mv2-a5a1ef-1536.webp",
+      "local": "/media/58ed3ea0fc3b-89a094_f080f11eab384a8b86a270ab875e5512-mv2-a5a1ef-1536.webp",
+      "sha256": "58ed3ea0fc3bcd9e2deeb90881a3f9d706ea4b88eab14fa7750e3934d3f32307",
+      "bytes": 9962,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_f080f11eab384a8b86a270ab875e5512~mv2-affdfe-1536.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_f080f11eab384a8b86a270ab875e5512~mv2-affdfe-1536.webp",
+      "local": "/media/bec5b2701e52-89a094_f080f11eab384a8b86a270ab875e5512-mv2-affdfe-1536.webp",
+      "sha256": "bec5b2701e52882f0e3fbedd796c72736c28d0bbc74668c6fba5043db159d6f4",
+      "bytes": 9218,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_f080f11eab384a8b86a270ab875e5512~mv2-bcf209-1536.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_f080f11eab384a8b86a270ab875e5512~mv2-bcf209-1536.webp",
+      "local": "/media/807ba1e22a82-89a094_f080f11eab384a8b86a270ab875e5512-mv2-bcf209-1536.webp",
+      "sha256": "807ba1e22a82a1e017984638db70a8a48a70e5a5699f6a66b20252b97587c6eb",
+      "bytes": 8626,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_f080f11eab384a8b86a270ab875e5512~mv2-df4e93-1536.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_f080f11eab384a8b86a270ab875e5512~mv2-df4e93-1536.webp",
+      "local": "/media/67b574930379-89a094_f080f11eab384a8b86a270ab875e5512-mv2-df4e93-1536.webp",
+      "sha256": "67b5749303790d1e68ae5bc6d6d369de6357ec5c3e47649a818eb8bdaf776f0d",
+      "bytes": 9396,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/89a094_f394e6268c5c42cbae18f624d9af3d97~mv2-28b1a1-1536.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/89a094_f394e6268c5c42cbae18f624d9af3d97~mv2-28b1a1-1536.webp",
+      "local": "/media/714c11f4feb0-89a094_f394e6268c5c42cbae18f624d9af3d97-mv2-28b1a1-1536.webp",
+      "sha256": "714c11f4feb0b17c178339ff1bdb760b4966d273903a8c92bf0c85dee13925a5",
+      "bytes": 2276,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/Amanah-313327-219.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/Amanah-313327-219.webp",
+      "local": "/media/f4034350c697-Amanah-313327-219.webp",
+      "sha256": "f4034350c6974f8d870b0d5eac0b19e912deca9dcd40ef6b3213ffe240124398",
+      "bytes": 2342,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/Amanah-7a6da2-348.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/Amanah-7a6da2-348.webp",
+      "local": "/media/0669609399aa-Amanah-7a6da2-348.webp",
+      "sha256": "0669609399aa44ec7daa87ca6f3f727aa784acfc4ec3fbf7662aadc093b77d4c",
+      "bytes": 3420,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/Finpace-africa-21fd7e-980.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/Finpace-africa-21fd7e-980.webp",
+      "local": "/media/e9afb2e6027b-Finpace-africa-21fd7e-980.webp",
+      "sha256": "e9afb2e6027bd5c1b4a6924b6f8b8d439bd414e0b8a1cdb15bd2f971e1bc7010",
+      "bytes": 23218,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/Finpace-microfinance-022055-221.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/Finpace-microfinance-022055-221.webp",
+      "local": "/media/00ff70c722b8-Finpace-microfinance-022055-221.webp",
+      "sha256": "00ff70c722b8e317eaaa6c6e5dfd3634f445ff3939a8b0f5ffde462558ab3d71",
+      "bytes": 8190,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/Finpace-microfinance-5f59c7-236.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/Finpace-microfinance-5f59c7-236.webp",
+      "local": "/media/13fdd9442828-Finpace-microfinance-5f59c7-236.webp",
+      "sha256": "13fdd944282841d628d9d62bfbc2fed897bf7017d541d4d26ee36caa87b4c6cf",
+      "bytes": 8336,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/KYC-fc78cc-244.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/KYC-fc78cc-244.webp",
+      "local": "/media/ce2dba1cbc66-KYC-fc78cc-244.webp",
+      "sha256": "ce2dba1cbc6671862368b5f5a179630118b3896e0c0aac6d2cf8d3f017bdcb29",
+      "bytes": 8532,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/MCP-agent-90a0fc-980.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/MCP-agent-90a0fc-980.webp",
+      "local": "/media/ae14a5b146f2-MCP-agent-90a0fc-980.webp",
+      "sha256": "ae14a5b146f2ef4c378330eaab7f9265078fe1fa2e155eec0cb1ef1ba16f9317",
+      "bytes": 12044,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/Mobile-money-b03194-244.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/Mobile-money-b03194-244.webp",
+      "local": "/media/9ecd318e378c-Mobile-money-b03194-244.webp",
+      "sha256": "9ecd318e378c83db68078a41abcbc4ebca28fddb7cfc1239ae3bb538f1249cc9",
+      "bytes": 15606,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/Multi-channel-banking-interface-731aea-247.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/Multi-channel-banking-interface-731aea-247.webp",
+      "local": "/media/35031786e46a-Multi-channel-banking-interface-731aea-247.webp",
+      "sha256": "35031786e46af88fba1596d7d05b6780a2064912fe84e9855a6bb9eadde57fd4",
+      "bytes": 14412,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/PCI-DSS_edited-fdb53b-126.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/PCI-DSS_edited-fdb53b-126.webp",
+      "local": "/media/c7f0be38bfd7-PCI-DSS_edited-fdb53b-126.webp",
+      "sha256": "c7f0be38bfd71fe89440882bab8de4e2df75ec25f4bb2b4189b5198ace19ee6a",
+      "bytes": 3810,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/Pile-of-mail-waiting-to-be-sorted-and-sh-9f02f6-467.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/Pile-of-mail-waiting-to-be-sorted-and-sh-9f02f6-467.webp",
+      "local": "/media/3b6ad7eff709-Pile-of-mail-waiting-to-be-sorted-and-sh-9f02f6-467.webp",
+      "sha256": "3b6ad7eff709276f6c9c24dbb835f0b00daaa57a30599b14650886ea624f6d6b",
+      "bytes": 13622,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/_ore-7-a03f20-84.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/_ore-7-a03f20-84.webp",
+      "local": "/media/0019215c2f2e-_ore-7-a03f20-84.webp",
+      "sha256": "0019215c2f2eb10e87d23b203bf21e1afd2aa78a80662a3731224a58f1bcd050",
+      "bytes": 1804,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/africa-bank-finpace-1-fd0dd6-980.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/africa-bank-finpace-1-fd0dd6-980.webp",
+      "local": "/media/4a93329b9758-africa-bank-finpace-1-fd0dd6-980.webp",
+      "sha256": "4a93329b9758eb237859dc3e9524341c42b3aa137d9261c1f5d3f64e30926d54",
+      "bytes": 14644,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/africa-experts_edited-b9afe2-980.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/africa-experts_edited-b9afe2-980.webp",
+      "local": "/media/0be813ed039e-africa-experts_edited-b9afe2-980.webp",
+      "sha256": "0be813ed039e47a9760b5aaaf2d08ddb3c442603ec8daee7d2c64f5c85f66e59",
+      "bytes": 30392,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/africa-neobank-software-c6d153-335.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/africa-neobank-software-c6d153-335.webp",
+      "local": "/media/2ffe3b165ea4-africa-neobank-software-c6d153-335.webp",
+      "sha256": "2ffe3b165ea404c1011c8a1c65ae59a04e7f936a676bbe2d79ffa554a5525d3b",
+      "bytes": 25572,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/agent_UI_bank-b15218-169.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/agent_UI_bank-b15218-169.webp",
+      "local": "/media/a58237ec80d2-agent_UI_bank-b15218-169.webp",
+      "sha256": "a58237ec80d267dd86e2aba63aced48b3d6800ccf06e542691741cf9a4cea288",
+      "bytes": 3586,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/ai-native-core-21304c-337.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/ai-native-core-21304c-337.webp",
+      "local": "/media/debee58ee723-ai-native-core-21304c-337.webp",
+      "sha256": "debee58ee7237977a4ee54de1935b93ff4463bae0c8da20893c5f85cc5948937",
+      "bytes": 7316,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/and_edited_edited-588105-253.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/and_edited_edited-588105-253.webp",
+      "local": "/media/5c98c679b619-and_edited_edited-588105-253.webp",
+      "sha256": "5c98c679b6195887714c13066d67c07d69fcfb1328ddbde41ccce2a648a2fdc1",
+      "bytes": 5522,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/and_edited_edited-b248f9-202.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/and_edited_edited-b248f9-202.webp",
+      "local": "/media/5244e50bac6e-and_edited_edited-b248f9-202.webp",
+      "sha256": "5244e50bac6eb3fdd9b61e5fe2f538f9355e92100618fea6c272fe9ce6659c6f",
+      "bytes": 4958,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/arrow-c42778-125.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/arrow-c42778-125.webp",
+      "local": "/media/b387d4c9699e-arrow-c42778-125.webp",
+      "sha256": "b387d4c9699eff4d38ad740df3fba343fd70a3fa29b74dba42c1f9c0a9835cde",
+      "bytes": 1472,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/baas-api-9be1dd-244.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/baas-api-9be1dd-244.webp",
+      "local": "/media/2c61107aaa91-baas-api-9be1dd-244.webp",
+      "sha256": "2c61107aaa91384cd3b81d804f6a2fe20ff043864b32e44719586c61fa1a072f",
+      "bytes": 7492,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/bank-MCP-0b6849-254.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/bank-MCP-0b6849-254.webp",
+      "local": "/media/79f2ffe7ca1f-bank-MCP-0b6849-254.webp",
+      "sha256": "79f2ffe7ca1f1c64a644fe17cd4ed58e05af4e66db868d4d75a03ec6a0069598",
+      "bytes": 6384,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/bank-software-gcc-75e666-980.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/bank-software-gcc-75e666-980.webp",
+      "local": "/media/7d3f5aaf6418-bank-software-gcc-75e666-980.webp",
+      "sha256": "7d3f5aaf641857dbbae9d3e107bc241650ae975f6cc5cf01e1c03fe7c4a0714a",
+      "bytes": 23776,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/bulb-bda12a-125.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/bulb-bda12a-125.webp",
+      "local": "/media/2466646a6490-bulb-bda12a-125.webp",
+      "sha256": "2466646a64904f9f31c179dd463ea1ce84f8ffd34460c1418f0b1af927d0b99e",
+      "bytes": 1966,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/cardholder-app-kids-africa-629609-607.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/cardholder-app-kids-africa-629609-607.webp",
+      "local": "/media/7d4aaf9017a8-cardholder-app-kids-africa-629609-607.webp",
+      "sha256": "7d4aaf9017a8731c4bf126425f109de648291616300f29d1014948f3e0fa473e",
+      "bytes": 8590,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/compliance-42d9bd-297.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/compliance-42d9bd-297.webp",
+      "local": "/media/92f0b561667f-compliance-42d9bd-297.webp",
+      "sha256": "92f0b561667f851d1fdfec953b384014c87d6d2e8f3f1a17fdc7d945f7eff9ff",
+      "bytes": 4772,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/conversational-ui-ai-cc6922-398.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/conversational-ui-ai-cc6922-398.webp",
+      "local": "/media/ffa28d46b574-conversational-ui-ai-cc6922-398.webp",
+      "sha256": "ffa28d46b574840372d3582be7f83b14938c868423161a91735193350a21fc14",
+      "bytes": 26078,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/core-1-a72c5f-301.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/core-1-a72c5f-301.webp",
+      "local": "/media/a32b513884e3-core-1-a72c5f-301.webp",
+      "sha256": "a32b513884e3be0474c763f723f390c06b6a76f75ac473d76f6f1713451ea9f4",
+      "bytes": 32778,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/core-2-a65f54-301.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/core-2-a65f54-301.webp",
+      "local": "/media/e9001e376afb-core-2-a65f54-301.webp",
+      "sha256": "e9001e376afb1e78934995404543cad60048ad9ffa64081c9539716adc5ace63",
+      "bytes": 14534,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/core-6-d8b33e-79.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/core-6-d8b33e-79.webp",
+      "local": "/media/d08e4993ff3c-core-6-d8b33e-79.webp",
+      "sha256": "d08e4993ff3c5e22f2436b26eede9d817c5caba8187a870e9105494a6dff5534",
+      "bytes": 1224,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/core-8-e41e4a-84.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/core-8-e41e4a-84.webp",
+      "local": "/media/783b2b256a60-core-8-e41e4a-84.webp",
+      "sha256": "783b2b256a60d9cd5defb68bf25a7e5f08b05c0a062dc5a6ec42c220d9c271c8",
+      "bytes": 1600,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/core-bank-admin-7617ad-980.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/core-bank-admin-7617ad-980.webp",
+      "local": "/media/177bc57547a7-core-bank-admin-7617ad-980.webp",
+      "sha256": "177bc57547a7ff21e14d8564762519823fa133e19ea244b9d4628eca6e52a10c",
+      "bytes": 20744,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/core-customizations-356b1f-380.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/core-customizations-356b1f-380.webp",
+      "local": "/media/8a2b045c2c61-core-customizations-356b1f-380.webp",
+      "sha256": "8a2b045c2c613b67fc37823d2d2199b84de6f91ed94dad161e5436caa6325645",
+      "bytes": 7278,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/core_3-be090a-339.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/core_3-be090a-339.webp",
+      "local": "/media/efa02e9a9f2d-core_3-be090a-339.webp",
+      "sha256": "efa02e9a9f2dd7ed90cab60c5bb4abe74ba9d63b0ce565266a3e52db64a6c84d",
+      "bytes": 11494,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/core_4-fd8cc7-339.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/core_4-fd8cc7-339.webp",
+      "local": "/media/e9a9cd1e2203-core_4-fd8cc7-339.webp",
+      "sha256": "e9a9cd1e2203a5ffe3998970dfeb0a7889506143b154aaa7ebc41d9444a48d9c",
+      "bytes": 18020,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/core_5-96a337-351.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/core_5-96a337-351.webp",
+      "local": "/media/8e2ffe63f5a0-core_5-96a337-351.webp",
+      "sha256": "8e2ffe63f5a063587636967e3b390e0711c1581a35cbd3e0dd12a0e3cfb56cc3",
+      "bytes": 6946,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/credit-55f221-268.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/credit-55f221-268.webp",
+      "local": "/media/510b6101dce2-credit-55f221-268.webp",
+      "sha256": "510b6101dce2eb5d681d3aca0a3417726efbdcfa94daa36b786fa6739f8ab779",
+      "bytes": 6742,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/credit-scoring-8a491b-244.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/credit-scoring-8a491b-244.webp",
+      "local": "/media/4b670128e537-credit-scoring-8a491b-244.webp",
+      "sha256": "4b670128e5377262cd99267da08ef260ca0b098b43721145b67b5808f8791073",
+      "bytes": 7748,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/credit-union-accounts-5905be-330.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/credit-union-accounts-5905be-330.webp",
+      "local": "/media/1787fc9ee4e9-credit-union-accounts-5905be-330.webp",
+      "sha256": "1787fc9ee4e982df90806ca5f738936af15faa13470eccb123193cbb00feaef0",
+      "bytes": 5148,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/credit-union-operations-c46081-361.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/credit-union-operations-c46081-361.webp",
+      "local": "/media/f92cc494ec32-credit-union-operations-c46081-361.webp",
+      "sha256": "f92cc494ec32eb7c1343d042329761ff1fe71ae6e41773c00ce441a78d2b7fb5",
+      "bytes": 6390,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/credit-union-revenue-f5b958-337.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/credit-union-revenue-f5b958-337.webp",
+      "local": "/media/503677f52126-credit-union-revenue-f5b958-337.webp",
+      "sha256": "503677f52126f664fde25a69202af1f5999ddbd2eb1524de3f28722397ddf598",
+      "bytes": 6986,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/credit-union-risks-8bd719-370.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/credit-union-risks-8bd719-370.webp",
+      "local": "/media/9a2e57e9f918-credit-union-risks-8bd719-370.webp",
+      "sha256": "9a2e57e9f918eea816f080309e770f13e8b6b561e3468434a1ca7cbaa813d932",
+      "bytes": 6412,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/credit-unions-bed2d4-443.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/credit-unions-bed2d4-443.webp",
+      "local": "/media/3f0b8f486c60-credit-unions-bed2d4-443.webp",
+      "sha256": "3f0b8f486c60709ae7dbabad80068fe2e3b97aeaacf882aa512986a905835a21",
+      "bytes": 17138,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/crypto_bank_edited-4f7460-197.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/crypto_bank_edited-4f7460-197.webp",
+      "local": "/media/884a49b2624b-crypto_bank_edited-4f7460-197.webp",
+      "sha256": "884a49b2624b21e263198d57c2f25ebd16136908361705d5a610bd03ca3b334d",
+      "bytes": 20438,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/crypto_edited-57c9e4-268.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/crypto_edited-57c9e4-268.webp",
+      "local": "/media/3963e5a0b52f-crypto_edited-57c9e4-268.webp",
+      "sha256": "3963e5a0b52f774507ae27db0040da9c3206d3da83b73fc4b715bee3c935f737",
+      "bytes": 12342,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/cryptocurrency-ec1616-244.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/cryptocurrency-ec1616-244.webp",
+      "local": "/media/2cceb637034a-cryptocurrency-ec1616-244.webp",
+      "sha256": "2cceb637034aaa69cdc58dea95baef52493db98a313f8ba2b2c88dd450ba0979",
+      "bytes": 7038,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/customer-channels-3e5661-980.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/customer-channels-3e5661-980.webp",
+      "local": "/media/fe26b8c4df40-customer-channels-3e5661-980.webp",
+      "sha256": "fe26b8c4df403193a0c0a80ffcec49228f33f045b6d8a983d6370ae4196accc0",
+      "bytes": 13706,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/download-case-study-39b453-46.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/download-case-study-39b453-46.webp",
+      "local": "/media/e3bd3222387a-download-case-study-39b453-46.webp",
+      "sha256": "e3bd3222387ac669c05ca00dbafab5c2eb042a4ec11b3598867347c6fe8f312b",
+      "bytes": 1052,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/efficiency-scalability-fast-adoption-benefits-of-modular-4cebe6-694.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/efficiency-scalability-fast-adoption-benefits-of-modular-4cebe6-694.webp",
+      "local": "/media/0100d9ec2f6f-efficiency-scalability-fast-adoption-benefits-of-modular-4cebe6-6.webp",
+      "sha256": "0100d9ec2f6f6f1a7f0c790be60cdac2d6f104c10b617a72683ac85dcfab7f20",
+      "bytes": 26644,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/family-banking-6be693-980.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/family-banking-6be693-980.webp",
+      "local": "/media/3bacd490d00e-family-banking-6be693-980.webp",
+      "sha256": "3bacd490d00e21d8e1b15c439ee35341b875db12a93f0be1f19c50dd23ff9887",
+      "bytes": 9912,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/finmace-microfinance-4dafa9-443.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/finmace-microfinance-4dafa9-443.webp",
+      "local": "/media/3ab4ce082a3e-finmace-microfinance-4dafa9-443.webp",
+      "sha256": "3ab4ce082a3e3e5d28c06aecda0195199d3b649facd444fa25e673bf4f181ff1",
+      "bytes": 3478,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/finpace-accounts-8aeafc-236.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/finpace-accounts-8aeafc-236.webp",
+      "local": "/media/239b15adcd5c-finpace-accounts-8aeafc-236.webp",
+      "sha256": "239b15adcd5c32a94ddca61d24548391a28b0567ebc0999d74c1aabfeadd5afa",
+      "bytes": 7326,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/finpace-agent-banking-0bb987-236.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/finpace-agent-banking-0bb987-236.webp",
+      "local": "/media/ed5ed31ab278-finpace-agent-banking-0bb987-236.webp",
+      "sha256": "ed5ed31ab278545654d835affd6a4e222a6e25ee00f028662d90bd010fee9be8",
+      "bytes": 6372,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/finpace-agent-banking-55c272-222.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/finpace-agent-banking-55c272-222.webp",
+      "local": "/media/2425297a848f-finpace-agent-banking-55c272-222.webp",
+      "sha256": "2425297a848f9e460b96a4d10433955b755d7c319a94e6272d9fee6aa91d13d3",
+      "bytes": 6334,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/finpace-automation-ac838f-349.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/finpace-automation-ac838f-349.webp",
+      "local": "/media/455468a5ca74-finpace-automation-ac838f-349.webp",
+      "sha256": "455468a5ca7433b435b4c4350efb3d04aee9021b505f26ee3752b13b82fb93a6",
+      "bytes": 4150,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/finpace-bank-core-83ff6b-443.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/finpace-bank-core-83ff6b-443.webp",
+      "local": "/media/91c80b6d0aec-finpace-bank-core-83ff6b-443.webp",
+      "sha256": "91c80b6d0aecb2ec0c86970e31c52dd1e679c0020b83bb96c8664ad2b179d628",
+      "bytes": 3378,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/finpace-cards-b2cffa-236.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/finpace-cards-b2cffa-236.webp",
+      "local": "/media/f85b4cfe7bff-finpace-cards-b2cffa-236.webp",
+      "sha256": "f85b4cfe7bff0f48e58449c2ac1050246ecab80482ffc9e62dcbf93a2197196a",
+      "bytes": 6560,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/finpace-clients-d87880-484.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/finpace-clients-d87880-484.webp",
+      "local": "/media/05912a61a267-finpace-clients-d87880-484.webp",
+      "sha256": "05912a61a2672fd0e1766295f459f8276c8c8dac5798f43565eaf1c34ba77550",
+      "bytes": 13618,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/finpace-compliance-c080ac-297.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/finpace-compliance-c080ac-297.webp",
+      "local": "/media/fc0a9a445fd9-finpace-compliance-c080ac-297.webp",
+      "sha256": "fc0a9a445fd95415f5e18ca01d5a0329baad1fb4ec7300f179a62bc2f73c57b6",
+      "bytes": 9144,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/finpace-crypto-aa0fe6-222.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/finpace-crypto-aa0fe6-222.webp",
+      "local": "/media/bb47d465bd8c-finpace-crypto-aa0fe6-222.webp",
+      "sha256": "bb47d465bd8cd74bf884ad5c6c6aba50bc6f62f7d7d915623e3767b85d863230",
+      "bytes": 7400,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/finpace-crypto-b6e6c7-236.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/finpace-crypto-b6e6c7-236.webp",
+      "local": "/media/519b6c45376a-finpace-crypto-b6e6c7-236.webp",
+      "sha256": "519b6c45376a5d756b01dedeb6a72696e8ee3884bc27d1bbb1870c0eaf68c271",
+      "bytes": 7482,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/finpace-customer-a189e5-163.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/finpace-customer-a189e5-163.webp",
+      "local": "/media/283cafd35e57-finpace-customer-a189e5-163.webp",
+      "sha256": "283cafd35e57c7291157c11660bbc03e924dd3378db754628e57a0e63caa6c87",
+      "bytes": 3826,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/finpace-lending-e41b1e-443.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/finpace-lending-e41b1e-443.webp",
+      "local": "/media/3cc473a5ba45-finpace-lending-e41b1e-443.webp",
+      "sha256": "3cc473a5ba450fcaa9e1ceda3885e0b34aaf88a8de399a8d39b6f72dbca91316",
+      "bytes": 14576,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/finpace-mena-partners-308440-909.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/finpace-mena-partners-308440-909.webp",
+      "local": "/media/82dc1ef0c10d-finpace-mena-partners-308440-909.webp",
+      "sha256": "82dc1ef0c10d912bf4f1b281f276d1a5876159b21619cc0b4e5a3157479b70c2",
+      "bytes": 33282,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/finpace-mfsi-b17e16-266.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/finpace-mfsi-b17e16-266.webp",
+      "local": "/media/c9f28159572d-finpace-mfsi-b17e16-266.webp",
+      "sha256": "c9f28159572d04405376ac1a1e94b96a38250ba3bcabf9fb312563f9e7614f03",
+      "bytes": 3288,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/finpace-neobanks-8945cf-380.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/finpace-neobanks-8945cf-380.webp",
+      "local": "/media/5904de5b6be7-finpace-neobanks-8945cf-380.webp",
+      "sha256": "5904de5b6be77744fe7fa107cefec88270929f725cc7cde43fd7036926618e1e",
+      "bytes": 6358,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/finpace_KYC-513448-236.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/finpace_KYC-513448-236.webp",
+      "local": "/media/a165307addb5-finpace_KYC-513448-236.webp",
+      "sha256": "a165307addb575033c16d862862da004a88fde69d43914fbc8719d48b96618b6",
+      "bytes": 7554,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/finpace_architecture-44f6eb-398.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/finpace_architecture-44f6eb-398.webp",
+      "local": "/media/3ad8caeafca8-finpace_architecture-44f6eb-398.webp",
+      "sha256": "3ad8caeafca85105b653b1222622d75582cf7b092efc654d5f3427aa43cbc058",
+      "bytes": 9482,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/finpace_infrastructure-041c05-361.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/finpace_infrastructure-041c05-361.webp",
+      "local": "/media/d86a8688f02a-finpace_infrastructure-041c05-361.webp",
+      "sha256": "d86a8688f02ad5bfeba6772c36d2c4be7dcfdd496d8c65bef2594704473087c7",
+      "bytes": 4498,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/finpace_microfinance-a2a2e7-380.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/finpace_microfinance-a2a2e7-380.webp",
+      "local": "/media/cd8e59d34676-finpace_microfinance-a2a2e7-380.webp",
+      "sha256": "cd8e59d3467669b4510fa6f43c43cefa7029ca266cd00799aa0ac4d99394f732",
+      "bytes": 8472,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/fintech-software-africa-3957a0-538.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/fintech-software-africa-3957a0-538.webp",
+      "local": "/media/bd32b7daef91-fintech-software-africa-3957a0-538.webp",
+      "sha256": "bd32b7daef9122aa89ca3bf2ab2b64c413e45ad9cd9b4374ceabff63d269da8d",
+      "bytes": 13188,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/fintech_MCP-157116-186.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/fintech_MCP-157116-186.webp",
+      "local": "/media/fdb3184f6e7c-fintech_MCP-157116-186.webp",
+      "sha256": "fdb3184f6e7cdff7128b709dcdbe8f30b6ca620c05ed5cd0bd93bcfd7b7ee41f",
+      "bytes": 7532,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/global-scale-b0318c-380.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/global-scale-b0318c-380.webp",
+      "local": "/media/5386c12eff20-global-scale-b0318c-380.webp",
+      "sha256": "5386c12eff20c3d5fff55f66a88c6d96ea9511104375df63a581b3906025b127",
+      "bytes": 4474,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/halcyon_platform-880719-408.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/halcyon_platform-880719-408.webp",
+      "local": "/media/e0c95c8153b7-halcyon_platform-880719-408.webp",
+      "sha256": "e0c95c8153b7f4a596fb42bf19554a1789f41ff880b54dfba741f609bb555607",
+      "bytes": 25732,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/household-finance-kids-app-5b55b8-607.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/household-finance-kids-app-5b55b8-607.webp",
+      "local": "/media/051028c62dbc-household-finance-kids-app-5b55b8-607.webp",
+      "sha256": "051028c62dbca5b6609e3091e46948f41b5dbc024867a40ede04dab3f02f254e",
+      "bytes": 9050,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/infinitybank-863154-163.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/infinitybank-863154-163.webp",
+      "local": "/media/5962b4de938e-infinitybank-863154-163.webp",
+      "sha256": "5962b4de938e8f712d79edd91475fd640cddbaf46b83da2212050eded1b97097",
+      "bytes": 4306,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/islamic-1_edited-577956-268.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/islamic-1_edited-577956-268.webp",
+      "local": "/media/a8cab6d9110c-islamic-1_edited-577956-268.webp",
+      "sha256": "a8cab6d9110c5ea31e3052d5d213808f9472f7515d327193a520ffa83953808c",
+      "bytes": 9054,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/islamic2_edited-6de417-227.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/islamic2_edited-6de417-227.webp",
+      "local": "/media/08013233c93c-islamic2_edited-6de417-227.webp",
+      "sha256": "08013233c93c2dec1cf2eda089b0a847f3adddd9578051682d2d939036440be7",
+      "bytes": 13010,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/iso-0f40f5-58.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/iso-0f40f5-58.webp",
+      "local": "/media/36d169719821-iso-0f40f5-58.webp",
+      "sha256": "36d1697198219a108394a8f78fa99aa93606676c59c8806cbee2b99d507a8a1b",
+      "bytes": 2976,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/kids-app-architecture-835863-607.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/kids-app-architecture-835863-607.webp",
+      "local": "/media/d8a8cc4fb998-kids-app-architecture-835863-607.webp",
+      "sha256": "d8a8cc4fb998201abd95b4770e58f2c6cfcddc4bd75e632faafb0da7cf891a2c",
+      "bytes": 16380,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/launch-fast-1354b2-330.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/launch-fast-1354b2-330.webp",
+      "local": "/media/9ea86a14db84-launch-fast-1354b2-330.webp",
+      "sha256": "9ea86a14db843206dbe728003bf7149330b03b5009cee766cd9e171ba88c4336",
+      "bytes": 6222,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/legacy-core-a2cbd7-349.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/legacy-core-a2cbd7-349.webp",
+      "local": "/media/cf227b114c3b-legacy-core-a2cbd7-349.webp",
+      "sha256": "cf227b114c3bd78149abb36b82a1fccc4a6a8c3bc375ba091fcd6a779a772d45",
+      "bytes": 4606,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/lending-products-2659f4-330.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/lending-products-2659f4-330.webp",
+      "local": "/media/0dcdf47375ea-lending-products-2659f4-330.webp",
+      "sha256": "0dcdf47375eaef446d05702f103c1d36ef9be326da4ce16de5877f7976d8fd52",
+      "bytes": 6470,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/lending-revenue-e6ff21-361.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/lending-revenue-e6ff21-361.webp",
+      "local": "/media/f86441709bb2-lending-revenue-e6ff21-361.webp",
+      "sha256": "f86441709bb28c1d37ad230482ee04aef7502a6e2097041e9fe1576b0fde48e4",
+      "bytes": 6668,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/lending-scale-b7805c-337.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/lending-scale-b7805c-337.webp",
+      "local": "/media/59035916a9e4-lending-scale-b7805c-337.webp",
+      "sha256": "59035916a9e4c36d03c8b50fbd8448d926e501ed2d1773707ac728e492e721eb",
+      "bytes": 6064,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/loan-6a3b32-268.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/loan-6a3b32-268.webp",
+      "local": "/media/5f9ac3eb3074-loan-6a3b32-268.webp",
+      "sha256": "5f9ac3eb3074428fc290b57f02cf75fead66c3d5eb5fc0e16de998a848fcc334",
+      "bytes": 17578,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/mark-d58c5b-119.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/mark-d58c5b-119.webp",
+      "local": "/media/ff6c9ce1a9fd-mark-d58c5b-119.webp",
+      "sha256": "ff6c9ce1a9fd9bf0330f0e37504758fff79b11e4a16842c545fa8c9b886653e1",
+      "bytes": 1794,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/mcp-layer-79c19d-980.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/mcp-layer-79c19d-980.webp",
+      "local": "/media/3ba2c8d48e06-mcp-layer-79c19d-980.webp",
+      "sha256": "3ba2c8d48e067da5d3536e9781f9b2f0fd21e67768249ebe11bcbf973a81c1fe",
+      "bytes": 8458,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/microfinance-background-358393-1313.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/microfinance-background-358393-1313.webp",
+      "local": "/media/61c3814c763f-microfinance-background-358393-1313.webp",
+      "sha256": "61c3814c763f816b9daf14fad3d50bcb70a2300a9573f6332b30fa4e16705f63",
+      "bytes": 30138,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/microfinance-cliuents-37175c-484.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/microfinance-cliuents-37175c-484.webp",
+      "local": "/media/204bd8f1b56a-microfinance-cliuents-37175c-484.webp",
+      "sha256": "204bd8f1b56a91291bb05a2164bae4a8990898d5a663bf254bce7de586e92989",
+      "bytes": 21904,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/microfinance-collections-aebf00-398.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/microfinance-collections-aebf00-398.webp",
+      "local": "/media/0d6a8683d0e6-microfinance-collections-aebf00-398.webp",
+      "sha256": "0d6a8683d0e6acab59ab41e383384d79a88f85182504482ce8a7f9dedbd37c30",
+      "bytes": 15822,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/microfinance-core-718276-980.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/microfinance-core-718276-980.webp",
+      "local": "/media/fb46019ea84c-microfinance-core-718276-980.webp",
+      "sha256": "fb46019ea84cfd0bd1208e46c823e4e09b6549d471fad3881a2dac2f15367fef",
+      "bytes": 9176,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/microfinance-reporting-cce83b-244.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/microfinance-reporting-cce83b-244.webp",
+      "local": "/media/e9f61f7a40d9-microfinance-reporting-cce83b-244.webp",
+      "sha256": "e9f61f7a40d9e64662249f96f3bf43884bdb43063a0945802402818f8e9e86b3",
+      "bytes": 3680,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/nambora-4071a0-267.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/nambora-4071a0-267.webp",
+      "local": "/media/adc443d66160-nambora-4071a0-267.webp",
+      "sha256": "adc443d66160ce42197d55c186b512417f7d2a33de6000f52a3e263e382a4a90",
+      "bytes": 17834,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/nambora-d4f1b1-219.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/nambora-d4f1b1-219.webp",
+      "local": "/media/373fded6205b-nambora-d4f1b1-219.webp",
+      "sha256": "373fded6205b9a41f6ab654f08448ae67964b7ac2c5028493e518d269cae76f8",
+      "bytes": 14388,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/neobank-UI-finpace-12c249-1313.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/neobank-UI-finpace-12c249-1313.webp",
+      "local": "/media/40b054e0cfaf-neobank-UI-finpace-12c249-1313.webp",
+      "sha256": "40b054e0cfaf6f7a1ea3613079e38d32cd407ffd28846731de0e1ac0cb8ba101",
+      "bytes": 40918,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/neobank-digital-channels-467d8b-607.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/neobank-digital-channels-467d8b-607.webp",
+      "local": "/media/0205820d88bb-neobank-digital-channels-467d8b-607.webp",
+      "sha256": "0205820d88bb83a2cb13d132b1aacfe3f5dc5e24aae547c11742e001d2acf66c",
+      "bytes": 11990,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/neobank-ledger-e0d5c4-607.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/neobank-ledger-e0d5c4-607.webp",
+      "local": "/media/1f3a1d8a2a07-neobank-ledger-e0d5c4-607.webp",
+      "sha256": "1f3a1d8a2a078197c5549a55074adfc443569e57636ce9bc08d26ea06aedbd51",
+      "bytes": 5458,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/neobank_agent_UI-9eb086-186.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/neobank_agent_UI-9eb086-186.webp",
+      "local": "/media/bc3ccc194599-neobank_agent_UI-9eb086-186.webp",
+      "sha256": "bc3ccc194599709f96fa43699f4f8a9d699816ecca96e9746fc2aca221763314",
+      "bytes": 11834,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/neobank_core-e5bafb-607.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/neobank_core-e5bafb-607.webp",
+      "local": "/media/d2773153e6ed-neobank_core-e5bafb-607.webp",
+      "sha256": "d2773153e6ed90921924638282408b1fec3f1144d3916f0879f44f229198f41e",
+      "bytes": 9798,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/neobank_integrations-487001-607.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/neobank_integrations-487001-607.webp",
+      "local": "/media/2153835f4254-neobank_integrations-487001-607.webp",
+      "sha256": "2153835f42548a0c779da264e1fa6c3009433056f56affed73fd888c13c18c8a",
+      "bytes": 6384,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/neobank_middleware-e85d48-607.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/neobank_middleware-e85d48-607.webp",
+      "local": "/media/a5ad7863f98a-neobank_middleware-e85d48-607.webp",
+      "sha256": "a5ad7863f98a23518a3d47746b66628db2c08455839fe9fe7c1999749fa3c3a8",
+      "bytes": 17562,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/notifications-95db18-244.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/notifications-95db18-244.webp",
+      "local": "/media/b5c55e2410b2-notifications-95db18-244.webp",
+      "sha256": "b5c55e2410b21c6cd75c94bd4d3cec670ab0c2d03b8f4ace164b66c3c28d9b3a",
+      "bytes": 5006,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/nqood-f31d52-219.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/nqood-f31d52-219.webp",
+      "local": "/media/fb7926e687d1-nqood-f31d52-219.webp",
+      "sha256": "fb7926e687d1922b4b1022627f792176a03679b26d9a61352968d332bbb9e68f",
+      "bytes": 2518,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/nqood-f88518-474.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/nqood-f88518-474.webp",
+      "local": "/media/5b3ea8f70845-nqood-f88518-474.webp",
+      "sha256": "5b3ea8f70845d8dbdfb19d59b8fe5af253d730fff677655aecdff3afcf6a59f3",
+      "bytes": 4910,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/open-banking-4dbbe6-980.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/open-banking-4dbbe6-980.webp",
+      "local": "/media/dc9071ee92ab-open-banking-4dbbe6-980.webp",
+      "sha256": "dc9071ee92aba891ee27490e9b700a3dde7836e664fbe1dc8b12791a03ef5072",
+      "bytes": 10234,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/quote-0469f2-163.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/quote-0469f2-163.webp",
+      "local": "/media/1473be06a8b4-quote-0469f2-163.webp",
+      "sha256": "1473be06a8b43ebf88be70dbc8fbacf997be820c3d83e750b7534fc8705899c5",
+      "bytes": 7654,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/raquib-435e7a-149.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/raquib-435e7a-149.webp",
+      "local": "/media/22c4a3c28414-raquib-435e7a-149.webp",
+      "sha256": "22c4a3c28414ae75cefde196f13bb5c40d7df82f6168bf0ed7a12d8729ec7b63",
+      "bytes": 2412,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/raquib-975578-322.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/raquib-975578-322.webp",
+      "local": "/media/fb12af450211-raquib-975578-322.webp",
+      "sha256": "fb12af4502115c0c437eb104f72a500cee374c6de972be6d6fd783bccd8190b6",
+      "bytes": 4658,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/remittance-076336-244.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/remittance-076336-244.webp",
+      "local": "/media/9ef71f9b5b45-remittance-076336-244.webp",
+      "sha256": "9ef71f9b5b45885c024faabd594b4c2f19abb0a4da978cabdf86da36f275de3c",
+      "bytes": 7412,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/retail-banking_edited-56983d-209.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/retail-banking_edited-56983d-209.webp",
+      "local": "/media/57411c16eed1-retail-banking_edited-56983d-209.webp",
+      "sha256": "57411c16eed16afb3acf42ee2b782368bc1ba7ad17116eef0a2a2381c271f501",
+      "bytes": 9068,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/retail2_edited-281a31-255.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/retail2_edited-281a31-255.webp",
+      "local": "/media/37fd04256cfc-retail2_edited-281a31-255.webp",
+      "sha256": "37fd04256cfcb8a88964080eb6d93b7681fe1f7fe977cbf7b9fddafc013b68f0",
+      "bytes": 21262,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/risk-scoring-883b93-370.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/risk-scoring-883b93-370.webp",
+      "local": "/media/0d2113c24ae3-risk-scoring-883b93-370.webp",
+      "sha256": "0d2113c24ae377a8d01a5727b7ee1062e408161e01c98ce789649d73a8dc9a3f",
+      "bytes": 5934,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/saudi-bank-core-39f677-980.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/saudi-bank-core-39f677-980.webp",
+      "local": "/media/554ef6dd4914-saudi-bank-core-39f677-980.webp",
+      "sha256": "554ef6dd4914a6456d0e22329ade32469bc9371c5a2efd4507a8db3ed5f573d1",
+      "bytes": 44026,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/saudi-neobank-9f6353-942.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/saudi-neobank-9f6353-942.webp",
+      "local": "/media/796fd7d47984-saudi-neobank-9f6353-942.webp",
+      "sha256": "796fd7d47984488ecc0fce4abaeeee459bf6129075749995ca557c67d7b5c255",
+      "bytes": 30400,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/scalable-operations-1f4fc2-361.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/scalable-operations-1f4fc2-361.webp",
+      "local": "/media/23eda4655aa6-scalable-operations-1f4fc2-361.webp",
+      "sha256": "23eda4655aa6b25fbf78931bd71410064cdc8e14585ec7709010911ca7630e29",
+      "bytes": 8766,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/sharia-banking-de71d7-980.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/sharia-banking-de71d7-980.webp",
+      "local": "/media/d32c8489dba9-sharia-banking-de71d7-980.webp",
+      "sha256": "d32c8489dba9c7b97a9cfa9bade6f904fa97bf2bfc6a4698665f98912f05e115",
+      "bytes": 21260,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/super-app-bea6ed-268.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/super-app-bea6ed-268.webp",
+      "local": "/media/e1ef0f65e72e-super-app-bea6ed-268.webp",
+      "sha256": "e1ef0f65e72e57ff47588077673b196ebe718547a1c2b990010700a53e02270b",
+      "bytes": 15652,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/support_edited-0aca6a-467.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/support_edited-0aca6a-467.webp",
+      "local": "/media/81e5efc0c084-support_edited-0aca6a-467.webp",
+      "sha256": "81e5efc0c084de5c69dfc80e3efaf0b013c849b6161a045c48c397b3c0ce4098",
+      "bytes": 20426,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/support_edited-4ced5f-467.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/support_edited-4ced5f-467.webp",
+      "local": "/media/a25bab559e22-support_edited-4ced5f-467.webp",
+      "sha256": "a25bab559e22a22cd04407857181300a2643a9fceaeb0603defbdc8ac163da31",
+      "bytes": 22448,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/support_edited-eeb20a-467.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/support_edited-eeb20a-467.webp",
+      "local": "/media/4a08cea19ddc-support_edited-eeb20a-467.webp",
+      "sha256": "4a08cea19ddc84a4fa689f42da41dbb820a828b6a14b756926126d53ff45a4b7",
+      "bytes": 36698,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/tayr-0f2992-219.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/tayr-0f2992-219.webp",
+      "local": "/media/7de94c28e3c4-tayr-0f2992-219.webp",
+      "sha256": "7de94c28e3c41e358a8226202177df40ba43c73b61d348674c6474b181882973",
+      "bytes": 2470,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/tayr-554bc4-423.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/tayr-554bc4-423.webp",
+      "local": "/media/8e531ffed376-tayr-554bc4-423.webp",
+      "sha256": "8e531ffed37640d543849c475650251f742c9a321e819f382ef24fa68ca2b042",
+      "bytes": 4654,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/technology-f215d4-361.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/technology-f215d4-361.webp",
+      "local": "/media/ba67b27fda28-technology-f215d4-361.webp",
+      "sha256": "ba67b27fda28e8f59323f4fabdb1b5324f03e688d7da9985b91b59ba1e77ab3d",
+      "bytes": 4838,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/temba-86733c-219.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/temba-86733c-219.webp",
+      "local": "/media/0f6c24bf2c8c-temba-86733c-219.webp",
+      "sha256": "0f6c24bf2c8c4798fc4e6b5f5b2dd891cdb95c67f8886743097f7d23911902a7",
+      "bytes": 7624,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/temba-a4cc7f-363.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/temba-a4cc7f-363.webp",
+      "local": "/media/7795d3c8e63e-temba-a4cc7f-363.webp",
+      "sha256": "7795d3c8e63e734e45649362f5d3cd7a918c1f826bdf70d7899a0ea6a4455f6b",
+      "bytes": 12338,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/tick-bbbec9-23.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/tick-bbbec9-23.webp",
+      "local": "/media/4707836132a7-tick-bbbec9-23.webp",
+      "sha256": "4707836132a71b111e5866036b2275621cfda5aea82b56161a812c36dcdace53",
+      "bytes": 922,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/timetomarket-31de1e-266.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/timetomarket-31de1e-266.webp",
+      "local": "/media/bd2a0f5a951c-timetomarket-31de1e-266.webp",
+      "sha256": "bd2a0f5a951c52d48a8d2f279e060192360d58f45852fc1a2a5426f62a49bd80",
+      "bytes": 3150,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/underline_edited-ace3e7-217.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/underline_edited-ace3e7-217.webp",
+      "local": "/media/1a68403ccb7a-underline_edited-ace3e7-217.webp",
+      "sha256": "1a68403ccb7a326b794c69d06db131254e2ee4b9a22412c7d08f6e85a3537eac",
+      "bytes": 2070,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/underline_edited-df99a8-217.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/underline_edited-df99a8-217.webp",
+      "local": "/media/4d3799b14dbb-underline_edited-df99a8-217.webp",
+      "sha256": "4d3799b14dbb59b718c237cbf5c8b0baa82f662ebdadb64d36d362d4aee08082",
+      "bytes": 2404,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/unified-platform-6b38fc-452.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/unified-platform-6b38fc-452.webp",
+      "local": "/media/b6c3afb5d96e-unified-platform-6b38fc-452.webp",
+      "sha256": "b6c3afb5d96e39c5071a2f3ce91c4814f8cc13f3d6c71e4b09dfe41381d2379b",
+      "bytes": 7338,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/view-62852c-34.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/view-62852c-34.webp",
+      "local": "/media/cea388c128d5-view-62852c-34.webp",
+      "sha256": "cea388c128d53b701acefcd5b40e5e8d1095355d54945a37e6728b2902c98c8e",
+      "bytes": 566,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/wealth-managers-d378dc-401.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/wealth-managers-d378dc-401.webp",
+      "local": "/media/9fb60418e262-wealth-managers-d378dc-401.webp",
+      "sha256": "9fb60418e2626cf29c02bb3778e866d9ee0a7cf71d28a6fb587449daed602599",
+      "bytes": 16166,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://pagesmith-cdn.com/1c8ab545/images/wealth-portfolio-8217cf-370.webp",
+      "downloaded_from": "https://pagesmith-cdn.com/1c8ab545/images/wealth-portfolio-8217cf-370.webp",
+      "local": "/media/b1fb1f0f800d-wealth-portfolio-8217cf-370.webp",
+      "sha256": "b1fb1f0f800d152f17f06e64e08d4b40e56dca6253cbae72db04495a12116b37",
+      "bytes": 8410,
+      "mime": "image/webp"
+    },
+    {
+      "source": "https://static.wixstatic.com/media/89a094_3f6dcf3b14c44b38ba18d128aeee1a59~mv2.png/v1/fill/w_476,h_466,al_c/89a094_3f6dcf3b14c44b38ba18d128aeee1a59~mv2.png",
+      "downloaded_from": "https://static.wixstatic.com/media/89a094_3f6dcf3b14c44b38ba18d128aeee1a59~mv2.png/v1/fill/w_476,h_466,al_c/89a094_3f6dcf3b14c44b38ba18d128aeee1a59~mv2.png",
+      "local": "/media/52078686ced0-89a094_3f6dcf3b14c44b38ba18d128aeee1a59-mv2.png",
+      "sha256": "52078686ced0101b06573701604eeebd0d9661d04ad7ddc3fb54415298452079",
+      "bytes": 126144,
+      "mime": "image/png"
+    },
+    {
+      "source": "https://static.wixstatic.com/media/89a094_663dd81236054bfa815e15abb780f924~mv2.png",
+      "downloaded_from": "https://static.wixstatic.com/media/89a094_663dd81236054bfa815e15abb780f924~mv2.png",
+      "local": "/media/bd4ef7b6ef08-89a094_663dd81236054bfa815e15abb780f924-mv2.png",
+      "sha256": "bd4ef7b6ef08fbd6c3c1be0f0f28f0ecf095b91fff8ddcc9629f77222fae1a36",
+      "bytes": 2913221,
+      "mime": "image/png"
+    },
+    {
+      "source": "https://static.wixstatic.com/media/89a094_a611b7d62db14447a1a0a3d407ce9384~mv2.png/v1/fill/w_462,h_169,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/icon_edited.png",
+      "downloaded_from": "https://static.wixstatic.com/media/89a094_a611b7d62db14447a1a0a3d407ce9384~mv2.png/v1/fill/w_462,h_169,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/icon_edited.png",
+      "local": "/media/e925f8b3463b-icon_edited.png",
+      "sha256": "e925f8b3463ba374879af1184799bc44557fb15100ecb8176d8ef415f186e84f",
+      "bytes": 27147,
+      "mime": "image/png"
+    },
+    {
+      "source": "https://static.wixstatic.com/media/89a094_e2c88dea35c84a138b015df4e6c00749~mv2.png/v1/fill/w_77,h_78,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/icon2.png",
+      "downloaded_from": "https://static.wixstatic.com/media/89a094_e2c88dea35c84a138b015df4e6c00749~mv2.png/v1/fill/w_77,h_78,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/icon2.png",
+      "local": "/media/46d9f87f9624-icon2.png",
+      "sha256": "46d9f87f96246defab6041f8d67d803ccf8025dbabd5c0f5591f98218ddf6e08",
+      "bytes": 7246,
+      "mime": "image/png"
+    },
+    {
+      "source": "https://static.wixstatic.com/media/89a094_f080f11eab384a8b86a270ab875e5512~mv2.png/v1/crop/x_480,y_231,w_1920,h_386,q_90,enc_auto/89a094_f080f11eab384a8b86a270ab875e5512~mv2.png",
+      "downloaded_from": "https://static.wixstatic.com/media/89a094_f080f11eab384a8b86a270ab875e5512~mv2.png/v1/crop/x_480,y_231,w_1920,h_386,q_90,enc_auto/89a094_f080f11eab384a8b86a270ab875e5512~mv2.png",
+      "local": "/media/db0012b493b1-89a094_f080f11eab384a8b86a270ab875e5512-mv2.png",
+      "sha256": "db0012b493b10c89308457b04e598d21eb4e4a5445fbdd43d40f6640d017fadd",
+      "bytes": 1229400,
+      "mime": "image/png"
+    },
+    {
+      "source": "https://static.wixstatic.com/media/89a094_f080f11eab384a8b86a270ab875e5512~mv2.png/v1/crop/x_488,y_227,w_1905,h_395,q_90,enc_auto/89a094_f080f11eab384a8b86a270ab875e5512~mv2.png",
+      "downloaded_from": "https://static.wixstatic.com/media/89a094_f080f11eab384a8b86a270ab875e5512~mv2.png/v1/crop/x_488,y_227,w_1905,h_395,q_90,enc_auto/89a094_f080f11eab384a8b86a270ab875e5512~mv2.png",
+      "local": "/media/bf6ef3e40fde-89a094_f080f11eab384a8b86a270ab875e5512-mv2.png",
+      "sha256": "bf6ef3e40fde5b692046028745328c958922973cb607863d1536332da450e090",
+      "bytes": 1248825,
+      "mime": "image/png"
+    }
+  ]
+}
