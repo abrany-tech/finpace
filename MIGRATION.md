@@ -2,7 +2,9 @@
 
 Prepared on 16 December 2026 for `abrany-tech/finpace` and `finpace.tech`.
 
-See [deployment/STATUS.md](deployment/STATUS.md) for completed setup, the actual preview URL, assigned nameservers and remaining steps.
+**Current status, 16 December 2026:** the website is live on Cloudflare at https://www.finpace.tech/. Namecheap nameservers, Cloudflare DNS, both Worker custom domains and HTTPS redirects are already configured. Do not repeat the DNS deletion or nameserver steps for this completed migration. Contact-form delivery, normal mailbox delivery and the docs service still need final end-to-end confirmation. The footer newsletter form is disabled pending a mailing-list provider.
+
+See [deployment/STATUS.md](deployment/STATUS.md) for verified deployment details and the remaining checks. For ordinary website updates, go directly to section 9.
 
 This repository contains the website. Namecheap can remain the registrar. Cloudflare will provide DNS and website hosting; iCloud will continue to receive email; `docs.finpace.tech` will continue to use Mintlify.
 
@@ -67,7 +69,7 @@ The default `wrangler.jsonc` intentionally has no custom domains: the preview ca
 
 For TXT records, enter the value itself in the dashboard; the UI may display quotes automatically. `@` means the root domain, `finpace.tech`. A TTL of Auto or 1 hour is suitable for these imported records.
 
-`deployment/finpace.tech-records-before-cutover.txt` contains this starting set in BIND zone format. It is a public DNS snapshot, **not a complete Wix export**. Import it only if these records have not already been added, then compare against Wix's full list to avoid duplicates and missing subdomains.
+`deployment/finpace.tech-records-before-cutover.txt` contains this starting set in BIND zone format. It began as a public DNS snapshot and was subsequently compared against the full Wix DNS screen: all ten service records matched. It is the **pre-cutover** set, including the former Wix website records, rather than the current Cloudflare zone. Do not import it into the already migrated zone. For any future migration, compare against the then-current full provider list to avoid duplicates and missing subdomains.
 
 Do not copy the Wix apex NS records into Cloudflare. Do not remove iCloud, Mintlify, verification, or other service records during the website cutover. No DMARC record was visible in the initial public check; changing email policy is outside the hosting migration.
 

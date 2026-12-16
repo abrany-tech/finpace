@@ -13,20 +13,22 @@ Updated 16 December 2026.
 - GitHub repository: https://github.com/abrany-tech/finpace (production branch `main`).
 - Production build command: `pnpm run build`.
 - Production deploy command: `pnpm exec wrangler deploy --config wrangler.production.jsonc`. Both custom domains are declared in that configuration for future deployments.
+- Last verified website deployment: commit `e5d4232a59dda94ad9e69ee0bbb9c39bd2082a36`, Cloudflare build `ea68636f-70a3-46cb-9c57-72e0eaf48a35`, Worker version `b4312e66`. The dashboard showed Ready and 100% production traffic. The build used the production deploy command above and `pnpm install --frozen-lockfile` completed successfully.
 
 ## Contact delivery still needs verification
 
 Contact enquiries are addressed to `missioncontrol@finpace.tech` through FormSubmit. The preview request timed out; the first production test reported a browser fetch failure. The user had not received an activation email.
 
-The request now uses standard URL-encoded fields to avoid a JSON CORS preflight. Seven response/error scenarios, safe acceptance handling, Unicode/special-character encoding and recipient/reply-to values passed local checks. A successful provider response and actual inbox receipt must still be confirmed after this update deploys. Activate FormSubmit if it requests confirmation.
+The request now uses standard URL-encoded fields to avoid a JSON CORS preflight. Seven response/error scenarios, safe acceptance handling, Unicode/special-character encoding and recipient/reply-to values passed local checks. The update deployed successfully and the production contact page reloaded. The browser connection then went offline during the final submission test, before a new provider response could be confirmed. A successful provider response and actual inbox receipt are still unverified. Activate FormSubmit if it requests confirmation.
 
 The direct email link remains available on the contact page.
 
 ## Remaining checks
 
-1. Confirm the production build of the request-format update succeeds and retains both custom domains.
-2. Retest the live form and confirm inbox delivery.
-3. Check Mintlify docs and normal iCloud email before stopping Wix hosting.
+1. Submit a clearly marked test at https://www.finpace.tech/contact using an email address you control. Check for FormSubmit activation at `missioncontrol@finpace.tech`, including Junk, and activate if requested.
+2. Submit again after activation and confirm the message arrives with a working reply-to address. If the page still errors or no activation arrives, contact delivery needs further diagnosis; changing iCloud DNS is not indicated.
+3. Check https://docs.finpace.tech and send a normal external email to the existing iCloud mailbox before stopping Wix hosting. These end-to-end service checks remain outstanding.
+4. For future website updates, push the edited source to `main`, wait for the corresponding Cloudflare deployment to show Ready, and check the live site. DNS does not need to be changed again.
 
 The exported footer contains a disabled newsletter signup. It needs a mailing-list provider connection if newsletter subscriptions are required; the contact-form integration is separate.
 
