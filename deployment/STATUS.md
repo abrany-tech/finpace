@@ -2,27 +2,34 @@
 
 Updated 16 December 2026.
 
-- The initial Cloudflare Worker build and deployment succeeded. A later push to `main` also deployed automatically, confirming GitHub publishing.
+- Cloudflare DNS is Active. The .tech registry publishes `monika.ns.cloudflare.com` and `syeef.ns.cloudflare.com`.
+- Both `finpace.tech` and `www.finpace.tech` are connected to the `finpace` Worker as production custom domains.
+- The three Wix apex A records and the old `www` CNAME were replaced with Cloudflare-managed Worker records.
+- The complete Wix DNS list was compared before cutover. The iCloud MX, SPF, Apple domain verification and DKIM records, plus the Mintlify `docs` CNAME, are retained as DNS only.
+- Cloudflare's Universal SSL certificate covering the apex and wildcard is Active. Always Use HTTPS is enabled.
+- The `Finpace root to www` 301 rule is enabled. Chrome confirmed that `http://finpace.tech/contact?migration_check=1` reaches `https://www.finpace.tech/contact?migration_check=1`.
+- Live site: https://www.finpace.tech/
 - Preview: https://finpace.poul-shumskiy.workers.dev/
 - GitHub repository: https://github.com/abrany-tech/finpace (production branch `main`).
-- The `finpace.tech` DNS zone has been created on the Free plan.
-- All ten service records in Wix's complete DNS settings have been compared with Cloudflare and match: three apex A records, three CNAMEs (www, Mintlify docs and iCloud DKIM), two iCloud MX records and two TXT records. Wix lists no SRV records. Imported A/CNAME records remain DNS only while Wix is the origin.
-- Assigned Cloudflare nameservers: `monika.ns.cloudflare.com` and `syeef.ns.cloudflare.com`.
-- The user saved the Namecheap nameserver change. The .tech registry RDAP now publishes `monika.ns.cloudflare.com` and `syeef.ns.cloudflare.com`, with no DNSSEC delegation. Cloudflare activation was still pending at the latest dashboard check.
-- Former Wix nameservers: `ns6.wixdns.net` and `ns7.wixdns.net`.
-- The `Finpace root to www` 301 redirect rule is saved and enabled, preserving paths and query strings. It takes effect when Cloudflare handles the domain traffic.
-- The preview homepage, blog and corrected self-hosted whitepaper link were checked in Chrome.
-- The contact-form delivery test timed out without a provider response; email delivery is not yet verified. The user confirmed that no FormSubmit activation email reached `missioncontrol@finpace.tech`, including Junk. Retest after the custom domain is connected.
+- Production build command: `pnpm run build`.
+- Production deploy command: `pnpm exec wrangler deploy --config wrangler.production.jsonc`. Both custom domains are declared in that configuration for future deployments.
 
-Still to complete:
+## Contact delivery still needs verification
 
-1. Wait for Cloudflare to mark the DNS zone Active; a nameserver check has been requested.
-2. Replace only the Wix web records with the Worker's custom domains, switch the deploy command to the production config and verify the prepared root-to-www redirect.
-3. Retest FormSubmit from the custom domain, activate it if requested and verify inbox delivery.
-4. Recheck the live domain, email and Mintlify docs before stopping Wix hosting.
+Contact enquiries are addressed to `missioncontrol@finpace.tech` through FormSubmit. The preview request timed out; the first production test reported a browser fetch failure. The user had not received an activation email.
+
+The request now uses standard URL-encoded fields to avoid a JSON CORS preflight. Seven response/error scenarios, safe acceptance handling, Unicode/special-character encoding and recipient/reply-to values passed local checks. A successful provider response and actual inbox receipt must still be confirmed after this update deploys. Activate FormSubmit if it requests confirmation.
+
+The direct email link remains available on the contact page.
+
+## Remaining checks
+
+1. Confirm the production build of the request-format update succeeds and retains both custom domains.
+2. Retest the live form and confirm inbox delivery.
+3. Check Mintlify docs and normal iCloud email before stopping Wix hosting.
 
 The exported footer contains a disabled newsletter signup. It needs a mailing-list provider connection if newsletter subscriptions are required; the contact-form integration is separate.
 
-Verification limit: terminal HTTP checks of the preview were rejected with HTTP 403 / Cloudflare error 1010, while the Chrome preview loaded. All 51 old sitemap paths were validated in the local build; final checks on the custom domain remain pending.
+Verification limit: terminal HTTP checks of the preview and live domain were rejected with HTTP 403 / Cloudflare error 1010, while Chrome loaded the site. All 51 old sitemap paths were validated in the local build; the homepage, blog, contact page, self-hosted download link and production redirects were checked in Chrome.
 
-See [MIGRATION.md](../MIGRATION.md) for all settings, DNS records, validation and rollback.
+See [MIGRATION.md](../MIGRATION.md) for all settings, DNS records, future publishing, validation and rollback.
