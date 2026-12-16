@@ -1,0 +1,147 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+
+const posts = [
+  {
+    slug: 'communication-experience-and-the-future-of-digital-design',
+    title: 'Communication Experience and the future of digital design',
+    image: 'https://pagesmith-cdn.com/1c8ab545/images/89a094_ee94cf884acb4847868f15f5c08f9060~mv2-600422-442.webp',
+    minutes: 2,
+    description:
+      'The experience of an agentic service will depend partly on decisions a person never sees. Someone may express an outcome and allow software to determine how to proceed, with work continuing after the conversation ends. Designing that relationship means considering how the service interprets a request and whether the meaning established through the exchange survives into action. Our new whitepaper, Designing agentic experiences, examines this shift through Communication Experi',
+  },
+  {
+    slug: 'the-biggest-fintech-in-2030-will-be-an-ai-tool',
+    title: 'The biggest fintech in 2030 will be an AI tool',
+    image: 'https://pagesmith-cdn.com/1c8ab545/images/89a094_25f419cec7f14c61b292351fbe74981a~mv2-825135-442.webp',
+    minutes: 5,
+    description:
+      'The next dominant fintech will manage a customer’s financial life across institutions. Its customers will connect existing accounts and delegate increasingly complex decisions to an AI tool that understands their circumstances. At Finpace, we see a credible path to this becoming the largest consumer fintech business by 2030. The opportunity follows a familiar pattern: a new customer experience changes who controls the financial relationship. Revolut and Nubank demonstrated ho',
+  },
+  {
+    slug: 'mcp-for-agent-access-banking',
+    title: 'MCP for Agent-Access Banking',
+    image: 'https://pagesmith-cdn.com/1c8ab545/images/89a094_bcc05c3be731477faf5b5af7c8f5517d~mv2-1cd545-442.webp',
+    minutes: 6,
+    description:
+      'Open banking made regulated financial access programmable. Account information and payment initiation moved from bank-owned channels into application programming interfaces, which allowed approved providers to build financial products around data held by the institution. Open Banking Limited reported that the UK ecosystem passed 100 billion API calls across the CMA9 banks, with 2.81 billion calls recorded in June 2026. That volume shows that API access has become operating in',
+  },
+  {
+    slug: 'multi-country-financial-services-in-africa',
+    title: 'Inside the Core (P.5): Multi-Country Financial Services in Africa Without Hardcoding Country Logic',
+    image: 'https://pagesmith-cdn.com/1c8ab545/images/89a094_43ec392ed56e411cb3560bde86628243~mv2-a20ccd-442.webp',
+    minutes: 8,
+    description:
+      'A financial institution can launch in one African market with a stack that works well enough, satisfy the initial regulatory and integration requirements, and still run into serious trouble when it expands into the next country. That is not because Africa lacks digital payment infrastructure. The opposite is true. AfricaNenda’s SIIPS 2025 research says the continent now has 36 live instant payment systems across 31 countries, with five new systems launched over the past year.',
+  },
+  {
+    slug: 'inside-the-core-p-4-modernizing-microfinance-core-operations',
+    title: 'Inside the Core (P.4) Modernizing microfinance core operations',
+    image: 'https://pagesmith-cdn.com/1c8ab545/images/89a094_daecc49b8ea84988a39816da2978289c~mv2-d23e9e-442.webp',
+    minutes: 6,
+    description:
+      'Microfinance institutions in Africa are moving into an operating model where distribution is everywhere and accounting is instant. Portfolios are no longer managed through a single branch channel. They flow through agents, employer schemes, merchant networks, wallets, and embedded finance partners. At the same time, regulators and boards are raising the bar. They expect every balance to be explainable, every exception to be traceable, and every approval to be enforceable as p',
+  },
+  {
+    slug: 'inside-the-core-p-3-configurable-lending-products-without-forking-the-loan-book',
+    title: 'Inside the Core (P.3): Configurable Lending Products Without Forking the Loan Book',
+    image: 'https://pagesmith-cdn.com/1c8ab545/images/89a094_5fe7f5b4b4d9456eafa356e279dc4019~mv2-e610e4-442.webp',
+    minutes: 6,
+    description:
+      'Across the markets, lending leaders are being asked to operate at two speeds at once. The first is the market speed: new segments, new partner-led distribution, new pricing assumptions, and shorter iteration cycles driven by competition and funding dynamics. The second is the institution speed: policy governance, operational capacity, and accounting integrity that cannot be compromised simply because a product team wants to move faster. Most lending platforms fail at the inte',
+  },
+  {
+    slug: 'inside-the-core-p-2-origination-to-servicing-without-the-gap',
+    title: 'Inside the Core (P.2): Origination-to-Servicing Without the Gap',
+    image: 'https://pagesmith-cdn.com/1c8ab545/images/89a094_3702c00c97a4416889b3a93573c51127~mv2-446582-442.webp',
+    minutes: 5,
+    description:
+      'Most lending transformations across Middle East markets start with the visible problem: digitize origination, improve conversion, integrate more data, and shorten time-to-decision. That work matters, but it rarely determines whether a lending program can scale. The determinative layer is the execution system that carries credit for months and years: contract booking, schedules, accruals, fees, repayment allocation, delinquency states, restructures, recoveries, and postings th',
+  },
+  {
+    slug: 'finpace-brings-a-sharia-compliant-bnpl-foundation-to-ksa-and-the-uae',
+    title: 'Finpace brings a Sharia compliant BNPL foundation to KSA and the UAE',
+    image: 'https://pagesmith-cdn.com/1c8ab545/images/89a094_38e55f859e1b46129fb2d8c01e86d2ec~mv2-32e8e3-442.webp',
+    minutes: 5,
+    description:
+      'Finpace proud to announce that we are extending the banking platform to support Sharia compliant BNPL programs for institutions operating in KSA and the UAE. The objective is to give regulated teams a control plane for BNPL that stays consistent under operational load, integrates cleanly into existing estates, and remains governable as products evolve. We are not positioning BNPL as a front end feature. The platform is built for the parts that actually drive outcomes at scale',
+  },
+  {
+    slug: 'inside-the-core-p-1-the-lending-engine',
+    title: 'Inside the Core (P.1): The Lending Engine',
+    image: 'https://pagesmith-cdn.com/1c8ab545/images/89a094_1c22b162a1944296ae8958f45406c55b~mv2-d3b49c-442.webp',
+    minutes: 5,
+    description:
+      'What "Modern Core Banking" actually means in 2026 for GCC banks and the wider MENA market Across GCC and MENA, banks have become efficient at shipping customer-facing features: new mobile journeys, streamlined onboarding, partner distribution, and digital self-service. Those initiatives are visible, measurable, and often achievable without rewriting the balance-sheet engine.Lending is different.Lending is an execution system: the institution continuously converts policy into',
+  },
+  {
+    slug: 'artificial-intelligence-in-islamic-finance',
+    title: 'Artificial Intelligence in Islamic Finance - Trust and Scale',
+    image: 'https://pagesmith-cdn.com/1c8ab545/images/89a094_d3d6b675c1a3406990e1ec811c58bd60~mv2-4c3b82-442.webp',
+    minutes: 9,
+    description:
+      'Why AI matters for Shariah-compliant systems Artificial intelligence is no longer a concept confined to research labs. It is shaping the way people shop, travel, communicate, and receive healthcare. Finance is part of this transformation, though most institutions still treat AI as an efficiency tool. In Islamic finance, the opportunity is far greater. AI has the potential to become the foundation of trust, transparency, and scale, addressing the precise needs of Shariah-compl',
+  },
+  {
+    slug: 'agentic-ux-in-banking-how-finpace-brings-intelligence-to-everyday-interactions',
+    title: 'Agentic UX in Banking: How Finpace Brings Intelligence to Everyday Interactions',
+    image: 'https://pagesmith-cdn.com/1c8ab545/images/89a094_46e5145ccc4741b1b988bb8f0de88e54~mv2-e3bb5a-442.webp',
+    minutes: 10,
+    description:
+      '1. Overview Banking apps have always been customer-driven innovations. They didn’t appear because banks were eager to experiment with technology, but because customers demanded new ways to manage money in their increasingly digital lives. The first generation of digital banking began in the late 1990s and early 2000s, when online banking portals emerged. Customers could check balances, transfer money, and pay bills without visiting a branch. These services answered one of',
+  },
+  {
+    slug: 'mcp-the-next-standard-for-financial-connectivity-beyond-apis',
+    title: 'MCP: The Next Standard for Financial Connectivity Beyond APIs',
+    image: 'https://pagesmith-cdn.com/1c8ab545/images/89a094_e436a7d7dc7f48dd8a6f65c5b1249b8e~mv2-8ddc71-442.webp',
+    minutes: 4,
+    description:
+      'For two decades, APIs have been the backbone of digital transformation in financial services. They allowed banks to connect systems, open up to partners, and power the explosion of fintech innovation. But as the industry matures and the complexity of financial ecosystems increases, the cracks in the API model are becoming difficult to ignore. The Model Context Protocol (MCP) is now emerging as a successor. This framework designed to provide the same openness and flexibility,',
+  },
+  {
+    slug: 'one-intelligent-app-how-agentic-ui-can-cut-banking-costs-while-expanding-services',
+    title: 'One Intelligent App: How Agentic UI Can Cut Banking Costs While Expanding Services',
+    image: 'https://pagesmith-cdn.com/1c8ab545/images/89a094_93c4dd0c1c7c4f849a3a4c5a5825be9d~mv2-582ba0-442.webp',
+    minutes: 3,
+    description:
+      'In banking, growth has often meant adding more. More products. More features. More apps. Over time, this “more” has created an invisible cost. A business customer might have one app, a child another and a wealth client has it\'s own interface. Behind the scenes, banks are running multiple development teams, parallel infrastructure, and separate roadmaps. Each app feels like progress, but collectively they drain resources. The irony is that while banks are spending more to main',
+  },
+];
+---
+
+<BaseLayout title="Blog | Finpace">
+  <section class="mx-auto w-full max-w-[940px] px-5 pb-20 pt-12 md:pt-16" data-ps="src/pages/blog.astro:msok1v">
+    <h1 class="text-4xl font-bold leading-tight text-foreground md:text-[2.5rem]" data-ps="src/pages/blog.astro:gzullc">All Posts</h1>
+
+    <ul class="m-0 mt-12 grid list-none grid-cols-1 gap-x-14 gap-y-10 p-0 md:grid-cols-2">
+      {posts.map((post, __psIdx) => (
+        <li data-ps={`src/pages/blog.astro:rg3trx-${__psIdx}`}>
+          <article class="flex h-full flex-col border border-[rgba(232,230,230,0.75)] bg-background" data-ps={`src/pages/blog.astro:6x9r8g-${__psIdx}`}>
+            <a href={`/post/${post.slug}`} class="block" tabindex="-1" aria-hidden="true" data-ps={`src/pages/blog.astro:hcpqil-${__psIdx}`}>
+              <img
+                src={post.image}
+                alt={post.title}
+                width="442"
+                height="249"
+                loading="lazy"
+                decoding="async"
+                class="block h-auto w-full" data-ps={`src/pages/blog.astro:xjngvv-${__psIdx}`} />
+            </a>
+            <div class="flex flex-1 flex-col" data-ps={`src/pages/blog.astro:3oei8k-${__psIdx}`}>
+              <p class="px-6 pt-5 text-xs text-foreground" data-ps={`src/pages/blog.astro:hkyyjd-${__psIdx}`}>{post.minutes} min read</p>
+              <h2 class="px-6 pt-3 text-[22px] font-bold leading-[30.8px] text-foreground" data-ps={`src/pages/blog.astro:hgw8q9-${__psIdx}`}>
+                <a href={`/post/${post.slug}`} class="hover:underline" data-ps={`src/pages/blog.astro:hcpqik-${__psIdx}`}>{post.title}</a>
+              </h2>
+              <p
+                class="px-6 pb-6 pt-3 text-base leading-[1.5] text-foreground md:text-[18px] md:leading-[27px]"
+                style="display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden;"
+               data-ps={`src/pages/blog.astro:hkyyjc-${__psIdx}`}>
+                {post.description}
+              </p>
+            </div>
+          </article>
+        </li>
+      ))}
+    </ul>
+  </section>
+</BaseLayout>

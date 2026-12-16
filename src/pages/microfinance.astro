@@ -1,0 +1,296 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+
+const heroImg = 'https://pagesmith-cdn.com/1c8ab545/images/finmace-microfinance-4dafa9-443.webp';
+const mfsiImg = 'https://pagesmith-cdn.com/1c8ab545/images/finpace-mfsi-b17e16-266.webp';
+const tickImg = 'https://pagesmith-cdn.com/1c8ab545/images/tick-bbbec9-23.webp';
+const automationImg = 'https://pagesmith-cdn.com/1c8ab545/images/finpace-automation-ac838f-349.webp';
+const complianceImg = 'https://pagesmith-cdn.com/1c8ab545/images/finpace-compliance-c080ac-297.webp';
+const infrastructureImg = 'https://pagesmith-cdn.com/1c8ab545/images/finpace_infrastructure-041c05-361.webp';
+const markImg = 'https://pagesmith-cdn.com/1c8ab545/images/mark-d58c5b-119.webp';
+const icon2Img = 'https://static.wixstatic.com/media/89a094_e2c88dea35c84a138b015df4e6c00749~mv2.png/v1/fill/w_77,h_78,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/icon2.png';
+const bulbImg = 'https://pagesmith-cdn.com/1c8ab545/images/bulb-bda12a-125.webp';
+const clientsImg = 'https://pagesmith-cdn.com/1c8ab545/images/finpace-clients-d87880-484.webp';
+
+const title = 'AI-Powered Microfinance Lending Platform | Finpace';
+const description =
+  'Finpace helps microfinance institutions overcome slow time to market, manual workflows, and compliance complexity with a modular, AI-native lending platform. Discover how MFIs scale faster with Finpace.';
+
+const challenges = [
+  {
+    title: 'Slow time to market',
+    text: 'Launch microfinance products in weeks, not quarters. With Finpace, you can respond quickly to evolving borrower needs.',
+    items: ['Fast product rollout', 'No-code setup for loan programs', 'Configurable borrower flows'],
+  },
+  {
+    title: 'Manual processes everywhere',
+    text: 'Eliminate the drag of spreadsheets and emails. Automate workflows so your team can focus on impact, not admin.',
+    items: ['End-to-end workflow automation', 'Built-in borrower tracking and updates', 'Seamless handoffs between departments'],
+  },
+  {
+    title: 'Compliance complexity',
+    text: 'Regulatory demands are growing—Finpace helps you stay ahead. Compliance is embedded at every stage of the loan lifecycle.',
+    items: ['Real-time eligibility checks', 'Automated documentation and audit logs', 'Role-based access and controls'],
+  },
+  {
+    title: 'Rigid, outdated infrastructure',
+    text: 'Old systems slow growth. Finpace replaces them with modular technology that flexes with your mission.',
+    items: ['Modern architecture with plug-and-play modules', 'Cloud or hybrid deployment options', 'Ready for expansion without rework'],
+  },
+];
+
+const differentiators = [
+  {
+    icon: markImg,
+    iconW: 119,
+    iconH: 58,
+    title: 'AI-native at the core',
+    text: 'No patches, no bolt-ons. Our platform is built around dynamic, intelligent automation.',
+  },
+  {
+    icon: icon2Img,
+    iconW: 77,
+    iconH: 78,
+    title: 'Modular and fast to deploy',
+    text: 'Configure and go live in weeks, not quarters.',
+  },
+  {
+    icon: bulbImg,
+    iconW: 125,
+    iconH: 60,
+    title: 'Compliance-first design',
+    text: 'From KYC to reporting, compliance is built in, not layered on.',
+  },
+];
+
+const plans = [
+  {
+    name: 'Start',
+    lead: 'For small MFIs launching their first digital lending operations.',
+    items: ['Core loan management tools', 'Pre-configured compliance workflows', 'Cloud deployment with onboarding support'],
+    cta: 'Apply now',
+    ctaClass: 'bg-[#e8e6e6]',
+    arrow: false,
+    card: 'bg-surface',
+  },
+  {
+    name: 'Enterprise',
+    lead: 'For large networks and national MFIs with complex infrastructure.',
+    items: ['Workflow automation and analytics', 'Full MCP orchestration for AI agents', 'On-premise or hybrid deployment'],
+    cta: 'Get a demo',
+    ctaClass: 'bg-secondary',
+    arrow: false,
+    card: 'bg-gradient-to-br from-white to-[#b8f8ec]',
+  },
+];
+
+const btnBase =
+  'inline-flex items-center gap-3 border-[9px] border-transparent px-7 py-1 text-[20px] font-bold tracking-[2px] text-black no-underline transition-colors';
+---
+
+<BaseLayout title={title} description={description} headerVariant="solid">
+  <!-- Hero -->
+  <section class="bg-surface" data-ps="src/pages/microfinance.astro:p3dl39">
+    <div class="mx-auto grid w-full max-w-[1200px] items-center gap-10 px-6 py-16 md:grid-cols-2 md:py-24" data-ps="src/pages/microfinance.astro:d1qdsp">
+      <div data-ps="src/pages/microfinance.astro:d1qdsq">
+        <h1 class="text-h1 mb-8 font-bold leading-[1.1] text-[#171717]" data-ps="src/pages/microfinance.astro:wf0sh6">
+          Solving what holds microfinance lenders back
+        </h1>
+        <p class="mb-10 max-w-[520px] text-lg leading-[1.6] text-[#343333] md:text-2xl md:leading-[1.6]" data-ps="src/pages/microfinance.astro:au3d0z">
+          Finpace isn’t just a platform. It’s a response to the most persistent barriers in microfinance lending. From long launch timelines to operational complexity and compliance overload—we help MFIs break through.
+        </p>
+        <a href="/contact" class={`${btnBase} bg-secondary`} data-ps="src/pages/microfinance.astro:hy19q0">Get a demo</a>
+      </div>
+      <div class="flex justify-center" data-ps="src/pages/microfinance.astro:d1qdtc">
+        <img
+          src={heroImg}
+          alt="finmace-microfinance.png"
+          width="443"
+          height="443"
+          sizes="(min-width: 768px) 443px, 90vw"
+          fetchpriority="high"
+          class="h-auto w-full max-w-[443px] object-cover" data-ps="src/pages/microfinance.astro:ajh9g7" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Challenges -->
+  <section class="bg-background" data-ps="src/pages/microfinance.astro:p3dl38">
+    <div class="mx-auto w-full max-w-[1100px] px-6 py-20" data-ps="src/pages/microfinance.astro:d1qdtd">
+      <h2 class="text-h2 mb-16 font-bold text-black" data-ps="src/pages/microfinance.astro:hqlv8y">Challenges we solve</h2>
+
+      <div class="space-y-24" data-ps="src/pages/microfinance.astro:d1qdte">
+        <div class="grid items-center gap-10 md:grid-cols-2" data-ps="src/pages/microfinance.astro:d1qdtf">
+          <img
+            src={mfsiImg}
+            alt="finpace-mfsi.png"
+            width="266"
+            height="188"
+            loading="lazy"
+            sizes="(min-width: 768px) 266px, 80vw"
+            class="h-auto w-full max-w-[266px] object-cover" data-ps="src/pages/microfinance.astro:ajh9g8" />
+          <div data-ps="src/pages/microfinance.astro:d1qdtg">
+            <h3 class="text-h2 mb-4 font-bold text-black" data-ps="src/pages/microfinance.astro:326y17">{challenges[0].title}</h3>
+            <p class="mb-6 text-lg leading-[1.5] tracking-[0.9px] text-black" data-ps="src/pages/microfinance.astro:au3d10">{challenges[0].text}</p>
+            <ul class="space-y-5">
+              {challenges[0].items.map((item, __psIdx) => (
+                <li class="flex items-center gap-3 text-lg tracking-[0.9px] text-black" data-ps={`src/pages/microfinance.astro:ihkrp2-${__psIdx}`}>
+                  <img src={tickImg} alt="" width="23" height="23" loading="lazy" class="h-[23px] w-[23px]" data-ps={`src/pages/microfinance.astro:ajh9g9-${__psIdx}`} />
+                  <span data-ps={`src/pages/microfinance.astro:mholu4-${__psIdx}`}>{item}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+
+        <div class="grid items-center gap-10 md:grid-cols-2" data-ps="src/pages/microfinance.astro:d1qdth">
+          <div data-ps="src/pages/microfinance.astro:d1qdti">
+            <h3 class="text-h2 mb-4 font-bold text-black" data-ps="src/pages/microfinance.astro:326y18">{challenges[1].title}</h3>
+            <p class="mb-6 text-lg leading-[1.5] tracking-[0.9px] text-black" data-ps="src/pages/microfinance.astro:au3d11">{challenges[1].text}</p>
+            <ul class="space-y-5">
+              {challenges[1].items.map((item, __psIdx) => (
+                <li class="flex items-center gap-3 text-lg tracking-[0.9px] text-black" data-ps={`src/pages/microfinance.astro:ihkrp3-${__psIdx}`}>
+                  <img src={tickImg} alt="" width="23" height="23" loading="lazy" class="h-[23px] w-[23px]" data-ps={`src/pages/microfinance.astro:ajh9ga-${__psIdx}`} />
+                  <span data-ps={`src/pages/microfinance.astro:mholu3-${__psIdx}`}>{item}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+          <img
+            src={automationImg}
+            alt="finpace-automation.png"
+            width="349"
+            height="294"
+            loading="lazy"
+            sizes="(min-width: 768px) 349px, 80vw"
+            class="h-auto w-full max-w-[349px] justify-self-end object-cover" data-ps="src/pages/microfinance.astro:ajh9gb" />
+        </div>
+
+        <div class="grid items-center gap-10 md:grid-cols-2" data-ps="src/pages/microfinance.astro:d1qdtj">
+          <img
+            src={complianceImg}
+            alt="finpace-compliance.png"
+            width="297"
+            height="294"
+            loading="lazy"
+            sizes="(min-width: 768px) 297px, 80vw"
+            class="h-auto w-full max-w-[297px] object-cover" data-ps="src/pages/microfinance.astro:ajh9gc" />
+          <div data-ps="src/pages/microfinance.astro:d1qdtk">
+            <h3 class="text-h2 mb-4 font-bold text-black" data-ps="src/pages/microfinance.astro:326y19">{challenges[2].title}</h3>
+            <p class="mb-6 text-lg leading-[1.5] tracking-[0.9px] text-black" data-ps="src/pages/microfinance.astro:au3d12">{challenges[2].text}</p>
+            <ul class="space-y-5">
+              {challenges[2].items.map((item, __psIdx) => (
+                <li class="flex items-center gap-3 text-lg tracking-[0.9px] text-black" data-ps={`src/pages/microfinance.astro:ihkrpp-${__psIdx}`}>
+                  <img src={tickImg} alt="" width="23" height="23" loading="lazy" class="h-[23px] w-[23px]" data-ps={`src/pages/microfinance.astro:ajh9gd-${__psIdx}`} />
+                  <span data-ps={`src/pages/microfinance.astro:mholu2-${__psIdx}`}>{item}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+
+        <div class="grid items-center gap-10 md:grid-cols-2" data-ps="src/pages/microfinance.astro:d1qdtl">
+          <div data-ps="src/pages/microfinance.astro:2pn1nz">
+            <h3 class="text-h2 mb-4 font-bold text-black" data-ps="src/pages/microfinance.astro:326y1a">{challenges[3].title}</h3>
+            <p class="mb-6 text-lg leading-[1.5] tracking-[0.9px] text-black" data-ps="src/pages/microfinance.astro:au3d13">{challenges[3].text}</p>
+            <ul class="space-y-5">
+              {challenges[3].items.map((item, __psIdx) => (
+                <li class="flex items-center gap-3 text-lg tracking-[0.9px] text-black" data-ps={`src/pages/microfinance.astro:ihkrpq-${__psIdx}`}>
+                  <img src={tickImg} alt="" width="23" height="23" loading="lazy" class="h-[23px] w-[23px]" data-ps={`src/pages/microfinance.astro:ajh9ge-${__psIdx}`} />
+                  <span data-ps={`src/pages/microfinance.astro:mholtg-${__psIdx}`}>{item}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+          <img
+            src={infrastructureImg}
+            alt="finpace_infrastructure.png"
+            width="361"
+            height="224"
+            loading="lazy"
+            sizes="(min-width: 768px) 361px, 80vw"
+            class="h-auto w-full max-w-[361px] justify-self-end object-cover" data-ps="src/pages/microfinance.astro:ajh9gf" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- What makes us different -->
+  <section class="bg-[#222] text-white" data-ps="src/pages/microfinance.astro:p3dl37">
+    <div class="mx-auto w-full max-w-[1100px] px-6 py-20" data-ps="src/pages/microfinance.astro:2pn1o0">
+      <h2 class="text-h2 mb-16 font-bold text-white" data-ps="src/pages/microfinance.astro:hqlv8z">What makes us different</h2>
+      <div class="grid gap-14 md:grid-cols-3" data-ps="src/pages/microfinance.astro:2pn1o1">
+        {differentiators.map((d, __psIdx) => (
+          <div data-ps={`src/pages/microfinance.astro:2pn1o2-${__psIdx}`}>
+            <img
+              src={d.icon}
+              alt=""
+              width={d.iconW}
+              height={d.iconH}
+              loading="lazy"
+              class="mb-6 h-auto" data-ps={`src/pages/microfinance.astro:ajh9h1-${__psIdx}`} />
+            <h3 class="text-h2 mb-4 font-bold text-white" data-ps={`src/pages/microfinance.astro:326y1b-${__psIdx}`}>{d.title}</h3>
+            <p class="text-lg font-bold leading-[1.5] tracking-[0.9px] text-white" data-ps={`src/pages/microfinance.astro:au3d14-${__psIdx}`}>{d.text}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Trusted by -->
+  <section class="bg-surface" data-ps="src/pages/microfinance.astro:p3dl36">
+    <div class="mx-auto grid w-full max-w-[1100px] items-center gap-10 px-6 py-20 md:grid-cols-2" data-ps="src/pages/microfinance.astro:2pn1o3">
+      <div data-ps="src/pages/microfinance.astro:2pn1o4">
+        <h3 class="text-h2 mb-8 font-bold leading-[1.2] text-black" data-ps="src/pages/microfinance.astro:326y1c">Trusted by leading microfinance organizations</h3>
+        <p class="mb-10 max-w-[480px] text-lg leading-[1.6] text-[#222]" data-ps="src/pages/microfinance.astro:au3d15">
+          MFIs across regions use Finpace to reduce complexity, increase agility, and modernize the borrower experience. Explore results by region, charter, or lending model.
+        </p>
+        <a href="/contact" class={`${btnBase} bg-secondary`} data-ps="src/pages/microfinance.astro:hy19q1">
+          Get demo
+          <svg width="20" height="20" viewBox="0 0 200 200" aria-hidden="true" focusable="false">
+            <path d="M28 92h-8v16h8V92zm149.657 13.657a8 8 0 0 0 0-11.314l-50.912-50.912a8 8 0 0 0-11.314 11.314L160.687 100l-45.255 45.255a8 8 0 0 0 11.314 11.314l50.911-50.912zM28 108h144V92H28v16z" fill="#0C0C0C"></path>
+          </svg>
+        </a>
+      </div>
+      <img
+        src={clientsImg}
+        alt="finpace-clients.png"
+        width="484"
+        height="323"
+        loading="lazy"
+        sizes="(min-width: 768px) 484px, 90vw"
+        class="h-auto w-full max-w-[484px] justify-self-end object-cover" data-ps="src/pages/microfinance.astro:ajh9h2" />
+    </div>
+  </section>
+
+  <!-- Plans -->
+  <section class="bg-background" data-ps="src/pages/microfinance.astro:p3dl35">
+    <div class="mx-auto grid w-full max-w-[1000px] gap-10 px-6 py-24 md:grid-cols-2" data-ps="src/pages/microfinance.astro:2pn1o5">
+      {plans.map((p, __psIdx) => (
+        <div class={`flex flex-col rounded-[10px] p-10 shadow-[0_6px_14px_rgba(0,0,0,0.25)] ${p.card}`} data-ps={`src/pages/microfinance.astro:2pn1o6-${__psIdx}`}>
+          <h3 class="text-h2 mb-8 font-bold text-black" data-ps={`src/pages/microfinance.astro:326y1d-${__psIdx}`}>{p.name}</h3>
+          <p class="mb-8 text-lg font-bold leading-[1.8] tracking-[0.9px] text-black" data-ps={`src/pages/microfinance.astro:au3d16-${__psIdx}`}>{p.lead}</p>
+          <ul class="mb-10 list-disc space-y-3 pl-6 text-lg leading-[1.8] tracking-[0.9px] text-black">
+            {p.items.map((item, __psIdx2) => (
+              <li data-ps={`src/pages/microfinance.astro:ihkrpr-${__psIdx2}`}>{item}</li>
+            ))}
+          </ul>
+          <div class="mt-auto" data-ps={`src/pages/microfinance.astro:2pn1o7-${__psIdx}`}>
+            <a href="/contact" class={`${btnBase} ${p.ctaClass}`} data-ps={`src/pages/microfinance.astro:hy19q2-${__psIdx}`}>{p.cta}</a>
+          </div>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <!-- Closing CTA -->
+  <section class="bg-[#222] text-white" data-ps="src/pages/microfinance.astro:p3dl34">
+    <div class="mx-auto w-full max-w-[1100px] px-6 py-24" data-ps="src/pages/microfinance.astro:2pn1o8">
+      <h2 class="text-h2 mb-10 max-w-[520px] font-bold leading-[1.3] text-white" data-ps="src/pages/microfinance.astro:hqlv90">Ready to solve what matters most?</h2>
+      <p class="mb-12 max-w-[480px] text-lg font-bold leading-[1.5] tracking-[0.9px] text-[#fafafa]" data-ps="src/pages/microfinance.astro:au3d17">
+        Let’s explore how Finpace can help your microfinance organization grow with less friction.
+      </p>
+      <a href="/contact" class={`${btnBase} bg-secondary`} data-ps="src/pages/microfinance.astro:hy19q3">Contact us</a>
+    </div>
+  </section>
+</BaseLayout>

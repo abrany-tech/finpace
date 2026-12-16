@@ -1,0 +1,100 @@
+---
+const tabs = ['Core', 'Lending Engine', 'Orchestration'];
+const coreBullets = [
+  ['Account services.', 'Current and savings accounts with configurable product parameters and real-time posting.'],
+  ['High-throughput system of record.', 'Optimized read/write performance for enterprise-scale transaction loads.'],
+  ['Digital onboarding and KYC/KYB.', 'Configurable onboarding journeys with identity and business verification workflows.'],
+  ['Wallet and payments ledgering.', 'Scalable wallet accounts and transaction processing for high-frequency use cases.'],
+  ['Loan management engine.', 'Multiple lending products, complex interest and fee structures, and automated servicing workflows.'],
+  ['Process automation and controls.', 'Reconciliation, compliance checks, and standard operational reporting built into core processes.'],
+];
+const lendingBullets = [
+  ['High-volume loan origination.', 'Process large application volumes with configurable, multi-step verification and decisioning workflows.'],
+  ['Flexible product configuration.', 'Support BNPL and installment products with down payments, variable schedules, fees, and repayment structures.'],
+  ['Mass loan servicing.', 'Manage millions of active loans concurrently with automated billing, payment processing, and lifecycle events.'],
+  ['Batch operations and statements.', 'Run scheduled batch jobs for statements, accruals, collections triggers, and close-of-business processing.'],
+  ['Operational controls and reconciliation.', 'Built-in tools to reconcile transactions, detect exceptions, and maintain audit-ready servicing operations.'],
+  ['Enterprise-ready resilience.', 'Multi-region processing with load balancing, failover architecture, and consistency guarantees for mission-critical workloads.'],
+];
+const orchestrationBullets = [
+  ['Multi-rail integration.', 'Connect to local payment systems, instant payment rails, mobile money, and open banking APIs through a single orchestration layer.'],
+  ['Smart routing and orchestration.', 'Configure routing logic and workflows to optimize success rates, cost, latency, and scheme compliance.'],
+  ['Real-time transaction monitoring.', 'End-to-end visibility across payment lifecycles with operational telemetry, alerts, and exception handling.'],
+  ['Fee and pricing management.', 'Centralized fee calculation, pricing rules, and transparent cost attribution across providers and rails.'],
+  ['Cross-border and multi-currency support.', 'Support multi-currency flows and cross-border use cases with configurable FX and settlement patterns.'],
+  ['Enterprise-grade deployment.', 'Multi-tenant, cloud-native scalability with API-first integration patterns and ISO 20022 support for long-term interoperability.'],
+];
+const bulletClass = 'mt-[10px] text-[18px] leading-[27px] text-black';
+const tabClass = 'tab-btn rounded-[60px] px-[30px] py-[10px] text-[16px] leading-[24px] tracking-[0.8px] text-black bg-transparent';
+---
+
+<section class="bg-white px-[20px] pb-[160px] pt-[40px]" aria-label="Finpace modules" data-ps="src/components/home/ProductTabs.astro:ahlq5o">
+  <div class="mx-auto max-w-[980px]" data-ps="src/components/home/ProductTabs.astro:og04et">
+    <div role="tablist" aria-label="Finpace modules" class="inline-flex max-w-full flex-wrap gap-[0px] rounded-[20px] bg-[#f0f0f0] p-[10px]" data-ps="src/components/home/ProductTabs.astro:og04eu">
+      {
+        tabs.map((label, i) => (
+          <button type="button" role="tab" id={`tab-${i}`} aria-controls={`panel-${i}`} aria-selected={i === 1 ? 'true' : 'false'} tabindex={i === 1 ? 0 : -1} data-tab class={tabClass} data-ps={`src/components/home/ProductTabs.astro:a1lsln-${i}`}>
+            {label}
+          </button>
+        ))
+      }
+    </div>
+
+    <div id="panel-0" role="tabpanel" aria-labelledby="tab-0" data-panel hidden class="mt-[40px] max-w-[810px] pl-[20px]" data-ps="src/components/home/ProductTabs.astro:og04ev">
+      <h3 class="text-[40px] font-bold leading-[64px] text-black" data-ps="src/components/home/ProductTabs.astro:gkzpd3">Finpace Core</h3>
+      <p class="mt-[6px] text-[25px] font-semibold leading-[40px] text-black" data-ps="src/components/home/ProductTabs.astro:rtcn8y">A modern, API-first core banking foundation built for scale and speed.</p>
+      <p class="mt-[30px] text-[18px] leading-[27px] tracking-[0.9px] text-black" data-ps="src/components/home/ProductTabs.astro:rtcn8z">Finpace Core is a headless, API-driven system of record designed to integrate cleanly with downstream channels and third-party services. It supports high-throughput real-time processing, configurable onboarding and compliance workflows, unified customer and account views, and extensible product capabilities across accounts, wallets, and lending. Built for operational resilience, it enables institutions to launch and iterate products without compromising governance, performance, or control.</p>
+      <ul class="mt-[30px] list-disc pl-[22px]">
+        {coreBullets.map(([lead, rest]) => <li class={bulletClass} data-ps="src/components/home/ProductTabs.astro:1fkml3"><strong>{lead}</strong> {rest}</li>)}
+      </ul>
+    </div>
+
+    <div id="panel-1" role="tabpanel" aria-labelledby="tab-1" data-panel class="mt-[40px] max-w-[810px] pl-[20px]" data-ps="src/components/home/ProductTabs.astro:og04ew">
+      <h3 class="text-[40px] font-bold leading-[64px] text-black" data-ps="src/components/home/ProductTabs.astro:gkzpd2">Loan Origination</h3>
+      <p class="mt-[6px] text-[25px] font-semibold leading-[40px] text-black" data-ps="src/components/home/ProductTabs.astro:rtcn90">A high-performance loan platform engineered for mass origination and servicing.</p>
+      <p class="mt-[30px] text-[18px] leading-[27px] tracking-[0.9px] text-black" data-ps="src/components/home/ProductTabs.astro:rtcn91">Finpace provides an enterprise-grade loan management system designed to run large consumer credit portfolios with speed, control, and flexibility. It supports both short-term BNPL structures and long-term installment lending, with configurable product terms, disbursement options, and repayment cycles. Built for high-volume operations, Finpace enables scalable origination, automated servicing, and reliable close-of-business processing, while maintaining strong transaction integrity and operational resilience across regions.</p>
+      <ul class="mt-[30px] list-disc pl-[22px]">
+        {lendingBullets.map(([lead, rest]) => <li class={bulletClass} data-ps="src/components/home/ProductTabs.astro:1fkml2"><strong>{lead}</strong> {rest}</li>)}
+      </ul>
+    </div>
+
+    <div id="panel-2" role="tabpanel" aria-labelledby="tab-2" data-panel hidden class="mt-[40px] max-w-[810px] pl-[20px]" data-ps="src/components/home/ProductTabs.astro:og04ex">
+      <h3 class="text-[40px] font-bold leading-[64px] text-black" data-ps="src/components/home/ProductTabs.astro:gkzpd1">Payment Orchestration</h3>
+      <p class="mt-[6px] text-[25px] font-semibold leading-[40px] text-black" data-ps="src/components/home/ProductTabs.astro:rtcn92">Next-generation payment orchestration for modern rails and real-time operations.</p>
+      <p class="mt-[30px] text-[18px] leading-[27px] tracking-[0.9px] text-black" data-ps="src/components/home/ProductTabs.astro:se5glu">Finpace provides is a modern orchestration engine built to connect and run payment flows across multiple rails and providers. It supports secure, scalable, ISO 20022 aligned processing for use cases spanning instant payments, mobile money, and open banking. Beyond connectivity, Glide delivers real-time workflow orchestration, intelligent routing, transaction monitoring, and data streaming, enabling institutions to adapt quickly to new payment technologies, scheme requirements, and regulatory expectations.</p>
+      <ul class="mt-[30px] list-disc pl-[22px]">
+        {orchestrationBullets.map(([lead, rest]) => <li class={bulletClass} data-ps="src/components/home/ProductTabs.astro:tu01jz"><strong>{lead}</strong> {rest}</li>)}
+      </ul>
+    </div>
+  </div>
+</section>
+
+<script>
+  const tabs = Array.from(document.querySelectorAll<HTMLButtonElement>('[data-tab]'));
+  const panels = Array.from(document.querySelectorAll<HTMLElement>('[data-panel]'));
+
+  function select(index: number, focus = false) {
+    tabs.forEach((tab, n) => {
+      const on = n === index;
+      tab.setAttribute('aria-selected', String(on));
+      tab.tabIndex = on ? 0 : -1;
+      tab.classList.toggle('bg-white', on);
+      if (on && focus) tab.focus();
+    });
+    panels.forEach((panel, n) => {
+      panel.hidden = n !== index;
+    });
+  }
+
+  tabs.forEach((tab, n) => {
+    tab.addEventListener('click', () => select(n));
+    tab.addEventListener('keydown', (e) => {
+      if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+      e.preventDefault();
+      const step = e.key === 'ArrowRight' ? 1 : tabs.length - 1;
+      select((n + step) % tabs.length, true);
+    });
+  });
+
+  select(1);
+</script>

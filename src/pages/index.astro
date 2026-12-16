@@ -1,0 +1,40 @@
+---
+import { SITE } from '@/config/site';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Hero from '@/components/home/Hero.astro';
+import ProductList from '@/components/home/ProductList.astro';
+import Overview from '@/components/home/Overview.astro';
+import Platform from '@/components/home/Platform.astro';
+import ModernFinance from '@/components/home/ModernFinance.astro';
+import Halcyon from '@/components/home/Halcyon.astro';
+import ProductTabs from '@/components/home/ProductTabs.astro';
+import Quote from '@/components/home/Quote.astro';
+import Whitepaper from '@/components/home/Whitepaper.astro';
+import WhatsNew from '@/components/home/WhatsNew.astro';
+import LetsChat from '@/components/home/LetsChat.astro';
+---
+
+<BaseLayout
+  title={SITE.title}
+  description={SITE.description}
+  type="website"
+  jsonLd={{
+    '@context': 'https://schema.org',
+    '@type': 'Organization',
+    name: SITE.name,
+    url: new URL(Astro.url.pathname, SITE.url).toString(),
+    sameAs: Object.values(SITE.socials),
+  }}
+>
+  <Hero />
+  <ProductList />
+  <Overview />
+  <Platform />
+  <ModernFinance />
+  <Halcyon />
+  <ProductTabs />
+  <Quote />
+  <Whitepaper />
+  <WhatsNew />
+  <LetsChat />
+</BaseLayout>

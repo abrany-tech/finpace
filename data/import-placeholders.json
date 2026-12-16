@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "paths": [
+    "src/pages/post/communication-experience-and-the-future-of-digital-design.astro",
+    "src/pages/post/mcp-for-agent-access-banking.astro",
+    "src/pages/post/the-biggest-fintech-in-2030-will-be-an-ai-tool.astro"
+  ]
+}

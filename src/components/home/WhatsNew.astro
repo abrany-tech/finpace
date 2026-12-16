@@ -1,0 +1,45 @@
+---
+const posts = [
+  {
+    title: 'Communication Experience and the future of digital design',
+    href: '/post/communication-experience-and-the-future-of-digital-design',
+    src: 'https://pagesmith-cdn.com/1c8ab545/images/89a094_ee94cf884acb4847868f15f5c08f9060~mv2-16ea81-1276.webp',
+    width: 1276,
+    height: 768,
+  },
+  {
+    title: 'The biggest fintech in 2030 will be an AI tool',
+    href: '/post/the-biggest-fintech-in-2030-will-be-an-ai-tool',
+    src: 'https://pagesmith-cdn.com/1c8ab545/images/89a094_25f419cec7f14c61b292351fbe74981a~mv2-3e90f5-1276.webp',
+    width: 1276,
+    height: 768,
+  },
+  {
+    title: 'MCP for Agent-Access Banking',
+    href: '/post/mcp-for-agent-access-banking',
+    src: 'https://pagesmith-cdn.com/1c8ab545/images/89a094_bcc05c3be731477faf5b5af7c8f5517d~mv2-595738-1272.webp',
+    width: 1272,
+    height: 764,
+  },
+];
+---
+
+<section class="bg-white px-[20px] pb-[160px]" aria-labelledby="whats-new-title" data-ps="src/components/home/WhatsNew.astro:tl3ufb">
+  <div class="mx-auto max-w-[980px]" data-ps="src/components/home/WhatsNew.astro:nhaj68">
+    <h3 id="whats-new-title" class="text-[35px] font-bold leading-[49px] text-black" data-ps="src/components/home/WhatsNew.astro:ww6k99">What's new?</h3>
+    <div class="mt-[50px] grid gap-[12px] md:grid-cols-3" data-ps="src/components/home/WhatsNew.astro:nhaj67">
+      {
+        posts.map((post, __psIdx) => (
+          <article class="flex flex-col border border-[rgba(232,230,230,0.75)] bg-white" data-ps={`src/components/home/WhatsNew.astro:4ugv0-${__psIdx}`}>
+            <a href={post.href} class="block" data-ps={`src/components/home/WhatsNew.astro:33sguh-${__psIdx}`}>
+              <img src={post.src} alt={post.title} width={post.width} height={post.height} loading="lazy" class="aspect-[319/192] w-full object-cover" data-ps={`src/components/home/WhatsNew.astro:hokk5l-${__psIdx}`} />
+            </a>
+            <h2 class="p-[17px] text-[22px] font-semibold leading-[30.8px] text-black" data-ps={`src/components/home/WhatsNew.astro:wf4x4c-${__psIdx}`}>
+              <a href={post.href} data-ps={`src/components/home/WhatsNew.astro:33sgui-${__psIdx}`}>{post.title}</a>
+            </h2>
+          </article>
+        ))
+      }
+    </div>
+  </div>
+</section>

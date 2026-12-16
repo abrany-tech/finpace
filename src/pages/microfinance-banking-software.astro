@@ -1,0 +1,502 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+
+const title = 'Microfinance Software Platform | Lending, Accounts, Collections | Finpace';
+const description =
+  'Finpace provides microfinance software for MFIs and banks. Manage onboarding, accounts, loans, repayments, collections, and integrations with local rails.';
+
+const featureItems = [
+  {
+    src: 'https://pagesmith-cdn.com/1c8ab545/images/finpace-accounts-8aeafc-236.webp',
+    width: 236,
+    height: 268,
+    alt: 'Finpace product setup screen on a phone',
+    heading: 'Product setup and configuration',
+    points: [
+      'Define product templates, pricing rules, fee models, penalties, grace periods, and eligibility constraints.',
+      'Model products for individual and group lending.',
+      'Support multiple repayment frequencies and schedule calendars.',
+    ],
+  },
+  {
+    src: 'https://pagesmith-cdn.com/1c8ab545/images/finpace-cards-b2cffa-236.webp',
+    width: 236,
+    height: 268,
+    alt: 'Finpace cards and servicing screen on a phone',
+    heading: 'Origination and servicing workflows',
+    points: [
+      'Capture applications through digital channels or assisted workflows.',
+      'Track states from application to approval, disbursement, repayment, delinquency, restructure, and closure.',
+      'Enforce role based actions and approvals to match your control model.',
+    ],
+  },
+  {
+    src: 'https://pagesmith-cdn.com/1c8ab545/images/finpace-crypto-aa0fe6-222.webp',
+    width: 222,
+    height: 268,
+    alt: 'Finpace collections screen on a phone',
+    heading: 'Delinquency and collections',
+    points: [
+      'Define delinquency stages and triggers.',
+      'Support field collections and team based assignment.',
+      'Track outcomes and apply servicing actions without breaking balances.',
+    ],
+  },
+  {
+    src: 'https://pagesmith-cdn.com/1c8ab545/images/Finpace-microfinance-022055-221.webp',
+    width: 221,
+    height: 268,
+    alt: 'Finpace loan schedule screen on a phone',
+    heading: 'Loan schedule and repayment behavior',
+    points: [
+      'Support partial payments, overpayments, early settlement, and prepayment rules.',
+      'Apply payment allocation policies across principal, interest, fees, penalties, and charges.',
+      'Handle waivers, reversals, and corrections with auditable events.',
+    ],
+  },
+  {
+    src: 'https://pagesmith-cdn.com/1c8ab545/images/finpace-agent-banking-55c272-222.webp',
+    width: 222,
+    height: 268,
+    alt: 'Finpace ledger and reporting screen on a phone',
+    heading: 'Ledgers and financial reporting outputs',
+    points: [
+      'Produce postings suitable for finance workflows.',
+      'Preserve traceability across contract events, adjustments, and operational actions.',
+      'Support exports and event feeds into reporting pipelines.',
+    ],
+  },
+  {
+    src: 'https://pagesmith-cdn.com/1c8ab545/images/Finpace-microfinance-5f59c7-236.webp',
+    width: 236,
+    height: 268,
+    alt: 'Finpace customer accounts screen on a phone',
+    heading: 'Customer accounts and savings',
+    points: [
+      'Open and manage accounts with real time balance visibility.',
+      'Apply account level controls, holds, and fee rules.',
+      'Provide statements and transaction history across channels.',
+    ],
+  },
+];
+
+const integrations = [
+  {
+    src: 'https://pagesmith-cdn.com/1c8ab545/images/baas-api-9be1dd-244.webp',
+    alt: 'Banking partner API illustration',
+    heading: 'Banking partners',
+    text: 'Connect to sponsor bankins or settlement accounts where your operating model requires it.',
+  },
+  {
+    src: 'https://pagesmith-cdn.com/1c8ab545/images/Mobile-money-b03194-244.webp',
+    alt: 'Mobile money illustration',
+    heading: 'Mobile Money',
+    text: 'Disburse loans and collect repayments through domestic payment infrastructure and mobile money providers.',
+  },
+  {
+    src: 'https://pagesmith-cdn.com/1c8ab545/images/KYC-fc78cc-244.webp',
+    alt: 'Identity verification illustration',
+    heading: 'Identity verification',
+    text: 'Plug in your preferred KYC provider, or use your internal verification flow, while keeping onboarding consistent across channels.',
+  },
+  {
+    src: 'https://pagesmith-cdn.com/1c8ab545/images/credit-scoring-8a491b-244.webp',
+    alt: 'Credit scoring illustration',
+    heading: 'Credit bureaus',
+    text: 'Bring in bureau checks and external data sources as inputs for underwriting and portfolio decisions.',
+  },
+  {
+    src: 'https://pagesmith-cdn.com/1c8ab545/images/notifications-95db18-244.webp',
+    alt: 'Notifications illustration',
+    heading: 'Messaging and notifications',
+    text: 'Send reminders and servicing messages via SMS, WhatsApp, email, or push, using your existing providers.',
+  },
+  {
+    src: 'https://pagesmith-cdn.com/1c8ab545/images/microfinance-reporting-cce83b-244.webp',
+    alt: 'Reporting and analytics illustration',
+    heading: 'Reporting and analytics',
+    text: 'Export operational and portfolio data to BI tools or data platforms for performance monitoring and internal reporting.',
+  },
+];
+
+const tabLink =
+  'rounded-full px-6 py-2.5 text-base tracking-[0.8px] text-black transition-colors aria-selected:bg-white disabled:cursor-default disabled:text-black/45';
+---
+
+<BaseLayout headerVariant="solid" title={title} description={description}>
+  <div class="bg-white text-foreground" data-ps="src/pages/microfinance-banking-software.astro:jwia7f">
+    <!-- Hero -->
+    <section class="px-6 pt-20 pb-16 text-center md:pt-28 md:pb-24" data-ps="src/pages/microfinance-banking-software.astro:jc5y2k">
+      <h1 class="mx-auto max-w-4xl text-h1 leading-[1.1] font-extrabold tracking-tight" data-ps="src/pages/microfinance-banking-software.astro:czzwfb">
+        Microfinance software solutions for modern MFIs
+      </h1>
+      <p class="mx-auto mt-10 max-w-[720px] text-justify text-base leading-relaxed tracking-wide text-black md:text-lg" data-ps="src/pages/microfinance-banking-software.astro:2diaui">
+        Microfinance grows on trust, speed, and operational discipline. Finpace provides the banking and lending backbone microfinance institutions need to digitize onboarding, manage savings and loan portfolios, automate collections, and integrate with local payment ecosystems. Deliver inclusive financial services without building a patchwork of tools that breaks under scale.
+      </p>
+      <p class="mt-10" data-ps="src/pages/microfinance-banking-software.astro:2diauh">
+        <a href="/contact" class="text-xl font-extrabold text-black no-underline hover:underline md:text-2xl" data-ps="src/pages/microfinance-banking-software.astro:4xcpgy">Get a demo ➞</a>
+      </p>
+    </section>
+
+    <section class="px-6 pb-16 md:pb-24" data-ps="src/pages/microfinance-banking-software.astro:jc5y2j">
+      <div class="mx-auto max-w-[1313px]" data-ps="src/pages/microfinance-banking-software.astro:jwia7e">
+        <img
+          src="https://pagesmith-cdn.com/1c8ab545/images/microfinance-background-358393-1313.webp"
+          alt="Finpace mobile banking screens"
+          width="1313"
+          height="593"
+          loading="lazy"
+          class="h-auto w-full" data-ps="src/pages/microfinance-banking-software.astro:merem2" />
+      </div>
+    </section>
+
+    <!-- Core -->
+    <section class="px-6 pb-16" data-ps="src/pages/microfinance-banking-software.astro:jc5y2i">
+      <div class="mx-auto max-w-[980px] overflow-hidden bg-[#f8f8fd] pt-14 text-center" data-ps="src/pages/microfinance-banking-software.astro:jwia7d">
+        <h2 class="px-6 text-h2 leading-[1.5] font-extrabold tracking-[0.05em]" data-ps="src/pages/microfinance-banking-software.astro:roetnr">
+          Microfinance core built for real world operations
+        </h2>
+        <img
+          src="https://pagesmith-cdn.com/1c8ab545/images/microfinance-core-718276-980.webp"
+          alt="Isometric illustration of microfinance core records and a credit schedule"
+          width="980"
+          height="488"
+          loading="lazy"
+          class="mx-auto -mb-1 h-auto w-full max-w-[980px]" data-ps="src/pages/microfinance-banking-software.astro:merelg" />
+      </div>
+      <div class="mx-auto mt-16 max-w-[880px] space-y-8 text-lg leading-relaxed text-muted-foreground md:text-xl" data-ps="src/pages/microfinance-banking-software.astro:jwia7c">
+        <p data-ps="src/pages/microfinance-banking-software.astro:2diatv">
+          Finpace is designed for the realities of microfinance operations: cash heavy environments, agent networks, field officers, intermittent connectivity, and high volume repayment events. The platform supports both individual and group based models, while keeping contract states, balances, fees, and delinquency logic consistent across channels.
+        </p>
+        <p data-ps="src/pages/microfinance-banking-software.astro:2diatu">
+          Finpace helps you run one coherent system of record across onboarding, lending, collections, and reporting, so your team spends less time reconciling and more time expanding access.
+        </p>
+        <div data-ps="src/pages/microfinance-banking-software.astro:jwia7b">
+          <p data-ps="src/pages/microfinance-banking-software.astro:2diatt">Supporting capabilities commonly required in microfinance:</p>
+          <ul class="mt-2 list-disc space-y-1 pl-8">
+            <li data-ps="src/pages/microfinance-banking-software.astro:hkn9h5">Cash in and cash out via agents and branches</li>
+            <li data-ps="src/pages/microfinance-banking-software.astro:hkn9h6">Mobile money interoperability and wallet based repayments</li>
+            <li data-ps="src/pages/microfinance-banking-software.astro:hkn9h7">USSD support where smartphone adoption is uneven</li>
+            <li data-ps="src/pages/microfinance-banking-software.astro:hkn9h8">Configurable fees, penalties, waivers, restructures, and write offs</li>
+            <li data-ps="src/pages/microfinance-banking-software.astro:hkn9h9">Accounting grade postings and reconciliation outputs</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Proven success -->
+    <section class="px-6 py-16" data-ps="src/pages/microfinance-banking-software.astro:jc5y2h">
+      <div class="relative mx-auto max-w-[980px] overflow-hidden" data-ps="src/pages/microfinance-banking-software.astro:jwia7a">
+        <img
+          src="https://pagesmith-cdn.com/1c8ab545/images/Finpace-africa-21fd7e-980.webp"
+          alt="Map of Africa showing Finpace market coverage"
+          width="980"
+          height="492"
+          loading="lazy"
+          class="block h-auto w-full" data-ps="src/pages/microfinance-banking-software.astro:merelf" />
+        <div class="absolute inset-0 flex items-center pl-[8%]" data-ps="src/pages/microfinance-banking-software.astro:jwia79">
+          <h2 class="max-w-[46%] text-[clamp(1.6rem,1.1rem+2.2vw,3rem)] leading-[1.25] font-extrabold tracking-[0.05em]" data-ps="src/pages/microfinance-banking-software.astro:roetnq">
+            Proven success across diverse markets
+          </h2>
+        </div>
+      </div>
+      <div class="mx-auto mt-16 max-w-[880px] space-y-8 text-lg leading-relaxed text-muted-foreground md:text-xl" data-ps="src/pages/microfinance-banking-software.astro:jwia78">
+        <p data-ps="src/pages/microfinance-banking-software.astro:2diats">
+          In microfinance, reliability is a business requirement. Finpace is built to operate continuously in demanding environments with high transaction volumes, complex product variations, and evolving regulatory expectations. Clients use Finpace to reduce manual back office workload, shorten time to launch, and keep governance evidence intact as the portfolio grows.
+        </p>
+        <p data-ps="src/pages/microfinance-banking-software.astro:2diatr">
+          This is not a toolkit you assemble on your own. Finpace is delivered with the implementation discipline required for production lending, including configuration support, integration patterns, and operational readiness.
+        </p>
+      </div>
+    </section>
+
+    <!-- Overview -->
+    <section class="px-6 pt-8 pb-16" data-ps="src/pages/microfinance-banking-software.astro:jc5y2g">
+      <div class="mx-auto max-w-[880px]" data-ps="src/pages/microfinance-banking-software.astro:jwia77">
+        <p class="text-xl tracking-[0.05em]" data-ps="src/pages/microfinance-banking-software.astro:2diatq">Finpace overview</p>
+        <h2 class="mt-4 text-[clamp(1.6rem,1.2rem+1.4vw,2.2rem)] leading-[1.4] font-extrabold" data-ps="src/pages/microfinance-banking-software.astro:roetnp">
+          Reimagining the microfinance operating backbone
+        </h2>
+        <p class="mt-6 text-lg leading-relaxed text-muted-foreground md:text-xl" data-ps="src/pages/microfinance-banking-software.astro:2diatp">
+          Finpace supports the microfinance lifecycle end to end and connects to the rails and partners you depend on through a stable integration layer. It is built for institutions that need operational reliability first, not a demo.
+        </p>
+      </div>
+    </section>
+
+    <section class="px-6 pb-20" data-ps="src/pages/microfinance-banking-software.astro:jc5y1u">
+      <div class="relative mx-auto grid max-w-[980px] gap-x-20 gap-y-24 md:grid-cols-2" data-ps="src/pages/microfinance-banking-software.astro:jwia76">
+        <img
+          src="https://pagesmith-cdn.com/1c8ab545/images/and_edited_edited-b248f9-202.webp"
+          alt=""
+          aria-hidden="true"
+          width="202"
+          height="182"
+          loading="lazy"
+          class="pointer-events-none absolute top-[20rem] left-1/2 hidden w-[202px] -translate-x-1/2 md:block" data-ps="src/pages/microfinance-banking-software.astro:merele" />
+        {featureItems.map((item, __psIdx) => (
+          <article class="flex flex-col" data-ps={`src/pages/microfinance-banking-software.astro:ha8y8r-${__psIdx}`}>
+            <img src={item.src} alt={item.alt} width={item.width} height={item.height} loading="lazy" class="h-auto w-[236px] max-w-full" data-ps={`src/pages/microfinance-banking-software.astro:mereld-${__psIdx}`} />
+            <h3 class="mt-8 text-[clamp(1.6rem,1.2rem+1.2vw,2.2rem)] leading-[1.3] font-extrabold" data-ps={`src/pages/microfinance-banking-software.astro:soab3o-${__psIdx}`}>{item.heading}</h3>
+            <ul class="mt-5 list-disc space-y-2 pl-6 text-base leading-relaxed tracking-wide">
+              {item.points.map((point) => <li data-ps={`src/pages/microfinance-banking-software.astro:hkn9ha-${__psIdx}`}>{point}</li>)}
+            </ul>
+          </article>
+        ))}
+      </div>
+    </section>
+
+    <!-- Workspace tabs -->
+    <section class="px-6 py-16" data-ps="src/pages/microfinance-banking-software.astro:jc5y1t">
+      <div class="mx-auto max-w-[980px]" data-tab-group data-ps="src/pages/microfinance-banking-software.astro:jwia6k">
+        <div role="tablist" aria-label="Product views" class="inline-flex flex-wrap gap-1 rounded-[20px] bg-[#efefef] p-2" data-ps="src/pages/microfinance-banking-software.astro:jwia6j">
+          <button type="button" role="tab" id="ws-tab-mobile" aria-controls="ws-panel-mobile" aria-selected="false" tabindex="-1" class={tabLink} data-ps="src/pages/microfinance-banking-software.astro:ifqs8k">Mobile app</button>
+          <button type="button" role="tab" id="ws-tab-agent" aria-controls="ws-panel-agent" aria-selected="false" tabindex="-1" class={tabLink} disabled data-ps="src/pages/microfinance-banking-software.astro:ifqs8l">Agent tools</button>
+          <button type="button" role="tab" id="ws-tab-admin" aria-controls="ws-panel-admin" aria-selected="true" tabindex="0" class={tabLink} data-ps="src/pages/microfinance-banking-software.astro:ifqs8m">Admin back office</button>
+        </div>
+        <div id="ws-panel-mobile" role="tabpanel" aria-labelledby="ws-tab-mobile" class="mt-12 flex flex-col items-center gap-10 md:flex-row" hidden data-ps="src/pages/microfinance-banking-software.astro:jwia6i">
+          <img
+            src="https://pagesmith-cdn.com/1c8ab545/images/fintech-software-africa-3957a0-538.webp"
+            alt="Finpace mobile experience on a phone"
+            width="244"
+            height="148"
+            loading="lazy"
+            class="h-auto w-[244px] shrink-0" data-ps="src/pages/microfinance-banking-software.astro:merelc" />
+          <p class="text-xl leading-relaxed" data-ps="src/pages/microfinance-banking-software.astro:2diato">
+            Customer facing mobile experience for onboarding, savings, repayments, and statements. Supports both self serve and assisted journeys depending on your operating model.
+          </p>
+        </div>
+        <div id="ws-panel-admin" role="tabpanel" aria-labelledby="ws-tab-admin" class="mt-12 flex flex-col items-center gap-10 md:flex-row" data-ps="src/pages/microfinance-banking-software.astro:jwia6h">
+          <img
+            src="https://pagesmith-cdn.com/1c8ab545/images/89a094_4150ee793f4c4dbca047d5eecb74d662~mv2-f76d9f-322.webp"
+            alt="Finpace browser based admin workspace"
+            width="322"
+            height="206"
+            loading="lazy"
+            class="h-auto w-[322px] max-w-full shrink-0" data-ps="src/pages/microfinance-banking-software.astro:merelb" />
+          <p class="text-xl leading-relaxed" data-ps="src/pages/microfinance-banking-software.astro:2diatn">
+            A browser based workspace for portfolio oversight, servicing, collections management, case handling, and audit trails.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Integrations -->
+    <section class="px-6 py-16" data-ps="src/pages/microfinance-banking-software.astro:jc5y1s">
+      <div class="mx-auto max-w-[980px]" data-ps="src/pages/microfinance-banking-software.astro:jwia6g">
+        <h2 class="text-[clamp(1.8rem,1.4rem+1.4vw,2.5rem)] leading-tight font-extrabold" data-ps="src/pages/microfinance-banking-software.astro:roetn3">Integrations</h2>
+        <div class="mt-12 grid gap-x-10 gap-y-16 md:grid-cols-3" data-ps="src/pages/microfinance-banking-software.astro:jwia6f">
+          {integrations.map((item, __psIdx) => (
+            <div data-ps={`src/pages/microfinance-banking-software.astro:jwia6e-${__psIdx}`}>
+              <img src={item.src} alt={item.alt} width="244" height="244" loading="lazy" class="h-auto w-[244px] max-w-full" data-ps={`src/pages/microfinance-banking-software.astro:merela-${__psIdx}`} />
+              <h3 class="mt-6 text-xl leading-snug font-bold" data-ps={`src/pages/microfinance-banking-software.astro:soab3p-${__psIdx}`}>{item.heading}</h3>
+              <p class="mt-3 text-base leading-relaxed tracking-wide" data-ps={`src/pages/microfinance-banking-software.astro:2diatm-${__psIdx}`}>{item.text}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- Africa band -->
+    <section class="px-6 py-16" data-ps="src/pages/microfinance-banking-software.astro:jc5y1r">
+      <div class="relative mx-auto max-w-[980px] overflow-hidden" data-ps="src/pages/microfinance-banking-software.astro:jwia6d">
+        <img
+          src="https://pagesmith-cdn.com/1c8ab545/images/africa-experts_edited-b9afe2-980.webp"
+          alt="Smiling man in a navy blazer writing in a notebook"
+          width="980"
+          height="556"
+          loading="lazy"
+          class="block h-auto w-full" data-ps="src/pages/microfinance-banking-software.astro:merel9" />
+        <div class="absolute inset-0 pt-[6%] pl-[4%]" data-ps="src/pages/microfinance-banking-software.astro:jwia6c">
+          <h2 class="max-w-[52%] text-[clamp(1.6rem,1.1rem+2.2vw,3rem)] leading-[1.35] font-extrabold tracking-[0.05em]" data-ps="src/pages/microfinance-banking-software.astro:roetn2">
+            Build the future of banking in Africa
+          </h2>
+        </div>
+      </div>
+      <div class="mx-auto mt-16 max-w-[880px] text-lg leading-relaxed text-muted-foreground md:text-xl" data-ps="src/pages/microfinance-banking-software.astro:jwia6b">
+        <p data-ps="src/pages/microfinance-banking-software.astro:w5l09z">
+          Finpace is a software platform used to build and run digital financial products. For microfinance teams, it supports onboarding, basic accounts, loan servicing, collections workflows, and integrations with local payment rails and third party providers. It’s built for institutions that want a practical system they can implement and operate without overengineering.
+        </p>
+      </div>
+    </section>
+
+    <!-- Sharia / lending -->
+    <section class="px-6 pb-16" data-ps="src/pages/microfinance-banking-software.astro:jc5y1q">
+      <div class="relative mx-auto max-w-[980px] overflow-hidden" data-ps="src/pages/microfinance-banking-software.astro:jwia5p">
+        <img
+          src="https://pagesmith-cdn.com/1c8ab545/images/sharia-banking-de71d7-980.webp"
+          alt="Two men in white garments reviewing a tablet together"
+          width="980"
+          height="556"
+          loading="lazy"
+          class="block h-auto w-full" data-ps="src/pages/microfinance-banking-software.astro:merel8" />
+        <div class="absolute inset-0 pt-[6%] pl-[4%]" data-ps="src/pages/microfinance-banking-software.astro:jwia5o">
+          <h2 class="max-w-[50%] text-[clamp(1.6rem,1.1rem+2.2vw,3rem)] leading-[1.35] font-extrabold tracking-[0.05em]" data-ps="src/pages/microfinance-banking-software.astro:roetn1">
+            Microfinance core and lending
+          </h2>
+        </div>
+      </div>
+      <div class="mx-auto mt-16 max-w-[880px] text-lg leading-relaxed text-muted-foreground md:text-xl" data-ps="src/pages/microfinance-banking-software.astro:jwia5n">
+        <p data-ps="src/pages/microfinance-banking-software.astro:w5l09y">
+          Our software supports the core workflows microfinance teams run every day: customer onboarding, savings accounts, loan servicing, repayments, and basic collections tracking. It also connects to local payment rails and third party providers through APIs, so you can fit it into your existing setup.
+        </p>
+      </div>
+    </section>
+
+    <!-- Delivery models -->
+    <section class="px-6 py-16" data-ps="src/pages/microfinance-banking-software.astro:jc5y1p">
+      <div class="mx-auto max-w-[980px]" data-tab-group data-ps="src/pages/microfinance-banking-software.astro:jwia5m">
+        <h2 class="text-[clamp(1.8rem,1.4rem+1.4vw,2.5rem)] leading-tight font-extrabold" data-ps="src/pages/microfinance-banking-software.astro:roetn0">Flexible delivery models</h2>
+        <div role="tablist" aria-label="Delivery models" class="mt-10 inline-flex flex-wrap gap-1 rounded-[20px] bg-[#efefef] p-2" data-ps="src/pages/microfinance-banking-software.astro:jwia5l">
+          <button type="button" role="tab" id="dm-tab-cloud" aria-controls="dm-panel-cloud" aria-selected="false" tabindex="-1" class={tabLink} disabled data-ps="src/pages/microfinance-banking-software.astro:ifqs8n">Managed cloud</button>
+          <button type="button" role="tab" id="dm-tab-onprem" aria-controls="dm-panel-onprem" aria-selected="false" tabindex="-1" class={tabLink} disabled data-ps="src/pages/microfinance-banking-software.astro:ifqs8o">On-Premise</button>
+          <button type="button" role="tab" id="dm-tab-source" aria-controls="dm-panel-source" aria-selected="true" tabindex="0" class={tabLink} data-ps="src/pages/microfinance-banking-software.astro:ifqs8p">Source Code</button>
+        </div>
+        <div id="dm-panel-source" role="tabpanel" aria-labelledby="dm-tab-source" class="mt-12 max-w-[880px] pl-4 text-lg leading-relaxed md:text-xl" data-ps="src/pages/microfinance-banking-software.astro:jwia5k">
+          <p data-ps="src/pages/microfinance-banking-software.astro:w5l09x">
+            Finpace can be delivered with source code for organizations that need maximum control and long-term ownership. This allows your team to extend the platform, maintain it internally, and run your own release cycle, while keeping the option to use Finpace for implementation support, knowledge transfer, and ongoing advisory as needed.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Clients -->
+    <section class="bg-black px-6 py-20 text-white" data-ps="src/pages/microfinance-banking-software.astro:jc5y1o">
+      <div class="mx-auto grid max-w-[1000px] items-center gap-12 md:grid-cols-2" data-ps="src/pages/microfinance-banking-software.astro:jwia5j">
+        <div data-ps="src/pages/microfinance-banking-software.astro:jwia5i">
+          <p class="text-xl tracking-[0.05em]" data-ps="src/pages/microfinance-banking-software.astro:w5l09w">Our clients</p>
+          <h2 class="mt-4 text-[clamp(1.6rem,1.2rem+1vw,2.1rem)] leading-tight font-extrabold" data-ps="src/pages/microfinance-banking-software.astro:roetmz">
+            Microfinance institutions and digital lenders
+          </h2>
+          <p class="mt-8 text-base leading-relaxed tracking-wide md:text-lg" data-ps="src/pages/microfinance-banking-software.astro:w5l09v">
+            Finpace supports MFIs and lenders modernizing their operating model across onboarding, savings, lending, and collections, while maintaining control over product design and risk policies.
+          </p>
+        </div>
+        <img
+          src="https://pagesmith-cdn.com/1c8ab545/images/microfinance-collections-aebf00-398.webp"
+          alt="Customer service agent with headset beside a collections strategy form"
+          width="398"
+          height="398"
+          loading="lazy"
+          class="h-auto w-full max-w-[398px] justify-self-center md:justify-self-end" data-ps="src/pages/microfinance-banking-software.astro:merel7" />
+      </div>
+    </section>
+
+    <!-- Why Finpace -->
+    <section class="px-6 py-20" data-ps="src/pages/microfinance-banking-software.astro:jc5y1n">
+      <div class="mx-auto max-w-[980px]" data-ps="src/pages/microfinance-banking-software.astro:jwia5h">
+        <h2 class="text-[clamp(1.8rem,1.4rem+1.4vw,2.5rem)] leading-tight font-extrabold" data-ps="src/pages/microfinance-banking-software.astro:roetmy">Why Finpace?</h2>
+        <div class="mt-10 grid gap-6 md:grid-cols-2" data-ps="src/pages/microfinance-banking-software.astro:jwia5g">
+          <div class="relative flex min-h-[520px] overflow-hidden" data-ps="src/pages/microfinance-banking-software.astro:fearzg">
+            <img
+              src="https://pagesmith-cdn.com/1c8ab545/images/Pile-of-mail-waiting-to-be-sorted-and-sh-9f02f6-467.webp"
+              alt=""
+              width="467"
+              height="701"
+              loading="lazy"
+              class="absolute inset-0 h-full w-full object-cover" data-ps="src/pages/microfinance-banking-software.astro:merekl" />
+            <div class="absolute inset-0 bg-black/60" data-ps="src/pages/microfinance-banking-software.astro:fearzh"></div>
+            <div class="relative p-10 text-white" data-ps="src/pages/microfinance-banking-software.astro:fearzi">
+              <h3 class="text-3xl leading-tight font-extrabold" data-ps="src/pages/microfinance-banking-software.astro:soab3q">End-to-end delivery</h3>
+              <p class="mt-6 text-base leading-relaxed tracking-wide" data-ps="src/pages/microfinance-banking-software.astro:w5l09u">
+                Finpace is delivered as an implementation, not just a software handover. We support you through scoping, configuration, environment setup, and the integrations required for go live. After launch, we provide a structured path for upgrades, support, and incremental rollout as you add products, channels, or countries.
+              </p>
+            </div>
+          </div>
+          <div class="flex flex-col gap-6" data-ps="src/pages/microfinance-banking-software.astro:fearzj">
+            <div class="bg-[#efefef] p-10" data-ps="src/pages/microfinance-banking-software.astro:fearzk">
+              <h3 class="text-3xl leading-tight font-extrabold" data-ps="src/pages/microfinance-banking-software.astro:soab3r">Regional experience</h3>
+              <p class="mt-6 text-base leading-relaxed tracking-wide" data-ps="src/pages/microfinance-banking-software.astro:w5l09t">
+                Finpace operates across multiple markets with different payment rails, KYC approaches, and reporting expectations. This helps microfinance teams reduce delivery risk and choose integration and operating patterns that fit local realities.
+              </p>
+            </div>
+            <div class="bg-[#efefef] p-10" data-ps="src/pages/microfinance-banking-software.astro:fearzl">
+              <h3 class="text-3xl leading-tight font-extrabold" data-ps="src/pages/microfinance-banking-software.astro:soab3s">Local partnerships</h3>
+              <p class="mt-6 text-base leading-relaxed tracking-wide" data-ps="src/pages/microfinance-banking-software.astro:w5l09s">
+                Finpace works with local partners when a market requires it. This can include payment providers, identity services, and implementation partners, depending on your country, timelines, and delivery model.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonial -->
+    <section class="px-6 py-16 md:py-24" data-ps="src/pages/microfinance-banking-software.astro:jc5y1m">
+      <figure class="mx-auto flex max-w-[980px] flex-col gap-10 md:flex-row md:items-center">
+        <img
+          src="https://pagesmith-cdn.com/1c8ab545/images/infinitybank-863154-163.webp"
+          alt="Omar El-Sayed"
+          width="163"
+          height="163"
+          loading="lazy"
+          class="h-40 w-40 shrink-0 rounded-full object-cover" data-ps="src/pages/microfinance-banking-software.astro:merekk" />
+        <blockquote class="text-2xl leading-snug font-bold md:text-[2.2rem]">
+          <p data-ps="src/pages/microfinance-banking-software.astro:w5l09r">
+            “What changed for us was technical clarity. Customer records, loan states, and repayment events sit in one system, so downstream reporting and integrations are simpler. We stopped reconciling multiple sources of truth and started building on one consistent dataset.”
+          </p>
+          <figcaption class="mt-6 text-base font-bold">- Omar El-Sayed, Head of Technology at Meridian Digital Bank</figcaption>
+        </blockquote>
+      </figure>
+    </section>
+
+    <!-- Scale -->
+    <section class="px-6 pb-20" data-ps="src/pages/microfinance-banking-software.astro:1o13m5">
+      <div class="relative mx-auto max-w-[980px] overflow-hidden bg-[#efefef] p-10 md:p-16 md:pb-0" data-ps="src/pages/microfinance-banking-software.astro:fearzm">
+        <h2 class="max-w-[55%] text-3xl leading-tight font-extrabold md:text-4xl" data-ps="src/pages/microfinance-banking-software.astro:roetmx">Built to scale with your portfolio</h2>
+        <p class="mt-8 max-w-[42%] text-lg leading-relaxed tracking-wide md:text-xl" data-ps="src/pages/microfinance-banking-software.astro:w5l09q">
+          Finpace supports microfinance teams as they grow from a small loan book to higher volumes. Core workflows stay in one system, integrations are handled through APIs, and operational teams get the tools to manage servicing and collections without constant manual work.
+        </p>
+        <img
+          src="https://pagesmith-cdn.com/1c8ab545/images/fintech-software-africa-3957a0-538.webp"
+          alt="Finpace dashboard with accounts and a phone showing transactions"
+          width="538"
+          height="326"
+          loading="lazy"
+          class="mt-10 h-auto w-full md:absolute md:right-0 md:bottom-0 md:mt-0 md:w-[55%] md:max-w-[538px]" data-ps="src/pages/microfinance-banking-software.astro:merekj" />
+        <div class="pb-10 md:hidden" data-ps="src/pages/microfinance-banking-software.astro:fearzn"></div>
+      </div>
+    </section>
+
+    <!-- Closing band -->
+    <section class="px-6 pb-24" data-ps="src/pages/microfinance-banking-software.astro:jc5y1l">
+      <div class="relative mx-auto max-w-[1560px] overflow-hidden py-24 md:py-32" data-ps="src/pages/microfinance-banking-software.astro:fearzo">
+        <img
+          src="https://pagesmith-cdn.com/1c8ab545/images/89a094_f080f11eab384a8b86a270ab875e5512~mv2-bcf209-1536.webp"
+          alt=""
+          aria-hidden="true"
+          width="1920"
+          height="434"
+          loading="lazy"
+          class="absolute inset-0 h-full w-full object-cover" data-ps="src/pages/microfinance-banking-software.astro:mereki" />
+        <div class="relative px-8 md:pl-[27%] md:pr-8" data-ps="src/pages/microfinance-banking-software.astro:fearzp">
+          <h2 class="text-4xl leading-tight font-extrabold md:text-5xl" data-ps="src/pages/microfinance-banking-software.astro:roetmw">Let’s build the future of banking together</h2>
+          <p class="mt-8 max-w-md text-lg leading-relaxed font-semibold" data-ps="src/pages/microfinance-banking-software.astro:w5l094">
+            Whether you’re scaling what works or starting something new, we’re here to help. Book a discovery session and explore what’s possible with Finpace.
+          </p>
+          <p class="mt-8" data-ps="src/pages/microfinance-banking-software.astro:w5l093">
+            <a href="/contact" class="text-lg font-extrabold text-black no-underline hover:underline" data-ps="src/pages/microfinance-banking-software.astro:4xcpgz">Get in touch ➞</a>
+          </p>
+        </div>
+      </div>
+    </section>
+  </div>
+</BaseLayout>
+
+<script>
+  document.querySelectorAll('[data-tab-group]').forEach((group) => {
+    const tabs = Array.from(group.querySelectorAll('[role="tab"]'));
+    const select = (selected) => {
+      tabs.forEach((tab) => {
+        const on = tab === selected;
+        tab.setAttribute('aria-selected', String(on));
+        tab.tabIndex = on ? 0 : -1;
+        const panel = document.getElementById(tab.getAttribute('aria-controls') || '');
+        if (panel) panel.hidden = !on;
+      });
+    };
+    tabs.forEach((tab) => {
+      if (tab.disabled) return;
+      tab.addEventListener('click', () => select(tab));
+    });
+  });
+</script>

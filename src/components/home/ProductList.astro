@@ -1,0 +1,37 @@
+---
+const left = [
+  { label: 'Retail banking', href: '/retail-bank' },
+  { label: 'Super app platform', href: '/super-app-platform-africa' },
+  { label: 'Loan origination', href: '/loan-origination' },
+  { label: 'Digital assets', href: '/digital-assets' },
+  { label: 'Wealth management', href: '/wealth' },
+];
+const right = [
+  { label: 'Islamic finance', href: '/islamic-banking' },
+  { label: 'Lenders', href: '/lenders' },
+  { label: 'Neobank for Africa', href: '/neobank-software-africa' },
+  { label: 'Microfinance', href: '/microfinance-banking-software' },
+  { label: 'Credit unions', href: '/credit-unions' },
+];
+const linkClass = 'block text-[40px] font-semibold leading-[64px] text-[#282626] max-md:text-[30px] max-md:leading-[48px]';
+---
+
+<section class="bg-white px-[20px] pb-[120px] pt-[100px]" aria-label="Solutions" data-ps="src/components/home/ProductList.astro:h942of">
+  <div class="mx-auto max-w-[980px]" data-ps="src/components/home/ProductList.astro:f4khqg">
+    <div class="grid grid-cols-1 md:grid-cols-[520px_1fr] md:pl-[17px]" data-ps="src/components/home/ProductList.astro:f4khqf">
+      <ul>
+        {left.map((l) => <li data-ps="src/components/home/ProductList.astro:93rvgm"><a href={l.href} class={linkClass} data-ps="src/components/home/ProductList.astro:kczf1o">{l.label}</a></li>)}
+      </ul>
+      <ul>
+        {right.map((l) => <li data-ps="src/components/home/ProductList.astro:93rvgl"><a href={l.href} class={linkClass} data-ps="src/components/home/ProductList.astro:kczf1n">{l.label}</a></li>)}
+      </ul>
+    </div>
+    <img
+      src="https://pagesmith-cdn.com/1c8ab545/images/finpace-mena-partners-308440-909.webp"
+      alt="Partner logos: MENA Fintech Association, FintechSaudi, Africa Fintech Network, Union of Arab Banks, FinTechNGR"
+      width="909"
+      height="64"
+      loading="lazy"
+      class="mx-auto mt-[140px] block h-[64px] w-[909px] max-w-full object-cover" data-ps="src/components/home/ProductList.astro:q1alle" />
+  </div>
+</section>

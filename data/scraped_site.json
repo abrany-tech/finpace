@@ -1,0 +1,479 @@
+{
+  "success": true,
+  "url": "https://www.finpace.tech/",
+  "structured": {
+    "title": "AI-First Banking Software | Finpace",
+    "description": "AI-powered banking software technology platform. Embrace the advantages of AI/ML technology to build future-proof banking solutions with Finpace. ",
+    "url": "https://www.finpace.tech/",
+    "imageCount": 33,
+    "branding": {
+      "colors": {
+        "primary": "#61FFDA",
+        "secondary": "#DF3131",
+        "accent": "#61FFDA",
+        "background": "#FFFFFF",
+        "textPrimary": "#000000",
+        "link": "#61FFDA"
+      },
+      "typography": {
+        "fontFamilies": {
+          "primary": "Inter",
+          "heading": "Inter"
+        },
+        "fontStacks": {
+          "heading": [
+            "wfont_c79f9d_03cbc78483fc4a3cb21c18905add3f2d",
+            "wf_03cbc78483fc4a3cb21c18905",
+            "Inter"
+          ],
+          "body": [
+            "Arial",
+            "Helvetica",
+            "sans-serif"
+          ],
+          "paragraph": [
+            "wfont_be7047_92ac610ed16a46cabed20026cdc7e551",
+            "wf_92ac610ed16a46cabed20026c",
+            "Inter"
+          ]
+        },
+        "fontSizes": {
+          "h1": "75px",
+          "h2": "22px",
+          "body": "18px"
+        }
+      },
+      "spacing": {
+        "baseUnit": 4,
+        "borderRadius": "0px"
+      },
+      "logo": "https://static.wixstatic.com/media/89a094_616ea83e4a47439db6d3b2d117ba4024~mv2.png/v1/fill/w_123,h_44,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/89a094_616ea83e4a47439db6d3b2d117ba4024~mv2.png",
+      "favicon": "https://static.wixstatic.com/media/89a094_768d757c4c4f488f95e42a0d4ab98141%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/89a094_768d757c4c4f488f95e42a0d4ab98141%7Emv2.png",
+      "faviconCdn": "https://pagesmith-cdn.com/1c8ab545/images/89a094_768d757c4c4f488f95e42a0d4ab98141~mv2-cf5712-192.webp"
+    },
+    "pages": [
+      {
+        "slug": "index",
+        "path": "/",
+        "title": "AI-First Banking Software | Finpace",
+        "file": "data/pages/index.md"
+      }
+    ],
+    "availablePages": [
+      {
+        "path": "/mcp/",
+        "label": "Mcp",
+        "slug": "mcp",
+        "scraped": false,
+        "group": "main"
+      },
+      {
+        "path": "/mcp-services-financial-institutions/",
+        "label": "Mcp Services Financial Institutions",
+        "slug": "mcp-services-financial-institutions",
+        "scraped": false,
+        "group": "main"
+      },
+      {
+        "path": "/agent-ui/",
+        "label": "Agent Ui",
+        "slug": "agent-ui",
+        "scraped": false,
+        "group": "main"
+      },
+      {
+        "path": "/ai-shield/",
+        "label": "Ai Shield",
+        "slug": "ai-shield",
+        "scraped": false,
+        "group": "main"
+      },
+      {
+        "path": "/halcyon/",
+        "label": "Halcyon",
+        "slug": "halcyon",
+        "scraped": false,
+        "group": "main"
+      },
+      {
+        "path": "/retail-bank/",
+        "label": "Retail Bank",
+        "slug": "retail-bank",
+        "scraped": false,
+        "group": "main"
+      },
+      {
+        "path": "/business-banking/",
+        "label": "Business Banking",
+        "slug": "business-banking",
+        "scraped": false,
+        "group": "main"
+      },
+      {
+        "path": "/loan-origination/",
+        "label": "Loan Origination",
+        "slug": "loan-origination",
+        "scraped": false,
+        "group": "main"
+      },
+      {
+        "path": "/digital-assets/",
+        "label": "Digital Assets",
+        "slug": "digital-assets",
+        "scraped": false,
+        "group": "main"
+      },
+      {
+        "path": "/islamic-banking/",
+        "label": "Islamic Banking",
+        "slug": "islamic-banking",
+        "scraped": false,
+        "group": "main"
+      },
+      {
+        "path": "/banks/",
+        "label": "Banks",
+        "slug": "banks",
+        "scraped": false,
+        "group": "main"
+      },
+      {
+        "path": "/credit-unions/",
+        "label": "Credit Unions",
+        "slug": "credit-unions",
+        "scraped": false,
+        "group": "main"
+      },
+      {
+        "path": "/lenders/",
+        "label": "Lenders",
+        "slug": "lenders",
+        "scraped": false,
+        "group": "main"
+      },
+      {
+        "path": "/wealth/",
+        "label": "Wealth",
+        "slug": "wealth",
+        "scraped": false,
+        "group": "main"
+      },
+      {
+        "path": "/microfinance/",
+        "label": "Microfinance",
+        "slug": "microfinance",
+        "scraped": false,
+        "group": "main"
+      },
+      {
+        "path": "/about/",
+        "label": "About",
+        "slug": "about",
+        "scraped": false,
+        "group": "main"
+      },
+      {
+        "path": "/contact/",
+        "label": "Contact",
+        "slug": "contact",
+        "scraped": false,
+        "group": "main"
+      },
+      {
+        "path": "/super-app-platform-africa/",
+        "label": "Super App Platform Africa",
+        "slug": "super-app-platform-africa",
+        "scraped": false,
+        "group": "other"
+      },
+      {
+        "path": "/mcp-in-banking/",
+        "label": "Mcp In Banking",
+        "slug": "mcp-in-banking",
+        "scraped": false,
+        "group": "other"
+      },
+      {
+        "path": "/check-payments/",
+        "label": "Check Payments",
+        "slug": "check-payments",
+        "scraped": false,
+        "group": "other"
+      },
+      {
+        "path": "/digital-banking-software-egypt/",
+        "label": "Digital Banking Software Egypt",
+        "slug": "digital-banking-software-egypt",
+        "scraped": false,
+        "group": "other"
+      },
+      {
+        "path": "/lebanon-neobank-software/",
+        "label": "Lebanon Neobank Software",
+        "slug": "lebanon-neobank-software",
+        "scraped": false,
+        "group": "other"
+      },
+      {
+        "path": "/privacy-policy/",
+        "label": "Privacy Policy",
+        "slug": "privacy-policy",
+        "scraped": false,
+        "group": "other"
+      },
+      {
+        "path": "/clients/",
+        "label": "Clients",
+        "slug": "clients",
+        "scraped": false,
+        "group": "other"
+      },
+      {
+        "path": "/core-banking-software-saudi-arabia/",
+        "label": "Core Banking Software Saudi Arabia",
+        "slug": "core-banking-software-saudi-arabia",
+        "scraped": false,
+        "group": "other"
+      },
+      {
+        "path": "/crypto-fiat-payments-infrastructure/",
+        "label": "Crypto Fiat Payments Infrastructure",
+        "slug": "crypto-fiat-payments-infrastructure",
+        "scraped": false,
+        "group": "other"
+      },
+      {
+        "path": "/terms-and-conditions/",
+        "label": "Terms And Conditions",
+        "slug": "terms-and-conditions",
+        "scraped": false,
+        "group": "other"
+      },
+      {
+        "path": "/ai-islamic-finance-microloans-africa/",
+        "label": "Ai Islamic Finance Microloans Africa",
+        "slug": "ai-islamic-finance-microloans-africa",
+        "scraped": false,
+        "group": "other"
+      },
+      {
+        "path": "/neobank-existing-core/",
+        "label": "Neobank Existing Core",
+        "slug": "neobank-existing-core",
+        "scraped": false,
+        "group": "other"
+      },
+      {
+        "path": "/youth-banking-platform/",
+        "label": "Youth Banking Platform",
+        "slug": "youth-banking-platform",
+        "scraped": false,
+        "group": "other"
+      },
+      {
+        "path": "/modern-slavery/",
+        "label": "Modern Slavery",
+        "slug": "modern-slavery",
+        "scraped": false,
+        "group": "other"
+      },
+      {
+        "path": "/ksa-wallet-business-retail/",
+        "label": "Ksa Wallet Business Retail",
+        "slug": "ksa-wallet-business-retail",
+        "scraped": false,
+        "group": "other"
+      },
+      {
+        "path": "/intelligent-financial-inclusion-africa/",
+        "label": "Intelligent Financial Inclusion Africa",
+        "slug": "intelligent-financial-inclusion-africa",
+        "scraped": false,
+        "group": "other"
+      },
+      {
+        "path": "/microfinance-banking-software/",
+        "label": "Microfinance Banking Software",
+        "slug": "microfinance-banking-software",
+        "scraped": false,
+        "group": "other"
+      },
+      {
+        "path": "/neobank-software-africa/",
+        "label": "Neobank Software Africa",
+        "slug": "neobank-software-africa",
+        "scraped": false,
+        "group": "other"
+      },
+      {
+        "path": "/blog/",
+        "label": "Blog",
+        "slug": "blog",
+        "scraped": false,
+        "group": "other"
+      },
+      {
+        "path": "/10-top-platforms-for-microfinance-2026/",
+        "label": "10 Top Platforms For Microfinance 2026",
+        "slug": "10-top-platforms-for-microfinance-2026",
+        "scraped": false,
+        "group": "other"
+      },
+      {
+        "path": "/post/inside-the-core-p-3-configurable-lending-products-without-forking-the-loan-book/",
+        "label": "Inside The Core P 3 Configurable Lending Products Without Forking The Loan Book",
+        "slug": "post-inside-the-core-p-3-configurable-lending-products-without-forking-the-loan-book",
+        "scraped": false,
+        "group": "collection",
+        "collection": "/post/"
+      },
+      {
+        "path": "/post/agentic-ux-in-banking-how-finpace-brings-intelligence-to-everyday-interactions/",
+        "label": "Agentic Ux In Banking How Finpace Brings Intelligence To Everyday Interactions",
+        "slug": "post-agentic-ux-in-banking-how-finpace-brings-intelligence-to-everyday-interactions",
+        "scraped": false,
+        "group": "collection",
+        "collection": "/post/"
+      },
+      {
+        "path": "/post/the-biggest-fintech-in-2030-will-be-an-ai-tool/",
+        "label": "The Biggest Fintech In 2030 Will Be An Ai Tool",
+        "slug": "post-the-biggest-fintech-in-2030-will-be-an-ai-tool",
+        "scraped": false,
+        "group": "collection",
+        "collection": "/post/"
+      },
+      {
+        "path": "/post/mcp-the-next-standard-for-financial-connectivity-beyond-apis/",
+        "label": "Mcp The Next Standard For Financial Connectivity Beyond Apis",
+        "slug": "post-mcp-the-next-standard-for-financial-connectivity-beyond-apis",
+        "scraped": false,
+        "group": "collection",
+        "collection": "/post/"
+      },
+      {
+        "path": "/post/finpace-brings-a-sharia-compliant-bnpl-foundation-to-ksa-and-the-uae/",
+        "label": "Finpace Brings A Sharia Compliant Bnpl Foundation To Ksa And The Uae",
+        "slug": "post-finpace-brings-a-sharia-compliant-bnpl-foundation-to-ksa-and-the-uae",
+        "scraped": false,
+        "group": "collection",
+        "collection": "/post/"
+      },
+      {
+        "path": "/post/inside-the-core-p-1-the-lending-engine/",
+        "label": "Inside The Core P 1 The Lending Engine",
+        "slug": "post-inside-the-core-p-1-the-lending-engine",
+        "scraped": false,
+        "group": "collection",
+        "collection": "/post/"
+      },
+      {
+        "path": "/post/one-intelligent-app-how-agentic-ui-can-cut-banking-costs-while-expanding-services/",
+        "label": "One Intelligent App How Agentic Ui Can Cut Banking Costs While Expanding Services",
+        "slug": "post-one-intelligent-app-how-agentic-ui-can-cut-banking-costs-while-expanding-services",
+        "scraped": false,
+        "group": "collection",
+        "collection": "/post/"
+      },
+      {
+        "path": "/post/communication-experience-and-the-future-of-digital-design/",
+        "label": "Communication Experience And The Future Of Digital Design",
+        "slug": "post-communication-experience-and-the-future-of-digital-design",
+        "scraped": false,
+        "group": "collection",
+        "collection": "/post/"
+      },
+      {
+        "path": "/post/inside-the-core-p-4-modernizing-microfinance-core-operations/",
+        "label": "Inside The Core P 4 Modernizing Microfinance Core Operations",
+        "slug": "post-inside-the-core-p-4-modernizing-microfinance-core-operations",
+        "scraped": false,
+        "group": "collection",
+        "collection": "/post/"
+      },
+      {
+        "path": "/post/inside-the-core-p-2-origination-to-servicing-without-the-gap/",
+        "label": "Inside The Core P 2 Origination To Servicing Without The Gap",
+        "slug": "post-inside-the-core-p-2-origination-to-servicing-without-the-gap",
+        "scraped": false,
+        "group": "collection",
+        "collection": "/post/"
+      },
+      {
+        "path": "/post/artificial-intelligence-in-islamic-finance/",
+        "label": "Artificial Intelligence In Islamic Finance",
+        "slug": "post-artificial-intelligence-in-islamic-finance",
+        "scraped": false,
+        "group": "collection",
+        "collection": "/post/"
+      },
+      {
+        "path": "/post/multi-country-financial-services-in-africa/",
+        "label": "Multi Country Financial Services In Africa",
+        "slug": "post-multi-country-financial-services-in-africa",
+        "scraped": false,
+        "group": "collection",
+        "collection": "/post/"
+      },
+      {
+        "path": "/post/mcp-for-agent-access-banking/",
+        "label": "Mcp For Agent Access Banking",
+        "slug": "post-mcp-for-agent-access-banking",
+        "scraped": false,
+        "group": "collection",
+        "collection": "/post/"
+      }
+    ],
+    "siteStructure": {
+      "mainNavPaths": [
+        "/mcp/",
+        "/mcp-services-financial-institutions/",
+        "/agent-ui/",
+        "/ai-shield/",
+        "/halcyon/",
+        "/retail-bank/",
+        "/business-banking/",
+        "/loan-origination/",
+        "/digital-assets/",
+        "/islamic-banking/",
+        "/banks/",
+        "/credit-unions/",
+        "/lenders/",
+        "/wealth/",
+        "/microfinance/",
+        "/about/",
+        "/contact/"
+      ],
+      "footerPaths": [
+        "/blog/",
+        "/digital-banking-software-egypt/",
+        "/core-banking-software-saudi-arabia/",
+        "/neobank-existing-core/",
+        "/youth-banking-platform/",
+        "/mcp-in-banking/",
+        "/privacy-policy/",
+        "/terms-and-conditions/",
+        "/modern-slavery/"
+      ],
+      "otherLanguageRoots": []
+    },
+    "pageInventory": "17 main navigation pages; 20 other pages; post (13 pages)"
+  },
+  "metadata": {
+    "scraper": "firecrawl-crawl-endpoint",
+    "timestamp": "2026-11-27T05:47:23.812Z",
+    "homepageContentLength": 11804,
+    "imageCount": 33,
+    "hasBranding": true,
+    "hasElementorEnrichment": false,
+    "hasVisibleIr": false,
+    "pagesDiscovered": 50,
+    "pagesScraped": 1,
+    "screenshotUrl": "https://storage.googleapis.com/firecrawl-scrape-media/screenshot-b9ed121a-6749-4335-ba67-a103f80d98e1.png?GoogleAccessId=fire-engine%40firecrawl.iam.gserviceaccount.com&Expires=1796363232&Signature=XcKSk7seHPOEi1L4eE%2BNCyzM4P3xqHMa%2F%2Bnm6PnkleI%2BwRV50BWfvaaua7lX1pYQQY1DQmcIYaE7bxD2mb%2BOn%2FpKVmIRELpzWu%2BGrX35S8%2BhNzf7otVE7bcZ51cWI%2FrKKMonVykxrn0bM1n13PTP3bvN5sqm9%2FVxmb%2FYK1Se%2FLvUyHaCJwYRIF5QFLSJ5FqZMlVkWg%2BIRK82q38E4N5JXyMbIC0OiEmCU5O5bTY7x5fows7k6IDbtlWfdakaLmDHXaP1Q%2Ff9hD0WmYgh9c8YhS6CPXp2%2BGZUNNAIYrbKtsoj41achQWqZSlEcB7J0xtcFNCkjLl9wym8IU1tOOFQrQ%3D%3D",
+    "viewportScreenshots": [
+      "https://storage.googleapis.com/firecrawl-scrape-media/screenshot-07a33ea7-ee67-4a99-a35c-8c4c6d63e72c.png?GoogleAccessId=fire-engine%40firecrawl.iam.gserviceaccount.com&Expires=1796363233&Signature=ToeRbHzvWACHAVeBg66WF9nUnwk1xsw86lsePxjb3g7%2B3Y0eaiy7eO1ZIFq5IT3AOCgmdFOa9zBYZwtTteAFQFnAn10JZ6BfH5weEHdEcLYQS1LurFK2x7lA2L8ncNLPt8YswR7gJfymtJZLN3gSdkzlTazSTjyBcxMAVsp72fhhPpYzbmbUZeb2V1PueznX1iwTZISsTqsbgoXVnEq6BIH4CxfH%2Fk1aSzEy9eTGtroSGt6gEVNlOFKX9fwhtcNuEdASUt8G46CuaRmx539Ha4eydiuvgh%2FhQC1I6quFhFppcx3XLXbqW78DLzGbPqNOsBrFdc%2BEhg4wW8dpAF0P1g%3D%3D",
+      "https://storage.googleapis.com/firecrawl-scrape-media/screenshot-ba29d5dd-6228-4d97-9c5b-4dbd29aa84c7.png?GoogleAccessId=fire-engine%40firecrawl.iam.gserviceaccount.com&Expires=1796363236&Signature=tOvtg05uLBy6ZJA6%2BopHX0SbNaETnYyxSJLjtIN4hYjpan3LL51HfERhaG566xEbBhx0sfmMp0zEqAiu3x0naaJmF%2BPc%2BBfTW7w3IwUEe8lfki6ROjVCXWCZNYiS3bjB%2FCsfR%2BUgpt%2F3IQkrfbuhTVSK117S9EoXwInSC9GGC0TI%2BCKdjV3uXK0N%2Bxob3sJNoqAQWrcRY6wVrx%2FWRBtGt3fs3U8GwZzu4ZRR73vO3Iw9lGv4amNx7r%2F3z1kbByaezkRIRaZyrmRS27Da907SUiSeUQ8%2B2q5u9%2Fhvq2fOSw7%2Fb8XI19cZ1M3%2FuFlMRCIzJiENsTrknKLqrdRs94Kucw%3D%3D",
+      "https://storage.googleapis.com/firecrawl-scrape-media/screenshot-cb5b0d9a-3f5b-4c9b-9c6a-b3d6daef50a8.png?GoogleAccessId=fire-engine%40firecrawl.iam.gserviceaccount.com&Expires=1796363239&Signature=f4NrMd5MD8IZ9eS5tU%2B7EeH97e5q%2F1kvOp1MsWZOgjYQA6cjjTb29MMhon749Qpfg1OVebubl77A7O2YXsLLjgA%2FwgLcVodxxdiVYszjAiQHb%2BHi1rwjOpRIzcxJAIA5Me6w%2BKVihtOSACtSOrsgVQpJ2yfes9GjkN7fh5qZ2ZQG3NK%2BIqQcnO1pJwYl9kwVdJ5Y9GPa0RCZ6UoxoRjCuKqgw6XJvaMJOu7FbugjmgNwZVtdl4LHatBeg2D33HKWS1kLIHGU0xKWpWf%2B2JfKC9DXr%2BgjVDZhGRd%2BfNYzy29JCap7EYz%2Fj3hbZJlB0Z28311gzaf2pRvFJQ86ZslzxA%3D%3D"
+    ]
+  }
+}

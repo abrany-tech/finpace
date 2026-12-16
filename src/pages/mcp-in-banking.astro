@@ -1,0 +1,374 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+
+const heroImage = 'https://pagesmith-cdn.com/1c8ab545/images/89a094_0c1416355b8e4a968d07036eb84fe396~mv2-a885b3-1000.webp';
+const bandImage1 = 'https://pagesmith-cdn.com/1c8ab545/images/89a094_53931eca4fce4de98d5ca74d32cfa05d~mv2-aea322-1536.webp';
+const bandImage2 = 'https://pagesmith-cdn.com/1c8ab545/images/89a094_188dd69590f44621bb525bfb94e10953~mv2-5ed54f-1536.webp';
+const bandImage3 = 'https://pagesmith-cdn.com/1c8ab545/images/89a094_25814323abcc43128b9c78464e3fef67~mv2-193006-1536.webp';
+const bandImage4 = 'https://pagesmith-cdn.com/1c8ab545/images/89a094_f394e6268c5c42cbae18f624d9af3d97~mv2-28b1a1-1536.webp';
+const ctaImage = 'https://pagesmith-cdn.com/1c8ab545/images/89a094_f080f11eab384a8b86a270ab875e5512~mv2-01f07c-1536.webp';
+const openBankingImage = 'https://pagesmith-cdn.com/1c8ab545/images/open-banking-4dbbe6-980.webp';
+const mcpLayerImage = 'https://pagesmith-cdn.com/1c8ab545/images/mcp-layer-79c19d-980.webp';
+const mcpAgentImage = 'https://pagesmith-cdn.com/1c8ab545/images/MCP-agent-90a0fc-980.webp';
+const customerChannelsImage = 'https://pagesmith-cdn.com/1c8ab545/images/customer-channels-3e5661-980.webp';
+
+const contents = [
+  { href: '#executive-summary', label: 'Executive summary' },
+  { href: '#open-banking-separated-access-from-the-bank-channel', label: 'Open Banking separated access from the bank channel' },
+  { href: '#financial-intent-can-move-outside-the-bank-before-the-money-does', label: 'Financial intent can move outside the bank before the money does' },
+  { href: '#a-raw-mcp-server-makes-the-bank-easier-to-consume', label: 'A raw MCP server makes the bank easier to consume' },
+  { href: '#external-ai-platforms-are-developing-a-branded-distribution-layer-above-mcp', label: 'External AI platforms are developing a branded distribution layer above MCP' },
+  { href: '#branded-presence-does-not-restore-channel-ownership', label: 'Branded presence does not restore channel ownership' },
+  { href: '#bank-owned-agent-changes-mcp-from-an-inbound-channel-to-an-outbound-one', label: 'Bank-owned agent changes MCP from an inbound channel to an outbound one' },
+  { href: '#the-defensible-position-is-dual-distribution', label: 'The defensible position is dual distribution' },
+  { href: '#financial-authority-has-to-remain-independent-from-conversational-interpretation', label: 'Financial authority has to remain independent from conversational interpretation' },
+  { href: '#delegated-authority-becomes-part-of-the-banking-product', label: 'Delegated authority becomes part of the banking product' },
+  { href: '#machine-readable-products-change-how-banks-compete-for-distribution', label: 'Machine-readable products change how banks compete for distribution' },
+  { href: '#customer-context-becomes-infrastructure', label: 'Customer context becomes infrastructure' },
+  { href: '#finpace-halcyon-provides-the-agent-facing-layer-without-moving-financial-authority', label: 'Finpace Halcyon provides the agent-facing layer without moving financial authority' },
+  { href: '#banks-can-lose-the-app-session-without-losing-the-relationship', label: 'The bank can lose the app session without losing the relationship' },
+];
+---
+
+<BaseLayout
+  title="MCP in Banking. AI Agents, Customer Ownership and Bank Control | Finpace"
+  description="How banks can use MCP, branded AI apps and bank-owned agents without losing customer relationships, financial authority or control of distribution."
+  headerVariant="solid"
+>
+  <div class="mcp-page" data-ps="src/pages/mcp-in-banking.astro:mz9nsk">
+    <section class="mcp-hero relative isolate overflow-hidden" data-ps="src/pages/mcp-in-banking.astro:af72m4">
+      <img
+        src={heroImage}
+        alt=""
+        width="1000"
+        height="392"
+        class="absolute inset-0 -z-10 h-full w-full object-cover"
+        loading="eager" data-ps="src/pages/mcp-in-banking.astro:g26ej" />
+      <div class="mx-auto max-w-[980px] px-6 pb-[60px] pt-[70px]" data-ps="src/pages/mcp-in-banking.astro:mz9nsl">
+        <h1 class="mcp-hero-title" data-ps="src/pages/mcp-in-banking.astro:qi47bs">MCP in Banking: Protecting Customer Ownership as AI Platforms Become Financial Channels</h1>
+      </div>
+    </section>
+
+    <nav class="mx-auto max-w-[980px] px-6 pt-[40px] pb-[150px]" aria-label="Page contents" data-ps="src/pages/mcp-in-banking.astro:3wkq9j">
+      <ul class="m-0 list-none p-0">
+        {contents.map((item, __psIdx) => (
+          <li data-ps={`src/pages/mcp-in-banking.astro:p5m56r-${__psIdx}`}><a class="mcp-toc-link" href={item.href} data-ps={`src/pages/mcp-in-banking.astro:bjqo84-${__psIdx}`}>{item.label}</a></li>
+        ))}
+      </ul>
+    </nav>
+
+    <section id="executive-summary" class="mcp-section mx-auto max-w-[980px] px-6" data-ps="src/pages/mcp-in-banking.astro:af72m5">
+      <h2 data-ps="src/pages/mcp-in-banking.astro:tukxe7">Executive summary</h2>
+      <p data-ps="src/pages/mcp-in-banking.astro:iuloit">In May 2026, OpenAI introduced a personal finance experience that allows US users to connect financial accounts through Plaid and discuss their actual financial position inside ChatGPT. The connection can cover institutions holding current accounts and investment products, while ChatGPT becomes the environment in which the customer examines spending, considers savings decisions and adds information about future financial plans. OpenAI says more than 200 million people already use ChatGPT each month for personal-finance questions. The bank does not have to deploy an AI assistant, publish an MCP server or approve a ChatGPT integration for this shift in customer interaction to begin.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:iulois">The current service does not execute financial transactions. OpenAI explicitly prevents ChatGPT Finances from moving money or changing account settings. The distribution effect appears earlier than execution because the system can already become the place where the customer interprets financial information and develops an intended course of action. Once that behaviour is established, connecting approved bank functions through Model Context Protocol changes the problem from financial analysis outside the bank to financial servicing outside the bank.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:iuloir">This creates a difficult strategic choice for financial institutions. An MCP server can make the bank easier for AI clients to use, which improves access to new distribution channels. The same server can reduce the reason for customers to visit the bank's own digital environment because the external AI platform can request the banking function directly. The technical decision to expose an account or payment tool therefore affects more than integration architecture. It determines which organisation receives the customer interaction that surrounds the financial transaction.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:iuloiq">Open Banking raised the same concern when banks first had to accept that account access could originate outside their own channels. Agentic banking extends the separation further because the external system can participate in interpreting intent before calling the bank. The practical response is unlikely to be either complete resistance to external agents or unrestricted MCP access. Banks need an architecture in which their financial capabilities can travel across AI platforms without allowing the commercial relationship to become detached from the institution that provides them.</p>
+    </section>
+
+    <section class="mcp-band relative isolate mt-[120px] overflow-hidden" data-ps="src/pages/mcp-in-banking.astro:af72m6">
+      <img src={bandImage1} alt="" width="1672" height="941" class="absolute inset-0 -z-10 h-full w-full object-cover" loading="lazy" data-ps="src/pages/mcp-in-banking.astro:g26ei" />
+      <div class="mx-auto max-w-[980px] px-6 py-[60px]" data-ps="src/pages/mcp-in-banking.astro:mz9nsm">
+        <p class="mcp-band-title" data-ps="src/pages/mcp-in-banking.astro:iuloip">Make existing banking systems agent-ready with Halcyon</p>
+        <a class="mcp-band-link" href="/contact" data-ps="src/pages/mcp-in-banking.astro:bjqo83">Contact us</a>
+      </div>
+    </section>
+
+    <section id="open-banking-separated-access-from-the-bank-channel" class="mcp-section mx-auto max-w-[980px] px-6" data-ps="src/pages/mcp-in-banking.astro:af72ms">
+      <h2 data-ps="src/pages/mcp-in-banking.astro:tukxe8">Open Banking separated access from the bank channel</h2>
+      <p data-ps="src/pages/mcp-in-banking.astro:iuloio">The early strategic debate around Open Banking concentrated heavily on customer disintermediation. Once authorised third parties could retrieve account information or initiate payments, the banking application was no longer the only digital route into the account. The Basel Committee considered scenarios in which customer-facing fintech firms controlled distribution while regulated banks remained behind them as product and infrastructure providers. The technology changed the location from which financial services could be accessed, even though the bank continued to maintain the account and produce the financial outcome.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:iuloin">The effect was significant but narrower than some early forecasts suggested. Open Banking APIs made financial data programmable, yet they were still normally consumed by organisations that built fixed applications around those APIs. A personal-finance application could aggregate accounts and a payment application could initiate a transfer, but another development team still had to decide which API function supported the product journey. The user also continued to make most of the higher-level financial decisions.</p>
+      <figure class="my-[40px]">
+        <img src={openBankingImage} alt="" width="980" height="315" class="block h-auto w-full" loading="lazy" data-ps="src/pages/mcp-in-banking.astro:g26eh" />
+      </figure>
+      <p data-ps="src/pages/mcp-in-banking.astro:iuloim">That operating limitation helped banks retain more of the relationship than API access alone suggested. A third-party application could show the customer that GBP 30,000 was sitting in a current account, but the customer still had to decide whether the money should remain liquid, move into a deposit or serve another purpose. The institution could compete for that decision through its own channels because the external application did not necessarily control the reasoning that preceded product selection.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:iuloil">AI clients change the consumer of the access layer. A conversational system can receive the customer's objective, combine it with connected financial information and determine which financial capability is relevant. MCP becomes important at this point because it gives that AI client a structured mechanism for discovering and invoking approved functions.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:iulohz">The progression from Open Banking APIs to MCP therefore has an identifiable operating logic. Open Banking made regulated financial access programmable. Fixed applications remained responsible for turning that access into customer journeys. AI agents reduce the need for a fixed journey because the client can interpret the request at runtime, while MCP provides the connection between that interpretation and an approved bank capability.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:iulohy">The resulting disintermediation occurs one stage earlier in the commercial process. The external platform can influence what the customer should do before the bank receives an instruction about how to do it.</p>
+    </section>
+
+    <section class="mcp-band relative isolate mt-[60px] overflow-hidden" data-ps="src/pages/mcp-in-banking.astro:af72mt">
+      <img src={bandImage2} alt="" width="1672" height="941" class="absolute inset-0 -z-10 h-full w-full object-cover" loading="lazy" data-ps="src/pages/mcp-in-banking.astro:g26eg" />
+      <div class="mx-auto max-w-[980px] px-6 py-[60px]" data-ps="src/pages/mcp-in-banking.astro:mz9nsn">
+        <p class="mcp-band-title" data-ps="src/pages/mcp-in-banking.astro:iulohx">Expose banking capabilities to AI clients under institutional control</p>
+        <a class="mcp-band-link" href="/contact" data-ps="src/pages/mcp-in-banking.astro:bjqo82">Contact us</a>
+      </div>
+    </section>
+
+    <section id="financial-intent-can-move-outside-the-bank-before-the-money-does" class="mcp-section mx-auto max-w-[980px] px-6" data-ps="src/pages/mcp-in-banking.astro:af72mu">
+      <h2 data-ps="src/pages/mcp-in-banking.astro:tukxe9">Financial intent can move outside the bank before the money does</h2>
+      <p data-ps="src/pages/mcp-in-banking.astro:iulohw">Transaction data has long been treated as one of the strongest information assets held by banks because it shows recurring income and financial behaviour. Banks have used that history to support risk models and identify product needs. An external AI environment can acquire another type of information that is difficult to infer reliably from transactions: the customer's stated intention.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:iulohv">ChatGPT Finances illustrates the distinction. OpenAI allows users to supplement connected financial data with information about a property or a planned purchase, and the service can retain selected information as financial memory. The external platform can therefore combine historical banking data with information about what the customer expects to do next.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:iulohu">Consider a customer whose primary bank sees GBP 85,000 in cash and regular salary income. Those facts support useful analysis, but they do not explain whether the balance represents excess liquidity. If the same customer tells an external assistant that a property transaction is expected in six months and that GBP 25,000 must remain available for renovation work, the platform has a materially different basis for discussing the remaining cash. The value does not come from categorising another transaction. It comes from receiving the financial objective before a transaction has occurred.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:iuloht">Repeated use makes the effect stronger because the conversational environment can preserve continuity between decisions. A customer who previously explained why liquidity was required does not need to reconstruct the requirement every time another product is considered. The platform becomes the location where financial history is combined with declared intent.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:iulohs">This is a more serious engagement risk than a decline in mobile-app sessions. A customer can remain active with the bank while the information that shapes future product demand accumulates somewhere else. The bank continues to see booked financial activity, but an external platform begins to understand the circumstances that will create the next transaction.<br />A strategy based only on preserving app traffic would address the wrong part of the problem. Banks need to preserve access to financial intent and remain visible when an external AI environment becomes the place where that intent is expressed.</p>
+      <figure class="my-[40px]">
+        <img src={mcpLayerImage} alt="" width="980" height="326" class="block h-auto w-full" loading="lazy" data-ps="src/pages/mcp-in-banking.astro:g26ef" />
+      </figure>
+    </section>
+
+    <section id="a-raw-mcp-server-makes-the-bank-easier-to-consume" class="mcp-section mx-auto max-w-[980px] px-6" data-ps="src/pages/mcp-in-banking.astro:af72mv">
+      <h2 data-ps="src/pages/mcp-in-banking.astro:tukxev">A raw MCP server makes the bank easier to consume</h2>
+      <p data-ps="src/pages/mcp-in-banking.astro:iulohr">MCP addresses a genuine technical constraint in agent deployment. Traditional banking APIs expose deterministic functions, but an AI client needs a way to understand which functions exist and under what conditions they can be called. MCP standardises that discovery and invocation layer so an approved client can work with tools exposed by the institution.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:iulohq">Griffin provides an early banking example. The UK bank released an MCP server in beta in May 2025 that allows an MCP-compatible client to interact with Griffin's API. The implementation can open operational accounts and submit payments, although Griffin currently limits the public MCP server to its sandbox. The important feature is architectural: an AI client can work with banking functions through a standard agent interface rather than through a bespoke application built specifically around Griffin's API.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:iuloh4">This improves the economics of integration because the bank no longer needs a separate client implementation every time an agent platform wants to use the same capability. The MCP specification has also moved towards infrastructure requirements associated with larger deployments. Its July 2026 revision introduced a stateless core and authorization changes intended to make MCP servers easier to route through conventional enterprise infrastructure.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:iuloh3">The commercial effect moves in the opposite direction. Standardisation makes the bank easier to substitute inside an agent-controlled experience because the external client can interact with several compatible providers without reproducing each provider's complete digital journey.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:iuloh2">A payment instruction demonstrates the difference. In a bank-owned application, the institution controls the interaction in which the customer selects the account and confirms the beneficiary. Through a generic agent, the customer can state the desired outcome in natural language while the agent determines which banking capability to call. The bank may receive a valid and authorised payment request without owning any of the interaction that produced it.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:iuloh1">The bank has gained machine distribution while surrendering part of the customer journey.<br />This does not make MCP undesirable. It means that an MCP server cannot be treated as a neutral extension of the API estate. The tools exposed through it need a distribution model because every callable capability changes how much of the banking experience an external agent can assemble without the institution's own channel.</p>
+    </section>
+
+    <section class="mcp-band relative isolate mt-[60px] overflow-hidden" data-ps="src/pages/mcp-in-banking.astro:af72mw">
+      <img src={bandImage3} alt="" width="1672" height="941" class="absolute inset-0 -z-10 h-full w-full object-cover" loading="lazy" data-ps="src/pages/mcp-in-banking.astro:g26ee" />
+      <div class="mx-auto max-w-[980px] px-6 py-[60px]" data-ps="src/pages/mcp-in-banking.astro:mz9nso">
+        <p class="mcp-band-title" data-ps="src/pages/mcp-in-banking.astro:iuloh0">Connect AI agents to banking systems without moving financial authority</p>
+        <a class="mcp-band-link" href="/contact" data-ps="src/pages/mcp-in-banking.astro:bjqo81">Contact us</a>
+      </div>
+    </section>
+
+    <section id="external-ai-platforms-are-developing-a-branded-distribution-layer-above-mcp" class="mcp-section mx-auto max-w-[980px] px-6" data-ps="src/pages/mcp-in-banking.astro:af72mx">
+      <h2 data-ps="src/pages/mcp-in-banking.astro:tukxew">External AI platforms are developing a branded distribution layer above MCP</h2>
+      <p data-ps="src/pages/mcp-in-banking.astro:iulogz">The strongest answer to anonymous MCP access is already emerging inside the AI platforms themselves. MCP can remain the technical connection while another application layer preserves provider identity and defines the experience around the capability.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:iulogy">OpenAI's current structure is particularly relevant. Its Apps SDK allows developers to build applications that operate inside ChatGPT, including an application-specific interface connected to the provider's existing backend. The SDK is built on MCP, which means the underlying bank tools can remain compatible with the wider protocol while the customer sees a named application rather than a generic collection of functions.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:iulogx">OpenAI has subsequently moved application discovery into its Plugin Directory. A plugin can package an app with workflow-specific skills, while the underlying app retains responsibility for connecting ChatGPT to external data or actions. Users can connect the provider and authenticate the underlying service. For a financial institution, this creates a materially different position from publishing an MCP endpoint alone.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:iulogw">A bank can use MCP to expose approved capabilities while packaging those capabilities inside a bank-identified application. Existing customers could authenticate their banking relationship and use institution-specific functions from the ChatGPT conversation. Interactive UI can also be rendered by the application, allowing the institution to present its own transactional component rather than returning every result as generic model-generated text.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:iulogv">The model has already been demonstrated in financial services, although not yet at scale by a major retail bank. Anthropic announced in May that Moody's had launched an MCP application that brings its proprietary credit information and an interactive provider interface directly into Claude. Moody's remains identifiable as the source of the financial capability while Claude remains the conversational environment.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:iulog9">That distinction is likely to become important for banking distribution. The external AI platform can own the surrounding conversation without forcing every connected financial service to become invisible infrastructure.</p>
+      <figure class="my-[40px]">
+        <img src={mcpAgentImage} alt="" width="980" height="326" class="block h-auto w-full" loading="lazy" data-ps="src/pages/mcp-in-banking.astro:g26ed" />
+      </figure>
+    </section>
+
+    <section id="branded-presence-does-not-restore-channel-ownership" class="mcp-section mx-auto max-w-[980px] px-6" data-ps="src/pages/mcp-in-banking.astro:af72my">
+      <h2 data-ps="src/pages/mcp-in-banking.astro:tukxex">Branded presence does not restore channel ownership</h2>
+      <p data-ps="src/pages/mcp-in-banking.astro:iulog8">A branded ChatGPT application protects attribution, but it does not reproduce the economics of a bank-owned mobile channel. The surrounding conversation still belongs to the AI platform, and OpenAI's own product design shows why that difference matters. ChatGPT can suggest an application when the system determines that it is relevant, while users can also call available apps directly. The bank may therefore own the service being invoked without owning the point at which the provider was selected. This introduces platform power into financial distribution.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:iulog7">Suppose an authenticated customer uses a bank application inside ChatGPT to review available cash. The interaction can retain the bank's identity because the bank application provides the account capability. If the customer subsequently asks whether a better savings option exists, the conversational platform is no longer confined to the bank's product catalogue. The system can potentially introduce another financial service if the platform permits that service and considers it relevant.<br />The bank remains visible, but it no longer controls the complete commercial environment in which its product is evaluated.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:iulog6">This resembles marketplace distribution more closely than conventional digital banking. A supplier can retain a recognisable brand while the marketplace controls search and the ordering of alternatives. Brand presence reduces the risk of becoming anonymous infrastructure, but the platform still sits between customer intent and provider selection.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:iulog5">The response therefore cannot consist only of producing a branded plugin for every major AI platform. That model gives the bank representation inside external channels, which is valuable, but it leaves discovery and conversational context under another company's control.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:iulog4">Banks need a second position in which the institution itself becomes the agent through which customers interact with financial services.</p>
+    </section>
+
+    <section class="mcp-band relative isolate mt-[120px] overflow-hidden" data-ps="src/pages/mcp-in-banking.astro:af72mz">
+      <img src={bandImage4} alt="" width="1672" height="941" class="absolute inset-0 -z-10 h-full w-full object-cover" loading="lazy" data-ps="src/pages/mcp-in-banking.astro:g26dr" />
+      <div class="mx-auto max-w-[980px] px-6 py-[60px]" data-ps="src/pages/mcp-in-banking.astro:mz9nsp">
+        <p class="mcp-band-title" data-ps="src/pages/mcp-in-banking.astro:iulog3">Control how external AI platforms access your banking capabilities</p>
+        <a class="mcp-band-link" href="/contact" data-ps="src/pages/mcp-in-banking.astro:bjqo80">Contact us</a>
+      </div>
+    </section>
+
+    <section id="bank-owned-agent-changes-mcp-from-an-inbound-channel-to-an-outbound-one" class="mcp-section mx-auto max-w-[980px] px-6" data-ps="src/pages/mcp-in-banking.astro:af72n0">
+      <h2 data-ps="src/pages/mcp-in-banking.astro:tukxey">Bank-owned agent changes MCP from an inbound channel to an outbound one</h2>
+      <p data-ps="src/pages/mcp-in-banking.astro:iulog2">The same protocol that allows ChatGPT to consume bank capabilities can allow a bank-owned agent to consume external services.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:iulog1">This reverses the distribution relationship. Instead of the customer's external agent deciding which banking function should respond, the bank's agent interprets the financial requirement and uses approved external capabilities where the bank cannot fulfil the requirement internally.<br />The difference is strategic because the institution retains the interaction that creates the financial decision. The customer can explain a requirement inside the bank's environment, and the bank agent can evaluate the financial context already held by the institution before determining what action is appropriate.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:iulog0">This model also changes the value of Open Banking connectivity. Account aggregation was originally attractive to third parties because it allowed them to assemble a broader customer view than any single bank possessed. A bank-owned agent can use permissioned external financial data for the same purpose while combining it with the bank's authoritative internal information.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:iulofe">The credible bank agent is therefore not a conversational wrapper around mobile banking. If it only answers balance questions and routes customers towards existing menus, an external assistant with broader context will remain more useful. The bank agent needs to operate at the level of financial intent and connect that intent to controlled financial capabilities.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:iulofd">The institution has an advantage because it already maintains a verified banking relationship and authoritative financial records. It can combine those assets with information the customer explicitly provides during advisory interaction. The resulting financial context can remain available to the bank agent across subsequent decisions instead of existing only in the external platform's memory.<br />This does not require the institution to manufacture every product itself. A credible financial agent may need to work with services outside the bank. The bank retains the relationship because it owns the reasoning environment and the authority model through which the customer's request is converted into an executable financial instruction.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:iulofc">MCP then becomes useful in the opposite direction from the raw-server scenario. It allows the bank's agent to reach external systems without forcing those systems to become part of the bank's core architecture.</p>
+    </section>
+
+    <section id="the-defensible-position-is-dual-distribution" class="mcp-section mx-auto max-w-[980px] px-6" data-ps="src/pages/mcp-in-banking.astro:af72n1">
+      <h2 data-ps="src/pages/mcp-in-banking.astro:tukxez">The defensible position is dual distribution</h2>
+      <p data-ps="src/pages/mcp-in-banking.astro:iulofb">Customer behaviour is unlikely to converge around one financial interface. Some customers will prefer to interact directly with their bank, particularly where an established relationship carries significant value. Other customers will spend more of their digital time inside general-purpose AI platforms and expect banking services to become accessible from those environments.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:iulofa">A bank that supports only its own agent risks becoming difficult to access from an increasingly important distribution channel. A bank that supports only external agents risks losing the interaction in which customers form financial decisions.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:iulof9">The resulting operating model has two distribution surfaces built on one controlled banking capability layer.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:iulof8">The bank-owned agent serves customers who maintain a direct relationship with the institution.<br />External AI platforms receive access through bank-identified applications rather than through an unrestricted catalogue of anonymous tools. Both routes call the same underlying financial services, which prevents each new agent platform from creating another implementation of payment or account logic.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:iulof7">This architecture reduces a major cost problem associated with agent adoption. Without a common capability layer, every new conversational product can create another integration programme.<br />Authentication logic becomes duplicated across channels while transaction workflows begin to diverge. The institution then carries higher OPEX because each interaction layer needs maintenance when underlying products or controls change.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:iulof6">Separating financial capabilities from agent-specific interfaces changes the investment structure. Existing APIs and workflow services remain responsible for deterministic integration. The MCP layer presents approved capabilities to compatible clients, while platform-specific applications deal with the user experience required by ChatGPT or Claude.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:iulof5">The institution can therefore add distribution channels without rebuilding the financial function behind each one.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:iuloej">The more difficult investment moves into governance. The bank has to determine which capability is available through which external environment and under what authority. That work does not disappear because MCP standardises tool access. It becomes more important because the same capability can now be invoked from environments the bank does not operate.</p>
+    </section>
+
+    <section class="mcp-band relative isolate mt-[120px] overflow-hidden" data-ps="src/pages/mcp-in-banking.astro:af72nn">
+      <img src={bandImage4} alt="" width="1672" height="941" class="absolute inset-0 -z-10 h-full w-full object-cover" loading="lazy" data-ps="src/pages/mcp-in-banking.astro:g26dq" />
+      <div class="mx-auto max-w-[980px] px-6 py-[60px]" data-ps="src/pages/mcp-in-banking.astro:mz9nsq">
+        <p class="mcp-band-title" data-ps="src/pages/mcp-in-banking.astro:iuloei">Turn existing banking APIs into controlled agent capabilities</p>
+        <a class="mcp-band-link" href="/contact" data-ps="src/pages/mcp-in-banking.astro:bjqo7z">Contact us</a>
+      </div>
+    </section>
+
+    <section id="financial-authority-has-to-remain-independent-from-conversational-interpretation" class="mcp-section mx-auto max-w-[980px] px-6" data-ps="src/pages/mcp-in-banking.astro:af72no">
+      <h2 data-ps="src/pages/mcp-in-banking.astro:tukxf0">Financial authority has to remain independent from conversational interpretation</h2>
+      <p data-ps="src/pages/mcp-in-banking.astro:iuloeh">The most consequential architectural boundary in agentic banking sits between understanding intent and authorising financial execution.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:iuloeg">An AI system can infer that a customer wants to send a payment. That interpretation should not itself create financial authority. The bank still needs to establish that the authenticated customer has permitted the action and that the requested transaction is valid under the institution's controls.<br />The current agentic-payment experiments show how this boundary can work.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:iuloef">Santander and Mastercard completed a live end-to-end payment initiated by an AI agent in March 2026. The transaction ran through Santander's live payment infrastructure, while Mastercard Agent Pay provided the agentic transaction framework. The agent operated inside predefined permissions rather than receiving general authority over the account.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:iuloee">The example matters because the bank did not need to control the customer reasoning process in order to retain control over the transaction. An AI system could initiate the action, but the bank's payment infrastructure remained responsible for producing the financial outcome.<br />That separation should continue inside MCP-based banking.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:iuloed">The AI client interprets intent and requests an approved capability. The institution controls authentication and execution, while existing systems continue to produce definitive financial state and audit evidence. MCP authorization provides a transport-level framework for controlled client access, but the protocol does not replace the bank's own transaction mandate.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:iuloec">The distinction is commercially useful as well as regulatory. Even when an external platform controls the conversation, the bank can remain the recognised source of authority for a high-value financial action. A payment confirmation or approved lending decision carries more weight than a generic conversational response because it represents a contractual outcome produced by the institution.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:iuloeb">Banks therefore do not need to retain every interaction to retain a meaningful customer position. They do need to preserve the boundary at which conversation becomes financial commitment.</p>
+    </section>
+
+    <section id="delegated-authority-becomes-part-of-the-banking-product" class="mcp-section mx-auto max-w-[980px] px-6" data-ps="src/pages/mcp-in-banking.astro:af72np">
+      <h2 data-ps="src/pages/mcp-in-banking.astro:tukxf1">Delegated authority becomes part of the banking product</h2>
+      <p data-ps="src/pages/mcp-in-banking.astro:iuloea">Current digital banking permissions are usually designed around authenticated humans or predetermined application integrations. Agentic interaction creates a more granular requirement because the customer may want the agent to act without providing unlimited authority.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:olgzpt">The customer may permit routine transfers between personally owned accounts while requiring explicit approval for an external payment. A business may allow an agent to prepare supplier payments but retain its existing corporate approval process before submission.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:olgzpu">These arrangements cannot be represented adequately by a simple decision that an MCP client is either authorised or unauthorised.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:olgzpv">The bank needs a delegated-authority model that evaluates the requested function in the context of the customer's mandate. The MCP client can authenticate through the supported authorization mechanism, but the banking policy layer still determines whether the requested financial action falls within permitted scope.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:olgzpw">Payment networks are already working on the same problem from the commerce side. Visa's Trusted Agent Protocol provides a mechanism for merchants to identify approved AI agents and validate agent intent. Mastercard Agent Pay applies permissioning rules to agent-initiated transactions so execution can remain within defined customer limits.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:olgzpx">For a bank, the control model has to sit closer to the account because the available actions extend beyond a single purchase. Agent identity establishes who is making the request. Customer mandate determines what that agent is allowed to do.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:olgzpy">This distinction also affects customer engagement. A bank that owns the mandate remains involved in the ongoing definition of how an external agent may use the financial relationship. The external platform can simplify the interaction, but it cannot determine the financial authority independently.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:olgzpz">Authority therefore becomes part of the relationship model rather than a technical permission hidden behind the interface.</p>
+    </section>
+
+    <section class="mcp-band relative isolate mt-[120px] overflow-hidden" data-ps="src/pages/mcp-in-banking.astro:af72nq">
+      <img src={bandImage4} alt="" width="1672" height="941" class="absolute inset-0 -z-10 h-full w-full object-cover" loading="lazy" data-ps="src/pages/mcp-in-banking.astro:g26dp" />
+      <div class="mx-auto max-w-[980px] px-6 py-[60px]" data-ps="src/pages/mcp-in-banking.astro:mz9nsr">
+        <p class="mcp-band-title" data-ps="src/pages/mcp-in-banking.astro:olgzq0">Keep identity, permissions and execution inside the institution</p>
+        <a class="mcp-band-link" href="/contact" data-ps="src/pages/mcp-in-banking.astro:bjqo7y">Contact us</a>
+      </div>
+    </section>
+
+    <section id="machine-readable-products-change-how-banks-compete-for-distribution" class="mcp-section mx-auto max-w-[980px] px-6" data-ps="src/pages/mcp-in-banking.astro:af72nr">
+      <h2 data-ps="src/pages/mcp-in-banking.astro:tukxf2">Machine-readable products change how banks compete for distribution</h2>
+      <p data-ps="src/pages/mcp-in-banking.astro:olgzq1">Agent access will also expose a weakness in the way many financial products are currently presented.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:olgzq2">Bank product information is designed largely for human discovery. Websites combine explanatory copy with rate information, while important conditions may sit in separate disclosures. A general-purpose agent evaluating products across institutions needs a more deterministic representation.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:olgzqo">The requirement is already familiar from comparison engines, but agents increase the pressure because they can potentially make product evaluation part of an ongoing customer conversation. The customer does not need to visit a comparison website deliberately. The comparison can occur when another financial question reveals that an alternative product may be relevant.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:olgzqp">This changes the value of machine-readable product information. A deposit product needs sufficiently precise terms for the agent to establish whether the customer is eligible and whether the quoted return applies to the relevant balance. A lending product requires enough structure for the system to distinguish indicative marketing terms from a customer-specific offer.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:olgzqq">If the bank does not provide that representation, the agent will rely on information available elsewhere. The institution then loses control over how its product is interpreted while still being exposed to comparison.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:olgzqr">The response is not to make every product universally callable. It is to create a controlled machine distribution layer in which product information and executable offers are treated differently.<br />Public product attributes can support discovery. A customer-specific quotation belongs inside an authenticated bank process because the economics may depend on the customer's existing relationship and current financial position.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:olgzqs">This preserves room for relationship pricing in an environment where agents reduce search friction. The bank competes on an actual offer to a known customer rather than allowing the external platform to reduce the relationship to a public headline rate.</p>
+    </section>
+
+    <section id="customer-context-becomes-infrastructure" class="mcp-section mx-auto max-w-[980px] px-6" data-ps="src/pages/mcp-in-banking.astro:af72ns">
+      <h2 data-ps="src/pages/mcp-in-banking.astro:tukxf3">Customer context becomes infrastructure</h2>
+      <p data-ps="src/pages/mcp-in-banking.astro:olgzqt">The strongest bank-owned agent will depend less on the choice of language model than on the quality of the customer context available to it.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:olgzqu">Banks already hold structured information about the financial relationship, but much of the customer's decision history remains fragmented between channels. An agent changes the value of that information because previous interactions can materially affect the next recommendation.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:olgzqv">A bank therefore needs a persistent financial context layer that distinguishes authoritative facts from conversational context. A confirmed liability has a different status from a customer mentioning that a property purchase is being considered. The agent should be able to use both, but the institution needs to know which information came from a system of record and which came from the customer's stated intention.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:olgzqw">That distinction becomes critical when the context begins to influence financial execution. An external platform can create its own customer memory, as ChatGPT Finances already does for selected financial information. If the bank does not maintain an equivalent relationship model, the external platform can become the only system that remembers the reasoning behind previous decisions. This creates a different definition of customer ownership.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:olgzqx">The institution does not need exclusive possession of customer data, which Open Banking already made unrealistic. It needs enough authoritative context to understand the customer without depending on another platform to reconstruct the relationship.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:olgzrj">The value of that context extends beyond the bank-owned agent. The same model can determine what information is appropriate to expose to an external AI client and what context should remain within the institution.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:olgzrk">Customer memory then becomes part of the banking architecture rather than a feature of the conversational interface.</p>
+      <figure class="my-[40px]">
+        <img src={customerChannelsImage} alt="" width="980" height="326" class="block h-auto w-full" loading="lazy" data-ps="src/pages/mcp-in-banking.astro:g26do" />
+      </figure>
+    </section>
+
+    <section id="finpace-halcyon-provides-the-agent-facing-layer-without-moving-financial-authority" class="mcp-section mx-auto max-w-[980px] px-6" data-ps="src/pages/mcp-in-banking.astro:af72nt">
+      <h2 data-ps="src/pages/mcp-in-banking.astro:tukxf4">Finpace Halcyon provides the agent-facing layer without moving financial authority</h2>
+      <p data-ps="src/pages/mcp-in-banking.astro:olgzrl">For institutions with established cores and API estates, the implementation requirement is a controlled layer between those systems and the growing number of AI clients.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:olgzrm">Finpace Halcyon provides that layer by exposing approved banking capabilities through an MCP-compatible agent interface while existing core systems remain responsible for definitive financial state. Authentication and transaction execution continue under institutional control rather than moving into the external AI client.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:olgzrn">The architectural purpose is to avoid building separate agent integrations around each financial system. Halcyon can sit above existing APIs and connected banking infrastructure, providing the translation between agent requests and controlled financial functions. This allows the institution to support its own AI experience and external AI distribution without duplicating the underlying banking workflow.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:olgzro">The same separation gives institutions control over how much capability each distribution surface receives. A bank-owned agent can operate with broader internal context, while an external platform can receive a narrower set of approved functions through a branded application. Both interaction models still reach the same authoritative systems beneath the agent layer.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:olgzrp">This approach also avoids making MCP deployment dependent on core replacement. Banks can introduce agent access where existing systems already provide adequate financial APIs and expand coverage as the operating model develops.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:olgzrq">The practical value lies in sequencing. Institutions can establish the access and authority architecture before committing large amounts of capital to proprietary AI channels whose customer adoption remains uncertain.</p>
+    </section>
+
+    <section class="mcp-band relative isolate mt-[120px] overflow-hidden" data-ps="src/pages/mcp-in-banking.astro:af72nu">
+      <img src={bandImage4} alt="" width="1672" height="941" class="absolute inset-0 -z-10 h-full w-full object-cover" loading="lazy" data-ps="src/pages/mcp-in-banking.astro:g26dn" />
+      <div class="mx-auto max-w-[980px] px-6 py-[60px]" data-ps="src/pages/mcp-in-banking.astro:mz9nss">
+        <p class="mcp-band-title" data-ps="src/pages/mcp-in-banking.astro:olgzrr">Deploy agentic banking without rebuilding the core</p>
+        <a class="mcp-band-link" href="/contact" data-ps="src/pages/mcp-in-banking.astro:lw1zl0">Contact us</a>
+      </div>
+    </section>
+
+    <section id="banks-can-lose-the-app-session-without-losing-the-relationship" class="mcp-section mx-auto max-w-[980px] px-6" data-ps="src/pages/mcp-in-banking.astro:af72nv">
+      <h2 data-ps="src/pages/mcp-in-banking.astro:tukxfq">Banks can lose the app session without losing the relationship</h2>
+      <p data-ps="src/pages/mcp-in-banking.astro:olgzrs">The traditional digital-banking model made engagement relatively easy to observe because customer interaction happened inside the institution's own channel. App sessions and digital product journeys provided a direct view of the relationship.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:olgzse">Agent distribution breaks that measurement model. A customer may interact with the bank less frequently while using its financial capabilities more frequently through an external agent. Another customer may keep substantial balances with the institution while allowing ChatGPT or another platform to become the place where every meaningful financial decision is considered.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:olgzsf">Those situations have very different commercial implications even though traditional engagement metrics could describe both as declining channel usage. Banks therefore need to distinguish channel engagement from relationship control. The more useful measures will concern where financial decisions originate and whether externally initiated interactions retain identifiable bank participation.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:olgzsg">Branded applications can preserve that participation when the customer prefers an external AI environment. A bank-owned agent can retain the primary interaction where the institution has enough trust and context to justify a direct relationship. The authority layer protects the institution's role when another platform initiates the transaction.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:olgzsh">MCP does not determine which of these positions the bank occupies. It reduces the technical friction required to connect them.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:olgzsi">The distribution decision sits above the protocol. A bank can expose MCP tools and become an invisible supplier, or it can use the same infrastructure to maintain a bank-owned agent while establishing branded representation inside external AI platforms. The technology is similar in both cases; the customer relationship is not.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:olgzsj">The institutions that treat MCP only as another API standard will make themselves easier for agents to consume. The institutions that treat agent access as a distribution architecture can decide where the bank remains visible, where it retains financial authority and where another platform is allowed to own the interaction.</p>
+      <p data-ps="src/pages/mcp-in-banking.astro:olgzsk">That distinction will determine whether agentic banking extends the bank's reach or completes the disintermediation that Open Banking first made possible.</p>
+    </section>
+
+    <section class="mcp-cta relative isolate mt-[120px] overflow-hidden" data-ps="src/pages/mcp-in-banking.astro:af72nw">
+      <img src={ctaImage} alt="" width="1672" height="941" class="absolute inset-0 -z-10 h-full w-full object-cover" loading="lazy" data-ps="src/pages/mcp-in-banking.astro:g26dm" />
+      <div class="mx-auto max-w-[980px] px-6 py-[120px]" data-ps="src/pages/mcp-in-banking.astro:mz9nst">
+        <h2 class="mcp-cta-title" data-ps="src/pages/mcp-in-banking.astro:tukxfr">Let’s build the future of banking together</h2>
+        <p class="mcp-cta-text" data-ps="src/pages/mcp-in-banking.astro:m4b7lt">Whether you’re scaling what works or starting something new, we’re here to help. Book a discovery session and explore what’s possible with Finpace.</p>
+        <a class="mcp-cta-link" href="/contact" data-ps="src/pages/mcp-in-banking.astro:bjqo7c">Get in touch ➞</a>
+      </div>
+    </section>
+  </div>
+</BaseLayout>
+
+<style>
+  .mcp-page {
+    color: #000;
+  }
+
+  .mcp-hero-title {
+    max-width: 840px;
+    font-size: clamp(2.25rem, 1.2rem + 3.6vw, 62px);
+    line-height: 1.1;
+    font-weight: 700;
+    color: #171717;
+  }
+
+  .mcp-toc-link {
+    display: inline-block;
+    font-size: 18px;
+    line-height: 39.6px;
+    font-weight: 700;
+    letter-spacing: 0.9px;
+    color: #000;
+    text-decoration: underline;
+  }
+
+  .mcp-section {
+    margin-top: 120px;
+  }
+
+  .mcp-section h2 {
+    font-size: clamp(1.5rem, 1.1rem + 1.4vw, 32px);
+    line-height: 1.3;
+    font-weight: 500;
+    color: #000;
+    margin: 0 0 27px;
+  }
+
+  .mcp-section p {
+    font-size: 18px;
+    line-height: 27px;
+    letter-spacing: 0.9px;
+    color: #000;
+    margin: 0 0 27px;
+  }
+
+  .mcp-band {
+    min-height: 242px;
+  }
+
+  .mcp-band-title {
+    max-width: 600px;
+    font-size: clamp(1.5rem, 1.1rem + 1vw, 30px);
+    line-height: 1.25;
+    font-weight: 700;
+    color: #000;
+    margin: 0 0 24px;
+  }
+
+  .mcp-band-link {
+    font-size: 19px;
+    font-weight: 600;
+    color: #000;
+    text-decoration: none;
+  }
+
+  .mcp-band-link:hover {
+    text-decoration: underline;
+  }
+
+  .mcp-cta-title {
+    font-size: clamp(2.25rem, 1.2rem + 2.8vw, 55px);
+    line-height: 1.15;
+    font-weight: 800;
+    color: #000;
+    margin: 0 0 24px;
+  }
+
+  .mcp-cta-text {
+    max-width: 560px;
+    font-size: 20px;
+    line-height: 32px;
+    font-weight: 600;
+    color: #000;
+    margin: 0 0 24px;
+  }
+
+  .mcp-cta-link {
+    font-size: 19px;
+    font-weight: 700;
+    color: #000;
+    text-decoration: underline;
+  }
+</style>

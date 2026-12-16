@@ -1,0 +1,162 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="Contact | Finpace" description="">
+  <section class="bg-background text-foreground" data-ps="src/pages/contact.astro:y4yjbr">
+    <div class="mx-auto max-w-4xl px-6 pt-32 pb-40 text-center md:pt-44 md:pb-52" data-ps="src/pages/contact.astro:lx8n1p">
+      <h1 class="text-h1 font-bold tracking-tight text-[hsl(0_0%_9%)]" data-ps="src/pages/contact.astro:xwwf0v">Contact us</h1>
+      <p class="mx-auto mt-10 max-w-xl text-lg leading-relaxed text-muted-foreground" data-ps="src/pages/contact.astro:wmga0e">
+        AI-driven financial services are just beginning.
+        <br />
+        Let’s connect and shape the future together.
+      </p>
+    </div>
+  </section>
+
+  <section class="bg-secondary text-foreground" data-ps="src/pages/contact.astro:y4yjbq">
+    <div class="mx-auto max-w-3xl px-6 py-24 md:py-32" data-ps="src/pages/contact.astro:lx8n1o">
+      <h2 class="text-h2 font-bold tracking-tight" data-ps="src/pages/contact.astro:j8hhta">How can we help?</h2>
+
+      <form id="contact-form" class="mt-14 space-y-10" aria-label="Contact Form">
+        <input type="hidden" name="_formId" value="contact" />
+
+        <div class="grid gap-10 md:grid-cols-2 md:gap-12" data-ps="src/pages/contact.astro:lx8n1n">
+          <div data-ps="src/pages/contact.astro:lx8n1m">
+            <label for="contact-first-name" class="block text-xl font-semibold" data-ps="src/pages/contact.astro:zcrbyb">
+              First name <span aria-hidden="true" data-ps="src/pages/contact.astro:lvpfah">*</span>
+            </label>
+            <input
+              id="contact-first-name"
+              name="first_name"
+              type="text"
+              autocomplete="given-name"
+              required
+              class="mt-3 w-full border-0 border-b-2 border-foreground bg-transparent px-0 py-2 text-lg text-foreground focus:outline-none focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-foreground"
+            />
+          </div>
+          <div data-ps="src/pages/contact.astro:lx8n1l">
+            <label for="contact-last-name" class="block text-xl font-semibold" data-ps="src/pages/contact.astro:zcrbya">
+              Last name <span aria-hidden="true" data-ps="src/pages/contact.astro:lvpfai">*</span>
+            </label>
+            <input
+              id="contact-last-name"
+              name="last_name"
+              type="text"
+              autocomplete="family-name"
+              required
+              class="mt-3 w-full border-0 border-b-2 border-foreground bg-transparent px-0 py-2 text-lg text-foreground focus:outline-none focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-foreground"
+            />
+          </div>
+        </div>
+
+        <div data-ps="src/pages/contact.astro:lx8n1k">
+          <label for="contact-email" class="block text-xl font-semibold" data-ps="src/pages/contact.astro:zcrbxo">
+            Email <span aria-hidden="true" data-ps="src/pages/contact.astro:lvpfaj">*</span>
+          </label>
+          <input
+            id="contact-email"
+            name="email"
+            type="email"
+            autocomplete="email"
+            required
+            class="mt-3 w-full border-0 border-b-2 border-foreground bg-transparent px-0 py-2 text-lg text-foreground focus:outline-none focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-foreground"
+          />
+        </div>
+
+        <div data-ps="src/pages/contact.astro:lx8n1j">
+          <label for="contact-message" class="block text-xl font-semibold" data-ps="src/pages/contact.astro:zcrbxn">Write a message</label>
+          <textarea
+            id="contact-message"
+            name="message"
+            rows="4"
+            class="mt-3 w-full resize-y border-0 border-b-2 border-foreground bg-transparent px-0 py-2 text-lg text-foreground focus:outline-none focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-foreground"
+          ></textarea>
+        </div>
+
+        <altcha-widget
+          challenge="/psapi-internal-v1/altcha/challenge"
+          display="invisible"
+          auto="onfocus"
+        ></altcha-widget>
+
+        <div data-ps="src/pages/contact.astro:lx8n1i">
+          <button
+            type="submit"
+            id="contact-submit"
+            class="rounded-full bg-primary px-12 py-3 text-base text-primary-foreground transition-colors hover:bg-primary-hover focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-foreground disabled:opacity-60"
+           data-ps="src/pages/contact.astro:qxoico">
+            Submit
+          </button>
+        </div>
+
+        <p
+          id="contact-status"
+          role="status"
+          class="hidden rounded-md border-2 border-foreground bg-background px-4 py-3 text-base text-foreground"
+         data-ps="src/pages/contact.astro:wmga0d"></p>
+      </form>
+    </div>
+  </section>
+</BaseLayout>
+
+<script>
+  import 'altcha';
+
+  const form = document.getElementById('contact-form') as HTMLFormElement | null;
+  const status = document.getElementById('contact-status') as HTMLParagraphElement | null;
+  const submitBtn = document.getElementById('contact-submit') as HTMLButtonElement | null;
+
+  const showStatus = (message: string) => {
+    if (!status) return;
+    status.textContent = message;
+    status.classList.remove('hidden');
+  };
+
+  form?.addEventListener('submit', async (event) => {
+    event.preventDefault();
+    if (!submitBtn) return;
+
+    submitBtn.disabled = true;
+    const originalLabel = submitBtn.textContent;
+    submitBtn.textContent = 'Sending...';
+
+    const formData = new FormData(form);
+    const firstName = String(formData.get('first_name') ?? '').trim();
+    const lastName = String(formData.get('last_name') ?? '').trim();
+
+    try {
+      const response = await fetch('/psapi-internal-v1/forms/submit', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          _formId: formData.get('_formId'),
+          name: `${firstName} ${lastName}`.trim(),
+          first_name: firstName,
+          last_name: lastName,
+          email: formData.get('email'),
+          message: formData.get('message'),
+          altcha: formData.get('altcha'),
+        }),
+      });
+
+      const result = await response.json().catch(() => ({}));
+
+      if (response.ok && result.success) {
+        form.reset();
+        showStatus('Thank you! Your message has been sent.');
+      } else {
+        throw new Error(result.error || 'Failed to send');
+      }
+    } catch (err) {
+      showStatus(
+        err instanceof Error && err.message !== 'Failed to send'
+          ? err.message
+          : 'Your message could not be sent. Please try again.',
+      );
+    } finally {
+      submitBtn.disabled = false;
+      submitBtn.textContent = originalLabel;
+    }
+  });
+</script>

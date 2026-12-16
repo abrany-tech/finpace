@@ -1,0 +1,152 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+
+const heroGlow = {
+  src: 'https://pagesmith-cdn.com/1c8ab545/images/89a094_0012088f59c744fa9694cc96f8dc373f~mv2-4019de-920.webp',
+  width: 920,
+  height: 550,
+};
+
+const arrowIcon = {
+  src: 'https://pagesmith-cdn.com/1c8ab545/images/view-62852c-34.webp',
+  width: 34,
+  height: 34,
+};
+
+const cases = [
+  {
+    eyebrow: 'Core banking system - Kenya',
+    title: 'Bridging Crypto and Card Payments',
+    body: 'Finpace enabled Kenya-based fintech to launch a service, providing the core banking and wallet infrastructure required to connect digital asset balances with global card networks for real-time fiat spending and end-to-end compliance oversight.',
+    href: '/crypto-fiat-payments-infrastructure',
+    image: {
+      src: 'https://pagesmith-cdn.com/1c8ab545/images/raquib-975578-322.webp',
+      alt: 'RAQIB logo',
+      width: 322,
+      height: 322,
+    },
+  },
+  {
+    eyebrow: 'Mobile payments system - KSA',
+    title: 'Digital Business Wallet: Modernizing Retail and B2B Finance in KSA and the UAE',
+    body: 'The unified digital wallet and cashier platform successfully provided businesses in the KSA and GCC with absolute financial governance, streamlining operations, accelerating cash flow, and ensuring instant regulatory compliance by integrating with national identity services like Absher and Nafath.',
+    href: '/ksa-wallet-business-retail',
+    image: {
+      src: 'https://pagesmith-cdn.com/1c8ab545/images/temba-a4cc7f-363.webp',
+      alt: 'Temba logo',
+      width: 363,
+      height: 138,
+    },
+  },
+  {
+    eyebrow: 'Microloans - Africa',
+    title: 'AI-Driven Islamic Microfinance in West Africa',
+    body: "The deployment of Finpace's AI platform, featuring the Sharia-AI Credit Engine (SACE), enabled a digital microfinance institution to scale ethical, non-interest (Murabahah and Mudarabah) microloans to over 50,000 unbanked entrepreneurs in West Africa, transforming financial inclusion in the region.",
+    href: '/ai-islamic-finance-microloans-africa',
+    image: {
+      src: 'https://pagesmith-cdn.com/1c8ab545/images/nambora-4071a0-267.webp',
+      alt: 'Nambora Community Bank logo',
+      width: 267,
+      height: 194,
+    },
+  },
+  {
+    eyebrow: 'Super App - Africa',
+    title: 'Powering Intelligent Financial Inclusion in Africa',
+    body: 'By leveraging the Finpace intelligent digital banking platform, the provider achieved a transformative milestone in Sierra Leone by rapidly expanding financial accessibility and user engagement, while simultaneously ensuring robust, AI-optimized security and significant operational efficiency gains across West Africa.',
+    href: '/intelligent-financial-inclusion-africa',
+    image: {
+      src: 'https://pagesmith-cdn.com/1c8ab545/images/tayr-554bc4-423.webp',
+      alt: 'Tayr logo',
+      width: 423,
+      height: 162,
+    },
+  },
+  {
+    eyebrow: 'Neobank - Lebanon',
+    title: 'Restoring Digital Dignity through Lebanon’s First Neobank',
+    body: 'A new neobank is transforming Lebanon’s financial landscape by providing a secure, cost-effective digital wallet that integrates remittances, foreign exchange, and everyday payments. The platform leverages local market expertise and strategic partnerships to restore trust, drive financial inclusion, and support sustainable growth for individuals, merchants, and businesses.',
+    href: '/lebanon-neobank-software',
+    image: {
+      src: 'https://pagesmith-cdn.com/1c8ab545/images/nqood-f88518-474.webp',
+      alt: 'Nqood logo',
+      width: 474,
+      height: 95,
+    },
+  },
+  {
+    eyebrow: 'Neobank - UAE',
+    title: 'Core Banking and Digital Channel Delivery for a UAE Neobank',
+    body: 'Finpace enabled UAE-based fintech Sandstone Financial to launch a mobile-first neobank offering digital accounts, instant payments, cards and personal money management. Finpace provides the core banking, digital channels and back-office technology required to operate the service securely and scale it across the UAE.',
+    href: '/check-payments',
+    image: {
+      src: 'https://pagesmith-cdn.com/1c8ab545/images/Amanah-7a6da2-348.webp',
+      alt: 'Amanah+ logo',
+      width: 348,
+      height: 153,
+    },
+  },
+];
+---
+
+<BaseLayout
+  title="Finpace Client Portfolio: Payments & Core Banking Success"
+  description="See how Finpace empowers leading fintechs and enterprises to launch modern digital finance platforms. Explore case studies on core banking, payments, and crypto solutions."
+  headerVariant="solid"
+>
+  <main class="bg-background text-foreground" data-ps="src/pages/clients.astro:p52b5f">
+    <section class="relative overflow-hidden" data-ps="src/pages/clients.astro:55f12z">
+      <div
+        class="pointer-events-none absolute left-1/2 top-1/2 w-[min(920px,100%)] -translate-x-1/2 -translate-y-1/2"
+        aria-hidden="true"
+       data-ps="src/pages/clients.astro:6u8qdt">
+        <img
+          src={heroGlow.src}
+          width={heroGlow.width}
+          height={heroGlow.height}
+          alt=""
+          class="h-auto w-full" data-ps="src/pages/clients.astro:1gfo9p" />
+      </div>
+      <div class="relative mx-auto max-w-[1100px] px-6 pb-24 pt-40 text-center md:pt-48" data-ps="src/pages/clients.astro:6u8qds">
+        <h1 class="text-h1 font-bold leading-[1.08] text-[hsl(0_0%_9%)]" data-ps="src/pages/clients.astro:iasnpm">
+          Our work shaping modern finance
+        </h1>
+      </div>
+    </section>
+
+    <section class="mx-auto max-w-[1100px] px-6 pb-24" aria-label="Client case studies" data-ps="src/pages/clients.astro:55f12y">
+      {cases.map((item, __psIdx) => (
+        <article class="grid items-center gap-12 py-20 md:grid-cols-2 md:gap-16" data-ps={`src/pages/clients.astro:yvdcda-${__psIdx}`}>
+          <div class="max-w-[470px]" data-ps={`src/pages/clients.astro:6u8qdr-${__psIdx}`}>
+            <p class="text-lg font-light text-muted-foreground" data-ps={`src/pages/clients.astro:1mu2tk-${__psIdx}`}>{item.eyebrow}</p>
+            <h2 class="text-h2 mt-3 font-bold leading-[1.2]" data-ps={`src/pages/clients.astro:wz7kx7-${__psIdx}`}>{item.title}</h2>
+            <p class="mt-6 text-lg leading-relaxed tracking-wide" data-ps={`src/pages/clients.astro:1mu2tj-${__psIdx}`}>{item.body}</p>
+            <p class="mt-8" data-ps={`src/pages/clients.astro:1mu2ti-${__psIdx}`}>
+              <a
+                href={item.href}
+                class="inline-flex items-center gap-2 text-xl font-semibold text-[#282626] hover:underline"
+               data-ps={`src/pages/clients.astro:5h3tw8-${__psIdx}`}>
+                <span data-ps={`src/pages/clients.astro:ptes9d-${__psIdx}`}>View</span>
+                <img
+                  src={arrowIcon.src}
+                  width={arrowIcon.width}
+                  height={arrowIcon.height}
+                  alt=""
+                  class="h-8 w-8" data-ps={`src/pages/clients.astro:ybmcxx-${__psIdx}`} />
+              </a>
+            </p>
+          </div>
+          <div class="flex justify-center md:justify-end" data-ps={`src/pages/clients.astro:6u8qdq-${__psIdx}`}>
+            <img
+              src={item.image.src}
+              width={item.image.width}
+              height={item.image.height}
+              alt={item.image.alt}
+              loading="lazy"
+              class="h-auto max-w-full" data-ps={`src/pages/clients.astro:ybmcxy-${__psIdx}`} />
+          </div>
+        </article>
+      ))}
+    </section>
+  </main>
+</BaseLayout>

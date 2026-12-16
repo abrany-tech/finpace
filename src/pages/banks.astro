@@ -1,0 +1,308 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+
+const tickIcon = 'https://pagesmith-cdn.com/1c8ab545/images/tick-bbbec9-23.webp';
+
+const challenges = [
+  {
+    title: 'Slow time to market',
+    body: 'Traditional banking systems limit the speed of innovation. Finpace enables banks to introduce new products within weeks, supporting rapid adaptation to changing customer expectations and regulatory conditions.',
+    items: [
+      'Accelerated product deployment cycles',
+      'Configurable, no-code product orchestration',
+      'Pre-integrated modules for faster go-to-market',
+    ],
+    image: {
+      src: 'https://pagesmith-cdn.com/1c8ab545/images/timetomarket-31de1e-266.webp',
+      alt: 'Illustration of a bank connected to a product dial',
+      width: 266,
+      height: 188,
+    },
+  },
+  {
+    title: 'Legacy workflows and siloed systems',
+    body: 'Disconnected systems and manual processes lead to inefficiencies and errors. Finpace brings operational unity with a platform that automates critical tasks and ensures real-time collaboration across teams.',
+    items: [
+      'End-to-end process automation',
+      'Centralized operational visibility',
+      'Seamless coordination across departments and channels',
+    ],
+    image: {
+      src: 'https://pagesmith-cdn.com/1c8ab545/images/legacy-core-a2cbd7-349.webp',
+      alt: 'Illustration of connected workflow documents and a monitor with gears',
+      width: 349,
+      height: 294,
+    },
+  },
+  {
+    title: 'Compliance and cost pressure',
+    body: 'Meeting compliance requirements often adds complexity and cost. Finpace embeds regulatory checks, documentation, and controls directly into core processes to simplify oversight and reduce risk.',
+    items: [
+      'Real-time eligibility and onboarding verification',
+      'Automated compliance records and audit trails',
+      'Centralized role-based permissions and controls',
+    ],
+    image: {
+      src: 'https://pagesmith-cdn.com/1c8ab545/images/compliance-42d9bd-297.webp',
+      alt: 'Illustration of a shield, a rising arrow and a certified document',
+      width: 297,
+      height: 294,
+    },
+  },
+  {
+    title: 'Legacy Technology Constraints',
+    body: 'Legacy technology restricts scalability and innovation. Finpace replaces outdated systems with a flexible, modular architecture designed for continuous evolution and efficient deployment.',
+    items: [
+      'API-first, cloud-native technology stack',
+      'Modular components for adaptable system design',
+      'Cloud or hybrid deployment based on institutional needs',
+    ],
+    image: {
+      src: 'https://pagesmith-cdn.com/1c8ab545/images/technology-f215d4-361.webp',
+      alt: 'Illustration of two cards linked to a gear',
+      width: 361,
+      height: 224,
+    },
+  },
+];
+
+const differentiators = [
+  {
+    title: 'Composable at the core',
+    body: 'Finpace is designed for long-term adaptability. It avoids system bloat and outdated workarounds by providing a clean, modular framework that grows with your business.',
+    icon: {
+      src: 'https://pagesmith-cdn.com/1c8ab545/images/mark-d58c5b-119.webp',
+      alt: '',
+      width: 119,
+      height: 58,
+    },
+  },
+  {
+    title: 'Deploy fast. Evolve faster.',
+    body: 'New banking services can be launched in weeks. Finpace allows you to activate or deactivate system modules as needed, with no disruption to operations or customer experience.',
+    icon: {
+      src: 'https://static.wixstatic.com/media/89a094_e2c88dea35c84a138b015df4e6c00749~mv2.png/v1/fill/w_77,h_78,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/icon2.png',
+      alt: '',
+      width: 77,
+      height: 78,
+    },
+  },
+  {
+    title: 'Regulation-ready by design',
+    body: 'Compliance is built into the foundation. Security protocols, eligibility checks, and reporting tools are embedded within each workflow to ensure consistent and audit-ready operations.',
+    icon: {
+      src: 'https://pagesmith-cdn.com/1c8ab545/images/bulb-bda12a-125.webp',
+      alt: '',
+      width: 125,
+      height: 60,
+    },
+  },
+];
+
+const plans = [
+  {
+    title: 'Start',
+    lead: 'For banks launching their first digital experiences.',
+    items: ['Core account tools', 'Simplified compliance workflows', 'Cloud deployment'],
+    cta: 'Apply now',
+    variant: 'start',
+  },
+  {
+    title: 'Enterprise',
+    lead: 'For large banks expanding across markets or products.',
+    items: ['Workflow automation and analytics', 'Compliance at scale', 'Hybrid deployment or self-hosted'],
+    cta: 'Get a demo',
+    variant: 'enterprise',
+  },
+];
+---
+
+<BaseLayout
+  title="AI-Driven Banking Platform for Banks | Finpace Core and Middleware"
+  description="Transform your bank with Finpace, an AI-powered core and middleware platform. Automate operations, personalize services, and accelerate product delivery with built-in intelligence and modular design."
+  headerVariant="solid"
+>
+  <div class="banks-page" data-ps="src/pages/banks.astro:l5gvrd">
+    <!-- Hero -->
+    <section class="bg-surface" data-ps="src/pages/banks.astro:tkxpp3">
+      <div class="mx-auto grid max-w-[1000px] items-center gap-10 px-6 py-20 md:grid-cols-2 md:py-28" data-ps="src/pages/banks.astro:l5gvre">
+        <div data-ps="src/pages/banks.astro:l5gvrf">
+          <h1 class="text-h1 font-bold leading-[1.1] text-[#171717]" data-ps="src/pages/banks.astro:45tafz">
+            Unblock Growth. Rewire Your Bank for What’s Next.
+          </h1>
+          <p class="mt-8 max-w-[480px] text-[18px] leading-[27px] tracking-[0.9px] text-[#222222]" data-ps="src/pages/banks.astro:dldb22">
+            Finpace isn’t a system replacement — it’s a smarter foundation. We help banks overcome the real blockers to innovation: rigid legacy cores, operational bottlenecks, and high compliance overhead. With Finpace, you don’t just digitize. You accelerate.
+          </p>
+          <a href="/contact" class="btn btn-mint mt-10" data-ps="src/pages/banks.astro:6hfecx">Get a demo</a>
+        </div>
+        <img
+          src="https://pagesmith-cdn.com/1c8ab545/images/finpace-bank-core-83ff6b-443.webp"
+          alt="Illustration of a laptop with a shield icon and a phone showing a bar chart beneath a rising arrow"
+          width="443"
+          height="302"
+          fetchpriority="high"
+          class="h-auto w-full max-w-[443px] justify-self-center" data-ps="src/pages/banks.astro:in7rf2" />
+      </div>
+    </section>
+
+    <!-- Challenges -->
+    <section class="bg-background" data-ps="src/pages/banks.astro:tkxppp">
+      <div class="mx-auto max-w-[1000px] px-6 py-24" data-ps="src/pages/banks.astro:l5gvrg">
+        <h2 class="text-h2 font-bold text-black" data-ps="src/pages/banks.astro:iu87o9">Challenges we solve</h2>
+
+        {challenges.map((c, i) => (
+          <div class:list={['grid items-center gap-12 md:grid-cols-2 md:gap-20', i === 0 ? 'mt-16' : 'mt-24']} data-ps={`src/pages/banks.astro:l5gvrh-${i}`}>
+            <div class:list={[i % 2 === 1 && 'md:order-2']} data-ps={`src/pages/banks.astro:l5gvri-${i}`}>
+              <img
+                src={c.image.src}
+                alt={c.image.alt}
+                width={c.image.width}
+                height={c.image.height}
+                loading="lazy"
+                class="h-auto max-w-full" data-ps={`src/pages/banks.astro:in7rf3-${i}`} />
+            </div>
+            <div class:list={[i % 2 === 1 && 'md:order-1']} data-ps={`src/pages/banks.astro:59jdx6-${i}`}>
+              <h3 class="font-futura text-[clamp(1.75rem,1.3rem+1.2vw,2.2rem)] leading-[1.3] text-black" data-ps={`src/pages/banks.astro:xin4vv-${i}`}>{c.title}</h3>
+              <p class="mt-4 text-[18px] leading-[28.8px] text-[#222222]" data-ps={`src/pages/banks.astro:dldb21-${i}`}>{c.body}</p>
+              <ul class="mt-6 space-y-4">
+                {c.items.map((item, __psIdx2) => (
+                  <li class="flex items-start gap-3" data-ps={`src/pages/banks.astro:i39b6j-${__psIdx2}`}>
+                    <img src={tickIcon} alt="" width="23" height="23" loading="lazy" class="mt-1 h-[23px] w-[23px] shrink-0" data-ps={`src/pages/banks.astro:in7rf4-${__psIdx2}`} />
+                    <span class="text-[18px] leading-[27px] tracking-[0.9px] text-black" data-ps={`src/pages/banks.astro:mvedb3-${__psIdx2}`}>{item}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    <!-- What makes us different -->
+    <section class="bg-[#222222] text-white" data-ps="src/pages/banks.astro:tkxppq">
+      <div class="mx-auto max-w-[1000px] px-6 py-24" data-ps="src/pages/banks.astro:59jdx7">
+        <h2 class="font-futura text-[clamp(2rem,1.5rem+1.4vw,2.5rem)] leading-[1.3] text-white" data-ps="src/pages/banks.astro:iu87o8">What makes us different</h2>
+        <div class="mt-16 grid gap-14 md:grid-cols-3 md:gap-10" data-ps="src/pages/banks.astro:59jdx8">
+          {differentiators.map((d, __psIdx) => (
+            <div data-ps={`src/pages/banks.astro:59jdx9-${__psIdx}`}>
+              <img src={d.icon.src} alt={d.icon.alt} width={d.icon.width} height={d.icon.height} loading="lazy" class="h-auto max-w-full" data-ps={`src/pages/banks.astro:in7rf5-${__psIdx}`} />
+              <h2 class="mt-8 text-[clamp(1.5rem,1.2rem+0.8vw,2rem)] leading-[1.3] text-white" data-ps={`src/pages/banks.astro:iu87nm-${__psIdx}`}>{d.title}</h2>
+              <p class="mt-5 text-[18px] leading-[27px] font-bold tracking-[0.9px] text-white" data-ps={`src/pages/banks.astro:dldb20-${__psIdx}`}>{d.body}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- Trusted by digital-first institutions -->
+    <section class="bg-surface" data-ps="src/pages/banks.astro:tkxppr">
+      <div class="mx-auto grid max-w-[1000px] items-center gap-12 px-6 py-24 md:grid-cols-2 md:gap-20" data-ps="src/pages/banks.astro:59jdxa">
+        <div data-ps="src/pages/banks.astro:59jdxb">
+          <h2 class="font-futura text-[clamp(2rem,1.5rem+1.4vw,2.5rem)] leading-[1.3] text-black" data-ps="src/pages/banks.astro:iu87nl">Trusted by digital-first institutions</h2>
+          <p class="mt-8 text-[18px] leading-[28.8px] text-[#222222]" data-ps="src/pages/banks.astro:dldb1z">
+            Leading financial institutions choose Finpace to reduce complexity, accelerate change, and build modern banking experiences.
+          </p>
+          <a href="/contact" class="btn btn-mint mt-10" data-ps="src/pages/banks.astro:6hfecw">
+            Get a demo
+            <svg viewBox="0 0 60 60" width="20" height="20" aria-hidden="true" class="shrink-0"><path fill="currentColor" d="M46.5 28.9L20.6 3c-.6-.6-1.6-.6-2.2 0l-4.8 4.8c-.6.6-.6 1.6 0 2.2l19.8 20-19.9 19.9c-.6.6-.6 1.6 0 2.2l4.8 4.8c.6.6 1.6.6 2.2 0l21-21 4.8-4.8c.8-.6.8-1.6.2-2.2z"></path></svg>
+          </a>
+        </div>
+        <img
+          src="https://pagesmith-cdn.com/1c8ab545/images/finpace-clients-d87880-484.webp"
+          alt="Grid of illustrated banking tiles: cards, transfers, documents, shields and charts"
+          width="484"
+          height="323"
+          loading="lazy"
+          class="h-auto w-full max-w-[484px] justify-self-center" data-ps="src/pages/banks.astro:in7rf6" />
+      </div>
+    </section>
+
+    <!-- Plans -->
+    <section class="bg-background" data-ps="src/pages/banks.astro:tkxpps">
+      <div class="mx-auto grid max-w-[1000px] gap-10 px-6 py-24 md:grid-cols-2" data-ps="src/pages/banks.astro:59jdxc">
+        {plans.map((p, __psIdx) => (
+          <div class:list={[
+            'flex min-h-[420px] flex-col rounded-[10px] p-10 shadow-[0_8px_20px_rgba(0,0,0,0.18)]',
+            p.variant === 'start' ? 'bg-surface' : 'plan-enterprise',
+          ]} data-ps={`src/pages/banks.astro:59jdxd-${__psIdx}`}>
+            <h3 class="font-futura text-[clamp(1.75rem,1.3rem+1.2vw,2.2rem)] leading-[1.3] text-black" data-ps={`src/pages/banks.astro:xin4vu-${__psIdx}`}>{p.title}</h3>
+            <p class="mt-6 text-[18px] leading-[1.9] font-bold tracking-[0.9px] text-black" data-ps={`src/pages/banks.astro:dldb1y-${__psIdx}`}>{p.lead}</p>
+            <ul class="mt-8 list-disc space-y-3 pl-6 text-[18px] leading-[1.9] tracking-[0.9px] text-black">
+              {p.items.map((item) => <li data-ps={`src/pages/banks.astro:i39b6i-${__psIdx}`}>{item}</li>)}
+            </ul>
+            <div class="mt-auto pt-10" data-ps={`src/pages/banks.astro:59jdxe-${__psIdx}`}>
+              <a href="/contact" class:list={['btn', p.variant === 'start' ? 'btn-grey' : 'btn-mint']} data-ps={`src/pages/banks.astro:6hfecv-${__psIdx}`}>{p.cta}</a>
+            </div>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    <!-- Closing call to action -->
+    <section class="bg-[#222222] text-white" data-ps="src/pages/banks.astro:87li05">
+      <div class="mx-auto max-w-[1000px] px-6 py-24" data-ps="src/pages/banks.astro:59jdxf">
+        <h2 class="font-futura text-[clamp(2rem,1.5rem+1.6vw,2.625rem)] leading-[1.3] text-white" data-ps="src/pages/banks.astro:iu87nk">Ready to solve what matters most?</h2>
+        <p class="mt-8 max-w-[520px] text-[18px] leading-[27px] font-bold tracking-[0.9px] text-[#fafafa]" data-ps="src/pages/banks.astro:50ref0">
+          Let’s explore how Finpace can help your bank grow with less friction.
+        </p>
+        <a href="/contact" class="btn btn-mint mt-12" data-ps="src/pages/banks.astro:4si6e7">Contact us</a>
+      </div>
+    </section>
+  </div>
+</BaseLayout>
+
+<style>
+  .banks-page {
+    font-family: var(--font-sans);
+  }
+
+  .font-futura {
+    font-family: 'Futura PT', Futura, 'Century Gothic', var(--font-sans);
+    font-weight: 700;
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.75rem 2rem;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    line-height: 1.2;
+    border: 9px solid transparent;
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+
+  .btn-mint {
+    background-color: var(--color-secondary);
+    color: var(--color-secondary-foreground);
+    border-color: var(--color-secondary);
+  }
+
+  .btn-mint:hover {
+    background-color: var(--color-secondary-hover);
+    border-color: var(--color-secondary-hover);
+  }
+
+  .btn-grey {
+    background-color: hsl(0 3% 91%);
+    color: #000;
+    border-color: hsl(0 3% 91%);
+  }
+
+  .btn-grey:hover {
+    background-color: hsl(0 0% 85%);
+    border-color: hsl(0 0% 85%);
+  }
+
+  .plan-enterprise {
+    background-image: linear-gradient(135deg, #ffffff 0%, #c9fff4 55%, #8ff7e4 100%);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .btn {
+      transition: none;
+    }
+  }
+</style>

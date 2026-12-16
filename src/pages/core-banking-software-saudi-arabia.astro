@@ -1,0 +1,474 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+
+const pageTitle = 'Core Banking Software in Saudi Arabia | Finpace';
+const pageDescription =
+  'Finpace provides core banking software for Saudi financial institutions launching digital banks, wallets and modernization programs with controlled delivery and long-term platform ownership.';
+
+const cards = [
+  {
+    img: 'https://pagesmith-cdn.com/1c8ab545/images/finpace-cards-b2cffa-236.webp',
+    alt: 'Card programs illustration: phone showing a card screen',
+    title: 'Card programs',
+    paras: [
+      'Finpace supports debit, prepaid, virtual and physical card products through the institution’s issuing and processing setup.',
+      'Teams manage card status, customer controls, transaction visibility and servicing activity through the platform, with processor connectivity handled as part of the implementation.',
+    ],
+  },
+  {
+    img: 'https://pagesmith-cdn.com/1c8ab545/images/finpace-accounts-8aeafc-236.webp',
+    alt: 'Accounts and ledger illustration: phone showing an account balance',
+    title: 'Accounts and ledger operations',
+    paras: [
+      'Finpace provides the account and ledger layer for digital financial products, covering balances, postings, statements, reconciliation and reporting.',
+      'It operates as the primary account system for a new proposition or sits alongside an existing core where the institution keeps its general ledger, accounting policy and statutory reporting unchanged.',
+    ],
+  },
+  {
+    img: 'https://pagesmith-cdn.com/1c8ab545/images/finpace-agent-banking-0bb987-236.webp',
+    alt: 'Wallet illustration: phone showing a wallet balance',
+    title: 'Wallet infrastructure',
+    paras: [
+      'Finpace supports wallet-led financial products with controlled customer accounts, stored-value logic, transaction records and operational servicing.',
+      'Institutions use the platform to manage wallet activity as part of the broader digital finance environment, rather than running the wallet as a separate product with its own operational process.',
+    ],
+  },
+  {
+    img: 'https://pagesmith-cdn.com/1c8ab545/images/finpace-crypto-b6e6c7-236.webp',
+    alt: 'Digital asset illustration: phone showing a crypto portfolio',
+    title: 'Digital asset services',
+    paras: [
+      'Finpace extends digital banking with infrastructure for regulated digital asset products.',
+      'Institutions manage digital asset accounts, wallet activity, custody operations, transaction controls and customer servicing through the same operating environment used for their broader financial product portfolio.',
+      'This gives the business a controlled route to digital asset services without creating a separate customer layer, back-office process or technology stack.',
+    ],
+  },
+  {
+    img: 'https://pagesmith-cdn.com/1c8ab545/images/finpace_KYC-513448-236.webp',
+    alt: 'Onboarding illustration: phone showing an identity verification step',
+    title: 'Onboarding and identity verification',
+    paras: [
+      'Finpace supports digital onboarding with identity verification, screening and review controls built into the customer application process.',
+      'Institutions manage KYC decisions inside the platform, supported by document verification, biometric checks and approved third-party providers. The result is a controlled onboarding process that supports AML requirements without turning customer acquisition into a manual back-office exercise.',
+    ],
+  },
+  {
+    img: 'https://pagesmith-cdn.com/1c8ab545/images/Finpace-microfinance-5f59c7-236.webp',
+    alt: 'Lending illustration: phone showing a financing screen',
+    title: 'Lending and Islamic finance operations',
+    paras: [
+      'Finpace supports lending from application through servicing, with product logic configured around the institution’s credit policy and financing model.',
+      'For Saudi programs, the platform supports conventional lending and Sharia-compliant structures where required. Approvals, disbursements, repayment schedules, collections and servicing records remain inside the same controlled operating environment.',
+    ],
+  },
+];
+
+const integrations = [
+  {
+    img: 'https://pagesmith-cdn.com/1c8ab545/images/baas-api-9be1dd-244.webp',
+    alt: 'Saudi financial infrastructure illustration: API connection to a banking app',
+    title: 'Saudi financial infrastructure',
+    paras: [
+      'Finpace integrates with the infrastructure selected for the Saudi program and brings external provider activity into the institution’s operating environment.',
+      'Production access, certification and commercial arrangements are handled through the institution’s approved bank, processor, scheme partner, bureau, identity provider or licensed service provider.',
+    ],
+  },
+  {
+    img: 'https://pagesmith-cdn.com/1c8ab545/images/Mobile-money-b03194-244.webp',
+    alt: 'Sponsor bank and BaaS illustration: customer with payment logos',
+    title: 'Sponsor bank and BaaS connectivity',
+    paras: [
+      'Finpace supports programs delivered through sponsor bank or BaaS arrangements, where regulated accounts, cards or payments are provided by a licensed partner.',
+      'The institution keeps the branded digital experience, customer servicing, reporting and operational control inside Finpace.',
+    ],
+  },
+  {
+    img: 'https://pagesmith-cdn.com/1c8ab545/images/KYC-fc78cc-244.webp',
+    alt: 'Identity verification illustration: selfie check on a phone',
+    title: 'Identity and business verification',
+    paras: [
+      'Finpace integrates with identity verification and KYB providers for customer and business onboarding.',
+      'Verification results, screening outcomes, review decisions and customer status changes are handled inside the platform workflow.',
+    ],
+  },
+  {
+    img: 'https://pagesmith-cdn.com/1c8ab545/images/credit-scoring-8a491b-244.webp',
+    alt: 'Credit information illustration: credit score dial',
+    title: 'Credit information',
+    paras: [
+      'Saudi credit information infrastructure, including SIMAH where required, can be incorporated into lending and risk assessment processes.',
+      'Bureau responses, approvals, overrides and borrower records remain connected to the lending workflow.',
+    ],
+  },
+  {
+    img: 'https://pagesmith-cdn.com/1c8ab545/images/remittance-076336-244.webp',
+    alt: 'FX and remittance illustration: currency conversion card',
+    title: 'FX & Remittance',
+    paras: [
+      'International transfers and currency exchange are supported through the institution’s approved banking, FX and remittance partners.',
+      'Transfer status, exchange activity, customer records and settlement visibility remain inside Finpace.',
+    ],
+  },
+  {
+    img: 'https://pagesmith-cdn.com/1c8ab545/images/cryptocurrency-ec1616-244.webp',
+    alt: 'Instant transfers illustration: coins and transfer cards',
+    title: 'Instant transfers',
+    paras: [
+      'Real-time transfer flows are supported through SARIE-related connectivity arranged through the institution’s approved access route.',
+      'Transfers, statuses, transaction records, failed-payment review and support activity remain visible inside the operating environment.',
+    ],
+  },
+];
+---
+
+<BaseLayout title={pageTitle} description={pageDescription}>
+  <main class="bg-white text-black" data-ps="src/pages/core-banking-software-saudi-arabia.astro:92i4p4">
+    <!-- Hero -->
+    <section class="px-5 pt-16 pb-20 md:pt-24 md:pb-28" data-ps="src/pages/core-banking-software-saudi-arabia.astro:3qm963">
+      <div class="mx-auto max-w-[1000px] text-center" data-ps="src/pages/core-banking-software-saudi-arabia.astro:4qlh8c">
+        <h1 class="mx-auto max-w-[900px] text-[clamp(2.25rem,1.3rem+3vw,3.875rem)] leading-[1.1] font-bold tracking-tight text-[#171717]" data-ps="src/pages/core-banking-software-saudi-arabia.astro:p6u7y">
+          Core banking platform for Saudi digital finance programs
+        </h1>
+        <div class="mx-auto mt-10 max-w-[760px] space-y-5 text-[clamp(1.05rem,0.95rem+0.4vw,1.5rem)] leading-[1.6] text-[#343333]" data-ps="src/pages/core-banking-software-saudi-arabia.astro:4qlh8d">
+          <p data-ps="src/pages/core-banking-software-saudi-arabia.astro:de1bjd">Finpace helps financial institutions in Saudi Arabia modernize banking operations and launch new digital propositions on a controlled core platform.</p>
+          <p data-ps="src/pages/core-banking-software-saudi-arabia.astro:de1bir">The platform supports the operating layer behind digital banks, wallets and financial services, giving institutions the control to move from strategy to production with confidence.</p>
+        </div>
+        <p class="mt-10" data-ps="src/pages/core-banking-software-saudi-arabia.astro:de1biq">
+          <a href="/contact" class="text-[clamp(1.1rem,1rem+0.5vw,1.5rem)] font-bold tracking-[0.05em] text-black underline-offset-4 hover:underline" data-ps="src/pages/core-banking-software-saudi-arabia.astro:636b83">Discuss your implementtion ➞</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- Dark product band -->
+    <section class="bg-[#06070b] text-white" data-ps="src/pages/core-banking-software-saudi-arabia.astro:3qm964">
+      <div class="mx-auto grid max-w-[1200px] items-center gap-10 px-5 py-16 md:grid-cols-[1fr_1.1fr] md:py-24" data-ps="src/pages/core-banking-software-saudi-arabia.astro:4qlh8e">
+        <h2 class="text-[clamp(2rem,1.2rem+2.4vw,3.125rem)] leading-[1.5] font-bold tracking-[0.04em]" data-ps="src/pages/core-banking-software-saudi-arabia.astro:dz82zq">
+          Core banking, wallets, digital channels and delivery ownership
+        </h2>
+        <img
+          src="https://pagesmith-cdn.com/1c8ab545/images/saudi-neobank-9f6353-942.webp"
+          alt="Mobile banking app screens on several phones with a QR payment card"
+          width="942"
+          height="581"
+          loading="eager"
+          class="h-auto w-full" data-ps="src/pages/core-banking-software-saudi-arabia.astro:28ccu8" />
+      </div>
+    </section>
+
+    <!-- Own the core -->
+    <section class="px-5 py-20 md:py-28" data-ps="src/pages/core-banking-software-saudi-arabia.astro:3qm96q">
+      <div class="mx-auto max-w-[980px]" data-ps="src/pages/core-banking-software-saudi-arabia.astro:4qlh8f">
+        <img
+          src="https://pagesmith-cdn.com/1c8ab545/images/core-bank-admin-7617ad-980.webp"
+          alt="Core banking administration dashboard showing transfer requests, orders and customers"
+          width="980"
+          height="488"
+          loading="lazy"
+          class="h-auto w-full" data-ps="src/pages/core-banking-software-saudi-arabia.astro:28ccu9" />
+        <h2 class="mx-auto mt-16 max-w-[800px] text-center text-[clamp(2rem,1.2rem+2.4vw,3.125rem)] leading-[1.5] font-bold tracking-[0.04em]" data-ps="src/pages/core-banking-software-saudi-arabia.astro:dz82zp">
+          Own the core behind the digital product
+        </h2>
+        <div class="mx-auto mt-10 max-w-[760px] space-y-6 text-[clamp(1.05rem,0.95rem+0.4vw,1.5rem)] leading-[1.6] text-[#343333]" data-ps="src/pages/core-banking-software-saudi-arabia.astro:4qlh8g">
+          <p data-ps="src/pages/core-banking-software-saudi-arabia.astro:de1bip">Finpace provides the core banking infrastructure for institutions building new digital propositions or modernizing existing banking operations in Saudi Arabia.</p>
+          <p data-ps="src/pages/core-banking-software-saudi-arabia.astro:de1bio">The platform gives the institution a controlled environment for product management, account operations, ledger integrity and digital service delivery. Customer channels, operational workflows and back-office administration work from the same foundation.</p>
+          <p data-ps="src/pages/core-banking-software-saudi-arabia.astro:de1bin">It is designed for programs where launch speed, resilience and long-term technology ownership must be addressed together.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Saudi digital finance with map -->
+    <section class="px-5 pb-20 md:pb-28" data-ps="src/pages/core-banking-software-saudi-arabia.astro:3qm96r">
+      <div class="relative mx-auto max-w-[980px] overflow-hidden" data-ps="src/pages/core-banking-software-saudi-arabia.astro:4qlh8h">
+        <img
+          src="https://pagesmith-cdn.com/1c8ab545/images/bank-software-gcc-75e666-980.webp"
+          alt="Green gradient panel with a dotted map of Saudi Arabia"
+          width="980"
+          height="492"
+          loading="lazy"
+          class="block h-auto w-full" data-ps="src/pages/core-banking-software-saudi-arabia.astro:28ccua" />
+        <h2 class="absolute top-[18%] left-[6%] max-w-[46%] text-[clamp(1.6rem,1rem+2vw,3.125rem)] leading-[1.5] font-bold tracking-[0.04em] text-black" data-ps="src/pages/core-banking-software-saudi-arabia.astro:dz82zo">
+          Core banking for Saudi digital finance
+        </h2>
+      </div>
+      <div class="mx-auto mt-14 max-w-[760px] space-y-6 text-[clamp(1.05rem,0.95rem+0.4vw,1.5rem)] leading-[1.6] text-[#343333]" data-ps="src/pages/core-banking-software-saudi-arabia.astro:4qlh8i">
+        <p data-ps="src/pages/core-banking-software-saudi-arabia.astro:de1bim">Digital banking in Saudi Arabia is no longer only a channel initiative. Banks, wallet providers and new financial ventures need a core platform that can support the operating model behind the product.</p>
+        <p data-ps="src/pages/core-banking-software-saudi-arabia.astro:de1bil">Finpace provides that foundation. The platform supports account operations, ledger control, product configuration, digital channels and back-office administration from one environment.</p>
+        <p data-ps="src/pages/core-banking-software-saudi-arabia.astro:de1bik">For Saudi institutions, Finpace offers a controlled route to launch new propositions, modernize existing operations and retain ownership of future change.</p>
+      </div>
+    </section>
+
+    <!-- Banking operations beyond go-live -->
+    <section class="px-5 pb-24 md:pb-32" data-ps="src/pages/core-banking-software-saudi-arabia.astro:3qm96s">
+      <div class="mx-auto max-w-[980px]" data-ps="src/pages/core-banking-software-saudi-arabia.astro:4qlh94">
+        <div class="mx-auto max-w-[760px]" data-ps="src/pages/core-banking-software-saudi-arabia.astro:4qlh95">
+          <p class="text-[1.375rem] tracking-[0.05em] text-black" data-ps="src/pages/core-banking-software-saudi-arabia.astro:de1bij">Finpace overview</p>
+          <h3 class="mt-3 text-[clamp(1.6rem,1.2rem+1vw,2.2rem)] leading-[1.4] font-bold text-black" data-ps="src/pages/core-banking-software-saudi-arabia.astro:snn084">Banking operations beyond go-live</h3>
+          <div class="mt-8 space-y-6 text-[clamp(1.05rem,0.95rem+0.4vw,1.5rem)] leading-[1.6] text-[#343333]" data-ps="src/pages/core-banking-software-saudi-arabia.astro:4qlh96">
+            <p data-ps="src/pages/core-banking-software-saudi-arabia.astro:de1bii">Finpace is built for the point where a digital banking product becomes a live operation.</p>
+            <p data-ps="src/pages/core-banking-software-saudi-arabia.astro:de1bhw">The platform gives institutions control over accounts, transactions, approvals, exceptions and service activity from one environment. This allows teams to operate the product with the governance and visibility expected from regulated financial services.</p>
+            <p data-ps="src/pages/core-banking-software-saudi-arabia.astro:de1bhv">As the program grows, Finpace supports ongoing product change without separating the customer experience from the core banking operation.</p>
+          </div>
+        </div>
+
+        <div class="relative mt-20 grid gap-x-16 gap-y-20 md:grid-cols-2" data-ps="src/pages/core-banking-software-saudi-arabia.astro:4qlh97">
+          <img
+            src="https://pagesmith-cdn.com/1c8ab545/images/and_edited_edited-b248f9-202.webp"
+            alt=""
+            aria-hidden="true"
+            width="202"
+            height="182"
+            loading="lazy"
+            class="pointer-events-none absolute top-[6%] left-1/2 hidden w-[202px] -translate-x-1/2 md:block" data-ps="src/pages/core-banking-software-saudi-arabia.astro:28ccub" />
+          {cards.map((card, __psIdx) => (
+            <article class="max-w-[420px]" data-ps={`src/pages/core-banking-software-saudi-arabia.astro:5sj8zv-${__psIdx}`}>
+              <img src={card.img} alt={card.alt} width="236" height="268" loading="lazy" class="h-auto w-[236px] max-w-full" data-ps={`src/pages/core-banking-software-saudi-arabia.astro:28ccuc-${__psIdx}`} />
+              <h3 class="mt-8 text-[clamp(1.6rem,1.2rem+1vw,2.2rem)] leading-[1.4] font-bold text-black" data-ps={`src/pages/core-banking-software-saudi-arabia.astro:snn083-${__psIdx}`}>{card.title}</h3>
+              <div class="mt-5 space-y-5 text-[1.125rem] leading-[1.5] tracking-[0.05em] text-black" data-ps={`src/pages/core-banking-software-saudi-arabia.astro:4qlh98-${__psIdx}`}>
+                {card.paras.map((p) => <p data-ps={`src/pages/core-banking-software-saudi-arabia.astro:de1bhu-${__psIdx}`}>{p}</p>)}
+              </div>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- Channel pills and admin back office -->
+    <section class="px-5 pb-20" data-ps="src/pages/core-banking-software-saudi-arabia.astro:3qm96t">
+      <div class="mx-auto max-w-[980px]" data-ps="src/pages/core-banking-software-saudi-arabia.astro:4qlh99">
+        <div class="inline-flex gap-1 rounded-[20px] bg-[#efefef] p-1.5" role="presentation" data-ps="src/pages/core-banking-software-saudi-arabia.astro:4qlh9a">
+          <span class="rounded-full px-6 py-2.5 text-[1rem] tracking-[0.05em] text-black" data-ps="src/pages/core-banking-software-saudi-arabia.astro:c9yx4n">Mobile app</span>
+          <span class="rounded-full px-6 py-2.5 text-[1rem] tracking-[0.05em] text-black" data-ps="src/pages/core-banking-software-saudi-arabia.astro:c9yx4o">Web interface</span>
+          <span class="rounded-full bg-white px-6 py-2.5 text-[1rem] tracking-[0.05em] text-black" data-ps="src/pages/core-banking-software-saudi-arabia.astro:c9yx4p">Admin back office</span>
+        </div>
+        <img
+          src="https://pagesmith-cdn.com/1c8ab545/images/89a094_37a3122281d54067b7f9cd3d9a072991~mv2-ebdf8a-980.webp"
+          alt="Admin back office screen listing card holds with status and actions"
+          width="980"
+          height="609"
+          loading="lazy"
+          class="mt-10 h-auto w-full" data-ps="src/pages/core-banking-software-saudi-arabia.astro:28ccud" />
+        <div class="mx-auto mt-14 max-w-[760px] space-y-6 text-[clamp(1.05rem,0.95rem+0.4vw,1.5rem)] leading-[1.6] text-[#343333]" data-ps="src/pages/core-banking-software-saudi-arabia.astro:4qlh9b">
+          <p data-ps="src/pages/core-banking-software-saudi-arabia.astro:de1bht">Finpace gives internal teams the control layer for managing a live digital banking operation.</p>
+          <p data-ps="src/pages/core-banking-software-saudi-arabia.astro:de1bhs">From one environment, institutions manage users, permissions, approvals, cases, customer records and product settings. This keeps daily operations connected to the same core platform that supports the customer channels.</p>
+          <p data-ps="src/pages/core-banking-software-saudi-arabia.astro:de1bhr">The back office gives operations, support, compliance and product teams the visibility they need to run the service without separate tools or manual workarounds.</p>
+        </div>
+        <div class="mx-auto mt-12 max-w-[760px] space-y-6 text-[clamp(1.05rem,0.95rem+0.4vw,1.5rem)] leading-[1.6] text-[#343333]" data-ps="src/pages/core-banking-software-saudi-arabia.astro:4qlh9c">
+          <p data-ps="src/pages/core-banking-software-saudi-arabia.astro:de1bhq">Finpace provides mobile banking applications for iOS and Android as part of the institution’s digital banking environment.</p>
+          <p data-ps="src/pages/core-banking-software-saudi-arabia.astro:de1bhp">The apps give customers secure access to accounts, wallets, payments and services while keeping branding, product logic and release scope under the institution’s control.</p>
+          <p data-ps="src/pages/core-banking-software-saudi-arabia.astro:de1bho">Because the mobile channel operates from the same Finpace platform, customer activity remains connected to the core, back office and operational processes behind the product.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seamless integrations -->
+    <section class="px-5 pb-24 md:pb-32" data-ps="src/pages/core-banking-software-saudi-arabia.astro:3qm96u">
+      <div class="mx-auto max-w-[980px]" data-ps="src/pages/core-banking-software-saudi-arabia.astro:4qlh9d">
+        <h3 class="text-[clamp(1.8rem,1.2rem+1.4vw,2.5rem)] leading-[1.3] font-bold text-black" data-ps="src/pages/core-banking-software-saudi-arabia.astro:snn082">Seamless integrations</h3>
+        <div class="mt-14 grid gap-x-10 gap-y-16 md:grid-cols-3" data-ps="src/pages/core-banking-software-saudi-arabia.astro:4qlh9z">
+          {integrations.map((item, __psIdx) => (
+            <article class="max-w-[300px]" data-ps={`src/pages/core-banking-software-saudi-arabia.astro:5sj8zw-${__psIdx}`}>
+              <img src={item.img} alt={item.alt} width="244" height="244" loading="lazy" class="h-auto w-[244px] max-w-full" data-ps={`src/pages/core-banking-software-saudi-arabia.astro:28ccue-${__psIdx}`} />
+              <h4 class="mt-7 text-[1.5rem] leading-[1.4] font-bold text-black" data-ps={`src/pages/core-banking-software-saudi-arabia.astro:rp24jc-${__psIdx}`}>{item.title}</h4>
+              <div class="mt-4 space-y-4 text-[1.125rem] leading-[1.5] tracking-[0.05em] text-black" data-ps={`src/pages/core-banking-software-saudi-arabia.astro:4qlha0-${__psIdx}`}>
+                {item.paras.map((p) => <p data-ps={`src/pages/core-banking-software-saudi-arabia.astro:de1bhn-${__psIdx}`}>{p}</p>)}
+              </div>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- Technology ownership -->
+    <section class="px-5 pb-20" data-ps="src/pages/core-banking-software-saudi-arabia.astro:3qm96v">
+      <div class="mx-auto max-w-[980px]" data-ps="src/pages/core-banking-software-saudi-arabia.astro:4qlha1">
+        <div class="relative" data-ps="src/pages/core-banking-software-saudi-arabia.astro:4qlha2">
+          <img
+            src="https://pagesmith-cdn.com/1c8ab545/images/saudi-bank-core-39f677-980.webp"
+            alt="Saudi businessman writing in a notebook on a sofa"
+            width="980"
+            height="556"
+            loading="lazy"
+            class="block h-auto w-full" data-ps="src/pages/core-banking-software-saudi-arabia.astro:28ccuf" />
+          <h3 class="absolute top-[12%] left-[5%] max-w-[60%] text-[clamp(1.6rem,1rem+1.6vw,2.5rem)] leading-[1.35] font-bold text-black" data-ps="src/pages/core-banking-software-saudi-arabia.astro:snn081">
+            Technology ownership for strategic programs
+          </h3>
+        </div>
+        <div class="mx-auto mt-12 max-w-[760px] space-y-6 text-[clamp(1.05rem,0.95rem+0.4vw,1.5rem)] leading-[1.6] text-[#343333]" data-ps="src/pages/core-banking-software-saudi-arabia.astro:4qlha3">
+          <p data-ps="src/pages/core-banking-software-saudi-arabia.astro:de1bh1">For institutions that require deeper technology ownership, Finpace is available through source code licensing.</p>
+          <p data-ps="src/pages/core-banking-software-saudi-arabia.astro:de1bh0">This model gives the institution the ability to host, extend and maintain the platform under agreed license terms, with greater control over architecture, release governance and future development.</p>
+          <p data-ps="src/pages/core-banking-software-saudi-arabia.astro:de1bgz">It is suited to strategic digital banks, wallet programs and modernization initiatives where long-term independence is part of the technology strategy.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sharia-compliant finance -->
+    <section class="px-5 pb-24 md:pb-32" data-ps="src/pages/core-banking-software-saudi-arabia.astro:3qm96w">
+      <div class="mx-auto max-w-[980px]" data-ps="src/pages/core-banking-software-saudi-arabia.astro:4qlha4">
+        <div class="relative" data-ps="src/pages/core-banking-software-saudi-arabia.astro:4qlha5">
+          <img
+            src="https://pagesmith-cdn.com/1c8ab545/images/sharia-banking-de71d7-980.webp"
+            alt="Two men in white thobes reviewing a tablet together"
+            width="980"
+            height="556"
+            loading="lazy"
+            class="block h-auto w-full" data-ps="src/pages/core-banking-software-saudi-arabia.astro:28ccug" />
+          <h3 class="absolute top-[12%] left-[5%] max-w-[60%] text-[clamp(1.6rem,1rem+1.6vw,2.5rem)] leading-[1.35] font-bold text-black" data-ps="src/pages/core-banking-software-saudi-arabia.astro:snn07f">
+            Sharia-compliant finance
+          </h3>
+        </div>
+        <div class="mx-auto mt-12 max-w-[760px] space-y-5 text-[clamp(1.05rem,0.95rem+0.4vw,1.5rem)] leading-[1.6] text-[#343333]" data-ps="src/pages/core-banking-software-saudi-arabia.astro:4qlha6">
+          <p data-ps="src/pages/core-banking-software-saudi-arabia.astro:de1bgy">Finpace supports Islamic banking and financing products within the same core environment used for broader digital financial services.</p>
+          <p data-ps="src/pages/core-banking-software-saudi-arabia.astro:de1bgx">Product rules, approvals, repayment schedules, disclosures and servicing can be managed in line with the institution’s Sharia governance model.</p>
+          <p data-ps="src/pages/core-banking-software-saudi-arabia.astro:de1bgw">This gives Saudi institutions a controlled platform for Islamic finance without separating product operations from the core banking foundation.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Deployment options -->
+    <section class="px-5 pb-24 md:pb-32" data-ps="src/pages/core-banking-software-saudi-arabia.astro:3qm96x">
+      <div class="mx-auto max-w-[980px]" data-ps="src/pages/core-banking-software-saudi-arabia.astro:4qlha7">
+        <h3 class="text-[clamp(1.8rem,1.2rem+1.4vw,2.5rem)] leading-[1.3] font-bold text-black" data-ps="src/pages/core-banking-software-saudi-arabia.astro:snn07e">Deployment options</h3>
+        <div class="mt-10 inline-flex gap-1 rounded-[20px] bg-[#efefef] p-1.5" role="presentation" data-ps="src/pages/core-banking-software-saudi-arabia.astro:4qlha8">
+          <span class="rounded-full px-6 py-2.5 text-[1rem] tracking-[0.05em] text-black" data-ps="src/pages/core-banking-software-saudi-arabia.astro:c9yx4q">SaaS</span>
+          <span class="rounded-full px-6 py-2.5 text-[1rem] tracking-[0.05em] text-black" data-ps="src/pages/core-banking-software-saudi-arabia.astro:c9yx4r">On-Premise</span>
+          <span class="rounded-full bg-white px-6 py-2.5 text-[1rem] tracking-[0.05em] text-black" data-ps="src/pages/core-banking-software-saudi-arabia.astro:c9yx4s">Source Code</span>
+        </div>
+        <img
+          src="https://pagesmith-cdn.com/1c8ab545/images/89a094_2c21e481e3c64c9db2dd3e248306eb55~mv2-5e0936-980.webp"
+          alt="Illustration of source code, documents, servers and security icons"
+          width="980"
+          height="614"
+          loading="lazy"
+          class="mt-8 h-auto w-full" data-ps="src/pages/core-banking-software-saudi-arabia.astro:28ccuh" />
+        <div class="mx-auto mt-12 max-w-[760px] space-y-6 text-[clamp(1.05rem,0.95rem+0.4vw,1.5rem)] leading-[1.6] text-[#343333]" data-ps="src/pages/core-banking-software-saudi-arabia.astro:4qlhau">
+          <p data-ps="src/pages/core-banking-software-saudi-arabia.astro:de1bgv">Source code licensing gives institutions deeper technology ownership and long-term independence.</p>
+          <p data-ps="src/pages/core-banking-software-saudi-arabia.astro:de1bgu">The institution can self-host, extend and maintain the platform under agreed license terms, with greater control over architecture, release governance and future development.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Clients -->
+    <section class="bg-black px-5 py-20 text-white md:py-28" data-ps="src/pages/core-banking-software-saudi-arabia.astro:3qm96y">
+      <div class="mx-auto max-w-[980px]" data-ps="src/pages/core-banking-software-saudi-arabia.astro:4qlhav">
+        <p class="text-[1.25rem] tracking-[0.05em]" data-ps="src/pages/core-banking-software-saudi-arabia.astro:de1bgt">Our clients</p>
+        <div class="mt-10 grid items-start gap-12 md:grid-cols-[1fr_340px]" data-ps="src/pages/core-banking-software-saudi-arabia.astro:4qlhaw">
+          <div data-ps="src/pages/core-banking-software-saudi-arabia.astro:4qlhax">
+            <h3 class="text-[clamp(1.6rem,1.1rem+1.2vw,2.25rem)] leading-[1.3] font-bold" data-ps="src/pages/core-banking-software-saudi-arabia.astro:snn07d">Financial institutions building digital services in Saudi Arabia</h3>
+            <div class="mt-8 space-y-6 text-[clamp(1.05rem,0.95rem+0.4vw,1.5rem)] leading-[1.6] text-[#e5e5e5]" data-ps="src/pages/core-banking-software-saudi-arabia.astro:4qlhay">
+              <p data-ps="src/pages/core-banking-software-saudi-arabia.astro:de1bgs">Finpace supports banks, digital banking ventures, wallet providers and finance companies preparing to launch, modernize or extend digital financial products.</p>
+              <p data-ps="src/pages/core-banking-software-saudi-arabia.astro:de1bg6">The platform is suited to programs where digital channels need to operate with clear governance, approved infrastructure and internal control.</p>
+              <p data-ps="src/pages/core-banking-software-saudi-arabia.astro:de1bg5">Instead of relying on fragmented tools, institutions use Finpace as a controlled environment for customer service, account operations, product management and back-office execution.</p>
+            </div>
+          </div>
+          <div class="relative" data-ps="src/pages/core-banking-software-saudi-arabia.astro:4qlhaz">
+            <img
+              src="https://pagesmith-cdn.com/1c8ab545/images/africa-neobank-software-c6d153-335.webp"
+              alt="Woman in a headscarf smiling at a laptop"
+              width="335"
+              height="502"
+              loading="lazy"
+              class="h-auto w-full" data-ps="src/pages/core-banking-software-saudi-arabia.astro:28ccv3" />
+            <div class="absolute right-0 bottom-8 bg-[#61ffdd] px-5 py-3 text-center text-black" data-ps="src/pages/core-banking-software-saudi-arabia.astro:4qlhb0">
+              <p class="text-[2rem] leading-none font-bold" data-ps="src/pages/core-banking-software-saudi-arabia.astro:de1bg4">60%</p>
+              <p class="mt-1 text-[0.75rem] leading-none" data-ps="src/pages/core-banking-software-saudi-arabia.astro:de1bg3">GTM speed up</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Finpace -->
+    <section class="px-5 py-20 md:py-28" data-ps="src/pages/core-banking-software-saudi-arabia.astro:3qm96z">
+      <div class="mx-auto max-w-[980px]" data-ps="src/pages/core-banking-software-saudi-arabia.astro:4qlhb1">
+        <h3 class="text-[clamp(1.8rem,1.2rem+1.4vw,2.5rem)] leading-[1.3] font-bold text-black" data-ps="src/pages/core-banking-software-saudi-arabia.astro:snn07c">Why Finpace?</h3>
+        <div class="mt-10 grid gap-4 md:grid-cols-2" data-ps="src/pages/core-banking-software-saudi-arabia.astro:4qlhb2">
+          <div class="relative min-h-[420px] overflow-hidden" data-ps="src/pages/core-banking-software-saudi-arabia.astro:4qlhb3">
+            <img
+              src="https://pagesmith-cdn.com/1c8ab545/images/support_edited-0aca6a-467.webp"
+              alt="Smiling customer support agent wearing a headset"
+              width="467"
+              height="668"
+              loading="lazy"
+              class="absolute inset-0 h-full w-full object-cover" data-ps="src/pages/core-banking-software-saudi-arabia.astro:28ccv4" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-black/10" data-ps="src/pages/core-banking-software-saudi-arabia.astro:dwfevd"></div>
+            <div class="relative p-8 text-white" data-ps="src/pages/core-banking-software-saudi-arabia.astro:dwfeve">
+              <h4 class="text-[clamp(1.6rem,1.2rem+1vw,2.25rem)] leading-[1.25] font-bold" data-ps="src/pages/core-banking-software-saudi-arabia.astro:rp24jd">Core banking foundation</h4>
+              <p class="mt-5 max-w-[380px] text-[1.05rem] leading-[1.6]" data-ps="src/pages/core-banking-software-saudi-arabia.astro:de1bg2">Finpace provides the core account, ledger and product infrastructure required to operate digital financial services with financial control from day one.</p>
+            </div>
+          </div>
+          <div class="grid gap-4" data-ps="src/pages/core-banking-software-saudi-arabia.astro:dwfevf">
+            <div class="bg-[#f7f7f7] p-8" data-ps="src/pages/core-banking-software-saudi-arabia.astro:dwfevg">
+              <h4 class="text-[clamp(1.6rem,1.2rem+1vw,2.25rem)] leading-[1.25] font-bold text-black" data-ps="src/pages/core-banking-software-saudi-arabia.astro:rp24je">Regulated delivery discipline</h4>
+              <p class="mt-5 text-[1.05rem] leading-[1.6] text-[#343333]" data-ps="src/pages/core-banking-software-saudi-arabia.astro:de1bg1">The platform is designed around security, auditability, permissions, operational governance and integration with compliance processes.</p>
+            </div>
+            <div class="bg-[#f7f7f7] p-8" data-ps="src/pages/core-banking-software-saudi-arabia.astro:dwfevh">
+              <h4 class="text-[clamp(1.6rem,1.2rem+1vw,2.25rem)] leading-[1.25] font-bold text-black" data-ps="src/pages/core-banking-software-saudi-arabia.astro:rp24jf">Ownership options</h4>
+              <p class="mt-5 text-[1.05rem] leading-[1.6] text-[#343333]" data-ps="src/pages/core-banking-software-saudi-arabia.astro:de1bg0">Finpace gives institutions a choice of managed delivery, dedicated deployment or source code licensing, so the platform model can match the institution’s control requirements.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonial -->
+    <section class="px-5 pb-20 md:pb-28" data-ps="src/pages/core-banking-software-saudi-arabia.astro:3qm97l">
+      <figure class="mx-auto flex max-w-[980px] flex-col items-start gap-8 md:flex-row md:gap-12">
+        <img
+          src="https://pagesmith-cdn.com/1c8ab545/images/quote-0469f2-163.webp"
+          alt="Portrait of Mohammed El-Masry"
+          width="163"
+          height="163"
+          loading="lazy"
+          class="h-[163px] w-[163px] shrink-0 rounded-full object-cover" data-ps="src/pages/core-banking-software-saudi-arabia.astro:28ccv5" />
+        <div data-ps="src/pages/core-banking-software-saudi-arabia.astro:dwfevi">
+          <blockquote class="text-[clamp(1.4rem,1rem+1.2vw,2.25rem)] leading-[1.45] font-medium tracking-[0.02em] text-black">
+            “Finpace gave us a controlled path to launch a neobank without building the entire banking stack from scratch. We were able to go to market under our own brand while keeping the operating model, customer relationship and product roadmap inside the business.”
+          </blockquote>
+          <figcaption class="mt-6 text-[1.05rem] leading-[1.5] font-bold tracking-[0.03em] text-black">
+            - Mohammed El-Masry, Chief Digital Officer, Nambora Bank
+          </figcaption>
+        </div>
+      </figure>
+    </section>
+
+    <!-- Foundation for long-term growth -->
+    <section class="px-5 pb-20 md:pb-28" data-ps="src/pages/core-banking-software-saudi-arabia.astro:3qm97m">
+      <div class="relative mx-auto max-w-[980px] overflow-hidden bg-[#f7f7f7] px-8 pt-14 pb-0 md:px-14 md:pt-16" data-ps="src/pages/core-banking-software-saudi-arabia.astro:dwfevj">
+        <h3 class="max-w-[420px] text-[clamp(1.8rem,1.2rem+1.4vw,2.5rem)] leading-[1.3] font-bold text-black" data-ps="src/pages/core-banking-software-saudi-arabia.astro:snn07b">Foundation for long-term growth</h3>
+        <div class="mt-8 max-w-[480px] space-y-5 text-[1.05rem] leading-[1.6] text-[#343333]" data-ps="src/pages/core-banking-software-saudi-arabia.astro:dwfevk">
+          <p data-ps="src/pages/core-banking-software-saudi-arabia.astro:de1bfz">Finpace gives institutions a banking platform that can grow with the digital finance business, from the first product launch to a broader portfolio of accounts, wallets, payments, cards and lending services.</p>
+          <p data-ps="src/pages/core-banking-software-saudi-arabia.astro:de1bfy">The platform keeps product configuration, customer operations, transaction records and back-office control within one technology environment. This allows the institution to introduce new services, refine existing products and manage operational change without creating separate systems for each stage of growth.</p>
+        </div>
+        <img
+          src="https://pagesmith-cdn.com/1c8ab545/images/fintech-software-africa-3957a0-538.webp"
+          alt="Finance dashboard on a phone showing accounts and transactions"
+          width="538"
+          height="326"
+          loading="lazy"
+          class="relative mt-12 ml-auto block h-auto w-[min(100%,538px)]" data-ps="src/pages/core-banking-software-saudi-arabia.astro:28ccv6" />
+      </div>
+    </section>
+
+    <!-- Closing call to action -->
+    <section class="relative overflow-hidden px-5 py-24 md:py-32" data-ps="src/pages/core-banking-software-saudi-arabia.astro:3qm97n">
+      <img
+        src="https://pagesmith-cdn.com/1c8ab545/images/89a094_f080f11eab384a8b86a270ab875e5512~mv2-572be3-1536.webp"
+        alt=""
+        aria-hidden="true"
+        width="1536"
+        height="608"
+        loading="lazy"
+        class="pointer-events-none absolute inset-0 h-full w-full object-cover" data-ps="src/pages/core-banking-software-saudi-arabia.astro:28ccv7" />
+      <div class="relative mx-auto max-w-[980px] md:pl-[22%]" data-ps="src/pages/core-banking-software-saudi-arabia.astro:dwfevl">
+        <h2 class="text-[clamp(2rem,1.2rem+2.4vw,3.125rem)] leading-[1.15] font-bold text-black" data-ps="src/pages/core-banking-software-saudi-arabia.astro:dz82zn">Advance your core banking strategy</h2>
+        <div class="mt-8 max-w-[520px] space-y-6 text-[1.05rem] leading-[1.6] font-semibold text-black" data-ps="src/pages/core-banking-software-saudi-arabia.astro:dwfevm">
+          <p data-ps="src/pages/core-banking-software-saudi-arabia.astro:de1bfx">Turn your digital banking, wallet or modernization program into a controlled production environment.</p>
+          <p data-ps="src/pages/core-banking-software-saudi-arabia.astro:pmwuas">Speak with Finpace to review your operating model, delivery requirements and ownership strategy.</p>
+        </div>
+        <p class="mt-8" data-ps="src/pages/core-banking-software-saudi-arabia.astro:pmwuar">
+          <a href="/contact" class="text-[1.05rem] font-bold text-black underline-offset-4 hover:underline" data-ps="src/pages/core-banking-software-saudi-arabia.astro:636b82">Get in touch ➞</a>
+        </p>
+      </div>
+    </section>
+  </main>
+</BaseLayout>

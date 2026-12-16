@@ -1,0 +1,100 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+
+const title = 'Terms and Conditions| Finpace';
+const description =
+  'Review the Terms and Conditions for using Finpace.tech. Learn about your rights, obligations, and our legal policies regarding the use of our website and services.';
+
+const sections = [
+  {
+    heading: '1. Introduction',
+    paragraphs: [
+      'Welcome to Finpace.tech. By accessing or using our website ("Site"), you agree to abide by these Terms and Conditions ("Terms"). If you do not agree with these Terms, please do not use our Site. These Terms should be read in conjunction with our Privacy Policy, which explains how we collect and use your personal data.',
+    ],
+  },
+  {
+    heading: '2. Access to the Site',
+    paragraphs: [
+      '2.1 Access to our Site is provided on a temporary basis. We reserve the right to withdraw or amend our services without notice.',
+      '2.2 You are responsible for ensuring that all persons accessing our Site via your internet connection comply with these Terms.',
+    ],
+  },
+  {
+    heading: '3. Use of Cookies',
+    paragraphs: [
+      '3.1 Our Site uses cookies to enhance user experience and gather analytics. By using our Site, you consent to our use of cookies as described in our <a href="/privacy-policy" class="underline">Privacy Policy</a>.',
+      '3.2 You may block cookies via your browser settings, but doing so may affect your ability to access certain parts of our Site.',
+    ],
+  },
+  {
+    heading: '4. Intellectual Property',
+    paragraphs: [
+      '4.1 All content on our Site, including text, images, logos, and software, is the property of Finpace.tech or its licensors and is protected by intellectual property laws.',
+      '4.2 You may not reproduce, copy, sell, or exploit any content from our Site without prior written consent.',
+    ],
+  },
+  {
+    heading: '5. User Content',
+    paragraphs: [
+      '5.1 Users may post comments or submit materials, provided they do not contain illegal, offensive, or infringing content.',
+      '5.2 By submitting content, you grant us a non-exclusive, royalty-free license to use, modify, and distribute such content.',
+    ],
+  },
+  {
+    heading: '6. Disclaimer of Liability',
+    paragraphs: [
+      '6.1 The content on our Site is provided "as is" without any warranties. We disclaim all liability for any inaccuracies, omissions, or reliance on the information provided.',
+      '6.2 We are not responsible for any losses or damages arising from your use of our Site.',
+    ],
+  },
+  {
+    heading: '7. Security and Prohibited Activities',
+    paragraphs: [
+      '7.1 You must not introduce viruses, malware, or attempt unauthorized access to our Site.',
+      '7.2 Breaching this provision may result in legal action and termination of your access to the Site.',
+    ],
+  },
+  {
+    heading: '8. External Links',
+    paragraphs: [
+      '8.1 Our Site may contain links to third-party websites. We are not responsible for their content or any damages resulting from your use of those sites.',
+    ],
+  },
+  {
+    heading: '9. Changes to These Terms',
+    paragraphs: [
+      '9.1 We may modify these Terms at any time without notice. Please check this page periodically for updates.',
+    ],
+  },
+  {
+    heading: '10. Governing Law',
+    paragraphs: [
+      '10.1 These Terms are governed by and construed in accordance with the laws of the United Kingdom. Any disputes shall be subject to the exclusive jurisdiction of the courts of the United Kingdom.',
+    ],
+  },
+];
+---
+
+<BaseLayout title={title} description={description} headerVariant="solid">
+  <main class="px-6 pt-32 pb-24 md:pt-40 md:pb-32" data-ps="src/pages/terms-and-conditions.astro:dbta73">
+    <div class="mx-auto max-w-[900px]" data-ps="src/pages/terms-and-conditions.astro:gokzon">
+      <h1 class="text-center text-h1 font-bold leading-tight text-[#171717]" data-ps="src/pages/terms-and-conditions.astro:rvhjxe">Terms and Conditions of Use</h1>
+
+      <div class="mx-auto mt-16 max-w-[880px] text-base leading-[1.6] text-foreground md:mt-20" data-ps="src/pages/terms-and-conditions.astro:gokzom">
+        {sections.map((section, __psIdx) => (
+          <section class="mb-8" data-ps={`src/pages/terms-and-conditions.astro:c0xw0g-${__psIdx}`}>
+            <h2 class="text-base font-bold" data-ps={`src/pages/terms-and-conditions.astro:scj72b-${__psIdx}`}>{section.heading}</h2>
+            {section.paragraphs.map((p) => (
+              <p class="mt-1" set:html={p} />
+            ))}
+          </section>
+        ))}
+
+        <p class="mt-10" data-ps="src/pages/terms-and-conditions.astro:aqbe2">
+          For any questions regarding these Terms, please contact us at{' '}
+          <a href="mailto:compliance@finpace.tech" class="underline" data-ps="src/pages/terms-and-conditions.astro:2h3d9">compliance@finpace.tech</a>.
+        </p>
+      </div>
+    </div>
+  </main>
+</BaseLayout>

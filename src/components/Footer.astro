@@ -1,0 +1,68 @@
+---
+const offices = [
+  { city: 'UAE', lines: ['One Central, Dubai World Trade Centre', 'Sheikh Zayed Road', 'Dubai, United Arab Emirates'] },
+  { city: 'KENYA', lines: ['Oracle Tower, 13th Floor, Delta Corner, Chiromo Road, Westlands, Nairobi, 97104'] },
+  { city: 'ETHIOPIA', lines: ['Airport Road, Africa Insurance Building, 5th Floor, Addis Ababa, Ethiopia'] },
+];
+const hotLinks = [
+  { label: 'About Halcyon', href: '/halcyon' },
+  { label: 'Blog', href: '/blog' },
+  { label: 'Neobank software in Egypt', href: '/digital-banking-software-egypt' },
+  { label: 'Neobank software in KSA', href: '/core-banking-software-saudi-arabia' },
+  { label: 'Neobank on existing core', href: '/neobank-existing-core' },
+  { label: 'Youth banking platform', href: '/youth-banking-platform' },
+  { label: 'MCP for banks', href: '/mcp-in-banking' },
+];
+const legal = [
+  { label: 'Privacy policy', href: '/privacy-policy' },
+  { label: 'Terms & Conditions', href: '/terms-and-conditions' },
+  { label: 'Modern Slavery', href: '/modern-slavery' },
+];
+const linkClass = 'text-[14px] leading-[21px] tracking-[0.7px] text-black';
+---
+
+<footer id="SITE_FOOTER" class="bg-white px-[20px] pb-[60px] pt-[90px] text-black" data-ps="src/components/Footer.astro:7iejvy">
+  <div class="mx-auto max-w-[980px]" data-ps="src/components/Footer.astro:p4vf82">
+    <div class="grid gap-x-0 gap-y-[56px] md:grid-cols-3 md:gap-x-10 lg:grid-cols-[285px_285px_1fr] lg:gap-x-0" data-ps="src/components/Footer.astro:p4vf83">
+      {
+        offices.map((office, __psIdx) => (
+          <div data-ps={`src/components/Footer.astro:p4vf84-${__psIdx}`}>
+            <h2 class="text-[20px] font-bold leading-[30px] tracking-[1px]" data-ps={`src/components/Footer.astro:w7kloo-${__psIdx}`}>{office.city}</h2>
+            <p class="mt-[12px] text-[16px] leading-[24px] tracking-[0.8px]" data-ps={`src/components/Footer.astro:csfak-${__psIdx}`}>
+              <a href="/halcyon" data-ps={`src/components/Footer.astro:7gqbzp-${__psIdx}`}>{office.lines.join(', ')}</a>
+            </p>
+          </div>
+        ))
+      }
+      <div data-ps="src/components/Footer.astro:p4vf85">
+        <h2 class="text-[20px] font-bold leading-[30px] tracking-[1px]" data-ps="src/components/Footer.astro:w7klop">Hot Links</h2>
+        <ul class="mt-[12px] flex flex-col gap-[12px]">
+          {hotLinks.map((l) => <li data-ps="src/components/Footer.astro:wyji6i"><a href={l.href} class={linkClass} data-ps="src/components/Footer.astro:7gqbzq">{l.label}</a></li>)}
+        </ul>
+      </div>
+      <div data-ps="src/components/Footer.astro:p4vf86">
+        <h2 class="text-[20px] font-bold leading-[30px] tracking-[1px]" data-ps="src/components/Footer.astro:w7kloq">The Legal Bits</h2>
+        <ul class="mt-[12px] flex flex-col gap-[12px]">
+          {legal.map((l) => <li data-ps="src/components/Footer.astro:wyji6j"><a href={l.href} class={linkClass} data-ps="src/components/Footer.astro:7gqbzr">{l.label}</a></li>)}
+        </ul>
+      </div>
+      <div data-ps="src/components/Footer.astro:p4vf87">
+        <h2 class="text-[20px] font-bold leading-[30px] tracking-[1px]" data-ps="src/components/Footer.astro:w7klor">Subscribe to newsletter</h2>
+        <div class="mt-[12px] flex flex-col" data-ps="src/components/Footer.astro:p4vf88">
+          <label for="newsletter-email" class="text-[14px] leading-[21px] text-black" data-ps="src/components/Footer.astro:inauon">Email <span data-ps="src/components/Footer.astro:abywzp">*</span></label>
+          <div class="mt-[18px] flex items-end gap-[20px]" data-ps="src/components/Footer.astro:p4vf89">
+            <input id="newsletter-email" type="email" disabled class="min-w-0 flex-1 cursor-not-allowed border-0 border-b border-black bg-transparent py-[6px] text-[16px]" />
+            <button type="button" disabled class="shrink-0 cursor-not-allowed border-2 border-black bg-transparent px-[14px] py-[6px] text-[16px] text-black" data-ps="src/components/Footer.astro:11cbf8">Subscribe</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="mt-[110px] flex flex-wrap items-center justify-between gap-[24px]" data-ps="src/components/Footer.astro:p4vf8a">
+      <p class="text-[15px] leading-[22.5px] tracking-[0.75px]" data-ps="src/components/Footer.astro:csfal">© 2026 Finpace Technology. All rights reserved.</p>
+      <div class="flex items-center gap-[16px]" data-ps="src/components/Footer.astro:p4vf8b">
+        <img src="https://pagesmith-cdn.com/1c8ab545/images/PCI-DSS_edited-fdb53b-126.webp" alt="PCI DSS compliant" width="126" height="51" loading="lazy" class="h-[51px] w-[126px]" data-ps="src/components/Footer.astro:4nflyg" />
+        <img src="https://pagesmith-cdn.com/1c8ab545/images/iso-0f40f5-58.webp" alt="ISO 27001 certified" width="58" height="58" loading="lazy" class="h-[58px] w-[58px]" data-ps="src/components/Footer.astro:4nflyf" />
+      </div>
+    </div>
+  </div>
+</footer>

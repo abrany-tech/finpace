@@ -1,0 +1,3640 @@
+{
+  "viewportWidth": 1920,
+  "pageBackground": null,
+  "fontSmoothing": "antialiased",
+  "isElementor": false,
+  "sectionThemes": [
+    {
+      "background": "rgb(255, 255, 255)",
+      "textColor": null,
+      "headings": [],
+      "bodyStyle": null,
+      "buttons": [],
+      "layout": {}
+    },
+    {
+      "background": "rgb(255, 255, 255)",
+      "textColor": null,
+      "headings": [],
+      "bodyStyle": null,
+      "buttons": [],
+      "layout": {}
+    },
+    {
+      "background": "rgb(255, 255, 255)",
+      "textColor": null,
+      "headings": [],
+      "bodyStyle": null,
+      "buttons": [],
+      "layout": {}
+    },
+    {
+      "background": "rgb(247, 247, 247)",
+      "textColor": null,
+      "headings": [],
+      "bodyStyle": null,
+      "buttons": [],
+      "layout": {}
+    },
+    {
+      "background": "rgb(247, 247, 247)",
+      "textColor": null,
+      "headings": [],
+      "bodyStyle": null,
+      "buttons": [],
+      "layout": {}
+    },
+    {
+      "background": "rgb(255, 255, 255)",
+      "textColor": null,
+      "headings": [],
+      "bodyStyle": null,
+      "buttons": [],
+      "layout": {}
+    },
+    {
+      "background": "rgb(255, 255, 255)",
+      "textColor": null,
+      "headings": [],
+      "bodyStyle": null,
+      "buttons": [],
+      "layout": {}
+    },
+    {
+      "background": "rgb(34, 34, 34)",
+      "textColor": null,
+      "headings": [],
+      "bodyStyle": null,
+      "buttons": [],
+      "layout": {}
+    },
+    {
+      "background": "rgb(97, 255, 218)",
+      "textColor": null,
+      "headings": [],
+      "bodyStyle": null,
+      "buttons": [],
+      "layout": {}
+    },
+    {
+      "background": "rgb(255, 255, 255)",
+      "textColor": null,
+      "headings": [],
+      "bodyStyle": null,
+      "buttons": [],
+      "layout": {}
+    }
+  ],
+  "globalTypography": {
+    "headingFont": null,
+    "bodyFont": null,
+    "scale": {},
+    "paragraphMargin": "0px 0px"
+  },
+  "navigation": {
+    "isFullWidth": true,
+    "width": "1905px",
+    "backgroundColor": "rgb(255, 255, 255)",
+    "position": "sticky",
+    "logo": {
+      "width": "123px",
+      "height": "44px",
+      "widthEvidence": "100%",
+      "position": "inside-nav",
+      "hasBadge": false,
+      "src": "https://static.wixstatic.com/media/89a094_616ea83e4a47439db6d3b2d117ba4024~mv2.png/v1/fill/w_123,h_44,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/89a094_616ea83e4a47439db6d3b2d117ba4024~mv2.png"
+    },
+    "hasLogo": true,
+    "links": [
+      {
+        "text": "Platform",
+        "fontSize": "18px",
+        "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551",
+        "fontWeight": "400",
+        "fontStyle": "normal",
+        "textTransform": "none",
+        "color": "rgb(0, 0, 238)"
+      },
+      {
+        "text": "Developers",
+        "fontSize": "18px",
+        "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551",
+        "fontWeight": "400",
+        "fontStyle": "normal",
+        "textTransform": "none",
+        "color": "rgb(0, 0, 238)"
+      },
+      {
+        "text": "About",
+        "fontSize": "18px",
+        "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551",
+        "fontWeight": "400",
+        "fontStyle": "normal",
+        "textTransform": "none",
+        "color": "rgb(0, 0, 238)"
+      },
+      {
+        "text": "Contact",
+        "fontSize": "18px",
+        "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551",
+        "fontWeight": "400",
+        "fontStyle": "normal",
+        "textTransform": "none",
+        "color": "rgb(0, 0, 238)"
+      }
+    ],
+    "linkLayout": {
+      "paddingX": "0px 0px",
+      "pitchPx": 108,
+      "distribution": "center",
+      "containerAlignment": {
+        "container": "[id=\"comp-kyb9gc2w\"] > div:nth-of-type(2) > div:nth-of-type(1)",
+        "containerSize": {
+          "width": 1905,
+          "height": 71
+        },
+        "offsets": {
+          "left": 616,
+          "top": 19,
+          "right": 1183,
+          "bottom": 2
+        },
+        "center": {
+          "x": 0.351,
+          "y": 0.62
+        },
+        "layout": {
+          "display": "grid",
+          "direction": "row",
+          "justifyContent": "normal",
+          "alignItems": "normal",
+          "padding": "0px",
+          "gap": "normal"
+        },
+        "item": {
+          "alignSelf": "auto",
+          "margin": "0px",
+          "padding": "0px",
+          "position": "static"
+        }
+      }
+    }
+  },
+  "sliders": [],
+  "buttons": [],
+  "videos": [],
+  "footer": {
+    "background": "rgba(0, 0, 0, 0)",
+    "textColor": "rgb(0, 0, 0)",
+    "columns": 1,
+    "textAlign": "start"
+  },
+  "socialLinks": null,
+  "hoverStyles": {
+    ".StylableButton2545352419__root:not():not([disabled]).StylableButton2545352419--hasBackgroundColor": {
+      "backgroundColor": "var(--corvid-background-color)"
+    },
+    ".StylableButton2545352419__root:not([disabled]).StylableButton2545352419--hasHoverBackgroundColor": {
+      "backgroundColor": "var(--corvid-hover-background-color)"
+    },
+    ".StylableButton2545352419__root:not()[disabled].StylableButton2545352419--hasDisabledBackgroundColor": {
+      "backgroundColor": "var(--corvid-disabled-background-color)"
+    },
+    ".StylableButton2545352419__root:not():not([disabled]).StylableButton2545352419--hasBorderColor": {
+      "borderColor": "var(--corvid-border-color)"
+    },
+    ".StylableButton2545352419__root:not([disabled]).StylableButton2545352419--hasHoverBorderColor": {
+      "borderColor": "var(--corvid-hover-border-color)"
+    },
+    ".StylableButton2545352419__root:not()[disabled].StylableButton2545352419--hasDisabledBorderColor": {
+      "borderColor": "var(--corvid-disabled-border-color)"
+    },
+    ".StylableButton2545352419__root:not():not([disabled]).StylableButton2545352419--hasColor, .StylableButton2545352419__root:not():not([disabled]).StylableButton2545352419--hasColor .StylableButton2545352419__label": {
+      "color": "var(--corvid-color)"
+    },
+    ".StylableButton2545352419__root:not([disabled]).StylableButton2545352419--hasHoverColor, .StylableButton2545352419__root:not([disabled]).StylableButton2545352419--hasHoverColor .StylableButton2545352419__label": {
+      "color": "var(--corvid-hover-color)"
+    },
+    ".StylableButton2545352419__root:not()[disabled].StylableButton2545352419--hasDisabledColor, .StylableButton2545352419__root:not()[disabled].StylableButton2545352419--hasDisabledColor .StylableButton2545352419__label": {
+      "color": "var(--corvid-disabled-color)"
+    },
+    "body:not(.device-mobile-optimized) .mu5PoX[aria-disabled=\"false\"] .twJknM, :host(:not(.device-mobile-optimized)) .mu5PoX[aria-disabled=\"false\"] .twJknM": {
+      "backgroundColor": "var(--corvid-hover-background-color,rgba(var(--bgh,var(--color_18,color_18)),var(--alpha-bgh,1)))",
+      "borderColor": "var(--corvid-hover-border-color,rgba(var(--brdh,var(--color_15,color_15)),var(--alpha-brdh,1)))"
+    },
+    "body:not(.device-mobile-optimized) .mu5PoX[aria-disabled=\"false\"] .OR4Nv8, :host(:not(.device-mobile-optimized)) .mu5PoX[aria-disabled=\"false\"] .OR4Nv8": {
+      "color": "var(--corvid-hover-color,rgb(var(--txth,var(--color_15,color_15))))"
+    },
+    "body.device-mobile-optimized .myoKiH[aria-disabled=\"false\"]:active .p2iqNU, :host(.device-mobile-optimized) .myoKiH[aria-disabled=\"false\"]:active .p2iqNU, body:not(.device-mobile-optimized) .myoKiH[aria-disabled=\"false\"] .p2iqNU, :host(:not(.device-mobile-optimized)) .myoKiH[aria-disabled=\"false\"] .p2iqNU": {
+      "color": "var(--corvid-hover-color,rgb(var(--txth,var(--color_15,color_15))))"
+    },
+    ".CUYeWp[data-state~=\"over\"] .wGxoBM, .CUYeWp[data-state~=\"link\"] .wGxoBM": {
+      "color": "rgb(var(--txth,var(--color_14,color_14)))"
+    },
+    ".qCNEPE[data-state~=\"over\"] .TuNPSe, .qCNEPE[data-state~=\"link\"] .TuNPSe": {
+      "color": "rgb(var(--txth,var(--color_15,color_15)))"
+    },
+    ".L4bhCy .eranmg, .wU4HdD .eranmg": {
+      "opacity": "0.6"
+    },
+    ".UK8LL7 .eranmg": {
+      "opacity": "0.6"
+    },
+    ".rU95q5 .eranmg": {
+      "opacity": "0.6"
+    },
+    ".sCCUGm1, .skxLJE4": {
+      "color": "rgb(var(--wix-forms-formSubmitButtonColorHover,var(--wix-color-5)))"
+    },
+    "#SITE_CONTAINER.focus-ring-active .skuYT7u .sZtvRi0:focus:not(), #SITE_CONTAINER.focus-ring-active .skuYT7u .sx6Tezo:focus-within": {
+      "boxShadow": "rgb(255, 255, 255) 0px 0px 0px 1px, rgb(17, 109, 255) 0px 0px 0px 3px"
+    },
+    ".sx6Tezo.oLjiDnz--focus, .sx6Tezo": {
+      "borderColor": "rgb(var(--wix-ui-tpa-text-field-hover-border-color,var(--wix-ui-tpa-text-field-main-border-color,var(--wix-color-5))))"
+    },
+    ".sx6Tezo.oOpaCnY---theme-3-box.oLjiDnz--focus, .sx6Tezo.oOpaCnY---theme-3-box, .sx6Tezo.oOpaCnY---theme-4-line.oLjiDnz--focus, .sx6Tezo.oOpaCnY---theme-4-line": {
+      "backgroundColor": "rgb(var(--wix-ui-tpa-text-field-hover-background-color-rgb,var(--wix-ui-tpa-text-field-main-background-color-rgb,transparent)),calc(var(--wix-ui-tpa-text-field-hover-background-color-opacity, var(--wix-ui-tpa-text-field-main-background-color-opacity, 1))*var(--wix-ui-tpa-text-field-hover-background-opacity, 1)))"
+    },
+    ".skuYT7u.oOpaCnY--success .sx6Tezo.oLjiDnz--focus, .skuYT7u.oOpaCnY--success .sx6Tezo": {
+      "borderColor": "rgb(0, 130, 80)"
+    },
+    ".skuYT7u.oOpaCnY--error:not(.oOpaCnY--newErrorMessage) .sx6Tezo.oLjiDnz--focus, .skuYT7u.oOpaCnY--error:not(.oOpaCnY--newErrorMessage) .sx6Tezo": {
+      "borderColor": "rgb(var(--wix-ui-tpa-text-field-main-error-border-color,223,49,49))"
+    },
+    ".sx6Tezo.oLjiDnz--focus .stdmXAT, .sx6Tezo .stdmXAT": {
+      "color": "rgb(var(--wix-ui-tpa-text-field-hover-text-color,var(--wix-ui-tpa-text-field-main-text-color,var(--wst-paragraph-2-color-rgb,var(--wix-color-5)))))"
+    },
+    ".skuYT7u .sNvTaVj:focus, .skuYT7u .sNvTaVj": {
+      "backgroundColor": "transparent",
+      "opacity": "1"
+    },
+    ".sirZ_ao.onOBiP0---hoverEffect-4-zoom .sLpoyvG": {
+      "transform": "scale(1) translate(-3.5%, -3.5%)"
+    },
+    ".sPStvHP.ok_sofR---priority-7-primary.o_jpTQe--focus:not(.ok_sofR---hoverStyle-9-underline), .sPStvHP.ok_sofR---priority-7-primary:active:not(.ok_sofR---hoverStyle-9-underline), .sPStvHP.ok_sofR---priority-7-primary:not(.ok_sofR---hoverStyle-9-underline)": {
+      "color": "rgb(var(--wix-ui-tpa-text-button-main-text-color-rgb,var(--wix-color-8)),calc(var(--wix-ui-tpa-text-button-main-text-color-opacity, 1)*.7))"
+    },
+    ".sPStvHP.ok_sofR---priority-9-secondary.o_jpTQe--focus:not(.ok_sofR---hoverStyle-9-underline), .sPStvHP.ok_sofR---priority-9-secondary:active:not(.ok_sofR---hoverStyle-9-underline), .sPStvHP.ok_sofR---priority-9-secondary:not(.ok_sofR---hoverStyle-9-underline)": {
+      "color": "rgb(var(--wix-ui-tpa-text-button-main-text-color-rgb,var(--wix-color-5)),calc(var(--wix-ui-tpa-text-button-main-text-color-opacity, 1)*.7))"
+    },
+    ".sPStvHP.ok_sofR---priority-4-link.o_jpTQe--focus:not(.ok_sofR---hoverStyle-9-underline), .sPStvHP.ok_sofR---priority-4-link:active:not(.ok_sofR---hoverStyle-9-underline), .sPStvHP.ok_sofR---priority-4-link:not(.ok_sofR---hoverStyle-9-underline)": {
+      "color": "rgb(var(--wix-ui-tpa-text-button-main-text-color-rgb,var(--wix-color-5)),calc(var(--wix-ui-tpa-text-button-main-text-color-opacity, 1)*.7))"
+    },
+    ".sPStvHP.ok_sofR---priority-11-primaryLink.o_jpTQe--focus:not(.ok_sofR---hoverStyle-9-underline), .sPStvHP.ok_sofR---priority-11-primaryLink:active:not(.ok_sofR---hoverStyle-9-underline), .sPStvHP.ok_sofR---priority-11-primaryLink:not(.ok_sofR---hoverStyle-9-underline)": {
+      "color": "rgb(var(--wix-ui-tpa-text-button-main-text-color-rgb,var(--wix-color-8)),calc(var(--wix-ui-tpa-text-button-main-text-color-opacity, 1)*.7))"
+    },
+    ".sBiZcer.o_jpTQe--focus, .sBiZcer": {
+      "opacity": "var(--wix-ui-tpa-icon-button-hover-opacity,.7)"
+    },
+    ".sBiZcer.oynzb_K--disabled": {
+      "opacity": "1"
+    },
+    ".sPSoqOG.oA68jmJ---priority-5-basic:active.oA68jmJ---hoverStyle-9-underline, .sPSoqOG.oA68jmJ---priority-5-basic.oA68jmJ---hoverStyle-9-underline, .sPSoqOG:active.oA68jmJ---hoverStyle-9-underline, .sPSoqOG.oA68jmJ---hoverStyle-9-underline": {
+      "backgroundColor": "rgb(var(--wix-ui-tpa-button-hover-background-color,var(--wix-ui-tpa-button-main-background-color,var(--wst-paragraph-2-color-rgb,var(--wix-color-5)))))",
+      "color": "rgb(var(--wix-ui-tpa-button-hover-text-color,var(--wix-ui-tpa-button-main-text-color,var(--wst-primary-background-color-rgb,var(--wix-color-1)))))"
+    },
+    ".sPSoqOG.oA68jmJ---priority-5-basic:active:not(.oA68jmJ---hoverStyle-9-underline), .sPSoqOG.oA68jmJ---priority-5-basic:not(.oA68jmJ---hoverStyle-9-underline), .sPSoqOG:active:not(.oA68jmJ---hoverStyle-9-underline), .sPSoqOG:not(.oA68jmJ---hoverStyle-9-underline)": {
+      "backgroundColor": "rgb(var(--wix-ui-tpa-button-hover-background-color,var(--wix-ui-tpa-button-main-background-color,var(--wst-paragraph-2-color-rgb,var(--wix-color-5),.7))))",
+      "color": "rgb(var(--wix-ui-tpa-button-hover-text-color,var(--wix-ui-tpa-button-main-text-color,var(--wst-primary-background-color-rgb,var(--wix-color-1),.7))))"
+    },
+    ".sPSoqOG.oA68jmJ---priority-14-basicSecondary:active.oA68jmJ---hoverStyle-9-underline, .sPSoqOG.oA68jmJ---priority-14-basicSecondary.oA68jmJ---hoverStyle-9-underline": {
+      "backgroundColor": "rgb(var(--wix-ui-tpa-button-hover-background-color,var(--wix-ui-tpa-button-main-background-color,var(--wst-primary-background-color-rgb,var(--wix-color-1)))))",
+      "color": "rgb(var(--wix-ui-tpa-button-hover-text-color,var(--wix-ui-tpa-button-main-text-color,var(--wst-paragraph-2-color-rgb,var(--wix-color-5)))))"
+    },
+    ".sPSoqOG.oA68jmJ---priority-14-basicSecondary:active:not(.oA68jmJ---hoverStyle-9-underline), .sPSoqOG.oA68jmJ---priority-14-basicSecondary:not(.oA68jmJ---hoverStyle-9-underline)": {
+      "backgroundColor": "rgb(var(--wix-ui-tpa-button-hover-background-color,var(--wix-color-1),0))",
+      "color": "rgb(var(--wix-ui-tpa-button-hover-text-color,var(--wix-ui-tpa-button-main-text-color-rgb,var(--wix-color-5)),calc(var(--wix-ui-tpa-button-main-text-color-opacity, 1) * .7)))"
+    },
+    ".sPSoqOG.oA68jmJ---priority-7-primary:active.oA68jmJ---hoverStyle-9-underline, .sPSoqOG.oA68jmJ---priority-7-primary.oA68jmJ---hoverStyle-9-underline": {
+      "backgroundColor": "rgb(var(--wix-ui-tpa-button-hover-background-color,var(--wix-ui-tpa-button-main-background-color,var(--wst-button-primary-background-color-rgb,var(--wix-color-38)))))",
+      "color": "rgb(var(--wix-ui-tpa-button-hover-text-color,var(--wix-ui-tpa-button-main-text-color,var(--wst-button-primary-color-rgb,var(--wix-color-40)))))"
+    },
+    ".sPSoqOG.oA68jmJ---priority-7-primary:active:not(.oA68jmJ---hoverStyle-9-underline), .sPSoqOG.oA68jmJ---priority-7-primary:not(.oA68jmJ---hoverStyle-9-underline)": {
+      "backgroundColor": "rgb(var(--wix-ui-tpa-button-hover-background-color,var(--wix-ui-tpa-button-main-background-color-rgb,var(--wst-button-primary-background-color-rgb,var(--wix-color-41))),calc(var(--wix-ui-tpa-button-main-background-color-opacity, 1) * .7)))",
+      "color": "rgb(var(--wix-ui-tpa-button-hover-text-color,var(--wix-ui-tpa-button-main-text-color-rgb,var(--wst-button-primary-color-rgb,var(--wix-color-43))),calc(var(--wix-ui-tpa-button-main-text-color-opacity, 1) * .7)))"
+    },
+    ".sPSoqOG.oA68jmJ---priority-9-secondary:active.oA68jmJ---hoverStyle-9-underline, .sPSoqOG.oA68jmJ---priority-9-secondary.oA68jmJ---hoverStyle-9-underline": {
+      "backgroundColor": "rgb(var(--wix-ui-tpa-button-hover-background-color,var(--wix-ui-tpa-button-main-background-color,var(--wst-button-secondary-background-color-rgb,var(--wix-color-47),0))))",
+      "color": "rgb(var(--wix-ui-tpa-button-hover-text-color,var(--wix-ui-tpa-button-main-text-color,var(--wst-button-secondary-color-rgb,var(--wix-color-49)))))"
+    },
+    ".sPSoqOG.oA68jmJ---priority-9-secondary:active:not(.oA68jmJ---hoverStyle-9-underline), .sPSoqOG.oA68jmJ---priority-9-secondary:not(.oA68jmJ---hoverStyle-9-underline)": {
+      "backgroundColor": "rgb(var(--wix-ui-tpa-button-hover-background-color,var(--wst-button-secondary-background-color-rgb,var(--wix-color-50),0)))",
+      "color": "rgb(var(--wix-ui-tpa-button-hover-text-color,var(--wix-ui-tpa-button-main-text-color-rgb,var(--wst-button-secondary-color-rgb,var(--wix-color-52))),calc(var(--wix-ui-tpa-button-main-text-color-opacity, 1) * .7)))"
+    },
+    ".sPSoqOG:not(.oA68jmJ---hoverStyle-9-underline) .sHKtdot svg[fill=\"currentColor\"]": {
+      "color": "rgb(var(--wix-ui-tpa-button-hover-text-color,var(--wix-ui-tpa-button-main-text-color-rgb,var(--wix-color-1)),calc(var(--wix-ui-tpa-button-main-text-color-opacity, 1) * .7)))"
+    },
+    ".sPSoqOG.oA68jmJ---priority-9-secondary:not(.oA68jmJ---hoverStyle-9-underline) .sHKtdot svg[fill=\"currentColor\"]": {
+      "color": "rgb(var(--wix-ui-tpa-button-hover-text-color,var(--wix-ui-tpa-button-main-text-color-rgb,var(--wix-color-52)),calc(var(--wix-ui-tpa-button-main-text-color-opacity, 1) * .7)))"
+    },
+    ".sPSoqOG.oA68jmJ---priority-14-basicSecondary:not(.oA68jmJ---hoverStyle-9-underline) .sHKtdot svg[fill=\"currentColor\"]": {
+      "color": "rgb(var(--wix-ui-tpa-button-hover-text-color,var(--wix-ui-tpa-button-main-text-color-rgb,var(--wix-color-5)),calc(var(--wix-ui-tpa-button-main-text-color-opacity, 1) * .7)))"
+    },
+    ".snZ_6f6.snZ_6f6.snZ_6f6.snZ_6f6 input:-webkit-autofill:focus, .snZ_6f6.snZ_6f6.snZ_6f6.snZ_6f6 input:-webkit-autofill": {
+      "boxShadow": "0 0 0 1000px rgb(var(--wix-forms-formInputBackgroundColorHover-rgb,var(--wix-color-1)),calc(var(--wix-forms-formInputBackgroundColorHover-opacity, 1)*--wix-forms-formInputBackgroundColorHover-opacity)) inset"
+    },
+    ".dqpczu": {
+      "backgroundColor": "rgb(var(--category-label-button-backgroundColorHover,var(--wix-color-8)))",
+      "color": "rgb(var(--category-label-button-textColorHover,var(--wix-color-1)))",
+      "borderColor": "rgb(var(--category-label-button-borderColorHover,var(--wix-color-8)))"
+    },
+    ".SkWvPq": {
+      "color": "rgb(var(--category-label-text-textColorHover,var(--wix-color-8)))"
+    },
+    "div.pro-gallery .gallery-item-container.main-color-on-hover:not(.hide-hover).simulate-hover .gallery-item-content .gallery-item, div.pro-gallery .gallery-item-container.main-color-on-hover:not(.hide-hover) .gallery-item-content .gallery-item": {
+      "opacity": "0"
+    },
+    "div.pro-gallery .gallery-item-container.zoom-in-on-hover:not(.hide-hover).simulate-hover .gallery-item-content, div.pro-gallery .gallery-item-container.zoom-in-on-hover:not(.hide-hover) .gallery-item-content": {
+      "transform": "scale(1.1)"
+    },
+    "div.pro-gallery .gallery-item-container.zoom-in-on-hover:not(.hide-hover).simulate-hover .gallery-item-hover:not(.hide-hover), div.pro-gallery .gallery-item-container.zoom-in-on-hover:not(.hide-hover) .gallery-item-hover:not(.hide-hover)": {
+      "transform": "scale(1.11)"
+    },
+    "div.pro-gallery .gallery-item-container.zoom-in-on-hover:not(.hide-hover).simulate-hover .gallery-item-hover:not(.hide-hover) .hover-info-element, div.pro-gallery .gallery-item-container.zoom-in-on-hover:not(.hide-hover) .gallery-item-hover:not(.hide-hover) .hover-info-element": {
+      "transform": "scale(0.900901)"
+    },
+    "div.pro-gallery .gallery-item-container.tilt-on-hover:not(.hide-hover).simulate-hover .gallery-item-content, div.pro-gallery .gallery-item-container.tilt-on-hover:not(.hide-hover) .gallery-item-content": {
+      "transform": "scale(.845) rotate(calc(var(--tiltAngleValue) * 1deg))"
+    },
+    "div.pro-gallery .gallery-item-container.shrink-on-hover:not(.hide-hover).simulate-hover, div.pro-gallery .gallery-item-container.shrink-on-hover:not(.hide-hover)": {
+      "transform": "scale(0.985)"
+    },
+    "div.pro-gallery .gallery-item-container.shrink-on-hover:not(.hide-hover).simulate-hover div, div.pro-gallery .gallery-item-container.shrink-on-hover:not(.hide-hover) div": {
+      "transform": "none"
+    },
+    "div.pro-gallery .gallery-item-container:not(.invert-hover) .gallery-item-hover.force-hover, div.pro-gallery .gallery-item-container:not(.invert-hover) .gallery-item-hover:not(.hide-hover)": {
+      "backgroundColor": "rgba(8, 8, 8, 0.75)",
+      "opacity": "1"
+    },
+    "div.pro-gallery .gallery-item-container:not(.invert-hover) .gallery-item-hover.force-hover .gallery-item-hover-inner, div.pro-gallery .gallery-item-container:not(.invert-hover) .gallery-item-hover.force-hover .info-member:not(.hidden), div.pro-gallery .gallery-item-container:not(.invert-hover) .gallery-item-hover:not(.hide-hover) .gallery-item-hover-inner, div.pro-gallery .gallery-item-container:not(.invert-hover) .gallery-item-hover:not(.hide-hover) .info-member:not(.hidden)": {
+      "opacity": "1"
+    },
+    "div.pro-gallery .gallery-item-container:not(.invert-hover).hover-animation-expand .gallery-item-hover.force-hover, div.pro-gallery .gallery-item-container:not(.invert-hover).hover-animation-expand .gallery-item-hover:not(.hide-hover)": {
+      "transform": "scale(1)"
+    },
+    "div.pro-gallery .gallery-item-container:not(.invert-hover).hover-animation-slide-up .gallery-item-hover.force-hover, div.pro-gallery .gallery-item-container:not(.invert-hover).hover-animation-slide-up .gallery-item-hover:not(.hide-hover)": {
+      "transform": "translateY(0px)"
+    },
+    "div.pro-gallery .gallery-item-container:not(.invert-hover).hover-animation-slide-right .gallery-item-hover.force-hover, div.pro-gallery .gallery-item-container:not(.invert-hover).hover-animation-slide-right .gallery-item-hover:not(.hide-hover)": {
+      "transform": "translateX(0px)"
+    },
+    "div.pro-gallery .gallery-item-container:not(.invert-hover).hover-animation-slide-left .gallery-item-hover.force-hover, div.pro-gallery .gallery-item-container:not(.invert-hover).hover-animation-slide-left .gallery-item-hover:not(.hide-hover)": {
+      "transform": "translateX(0px)"
+    },
+    "div.pro-gallery .gallery-item-container:not(.invert-hover).hover-animation-slide-down .gallery-item-hover.force-hover, div.pro-gallery .gallery-item-container:not(.invert-hover).hover-animation-slide-down .gallery-item-hover:not(.hide-hover)": {
+      "transform": "translateY(0px)"
+    },
+    "div.pro-gallery .gallery-item-container.invert-hover .gallery-item-hover.force-hover, div.pro-gallery .gallery-item-container.invert-hover .gallery-item-hover:not(.hide-hover)": {
+      "opacity": "0"
+    },
+    "div.pro-gallery .gallery-item-container.invert-hover .gallery-item-hover.force-hover .gallery-item-hover-inner, div.pro-gallery .gallery-item-container.invert-hover .gallery-item-hover.force-hover .info-member:not(.hidden), div.pro-gallery .gallery-item-container.invert-hover .gallery-item-hover:not(.hide-hover) .gallery-item-hover-inner, div.pro-gallery .gallery-item-container.invert-hover .gallery-item-hover:not(.hide-hover) .info-member:not(.hidden)": {
+      "opacity": "0"
+    },
+    "div.pro-gallery .gallery-item-container.invert-hover.hover-animation-expand .gallery-item-hover.force-hover, div.pro-gallery .gallery-item-container.invert-hover.hover-animation-expand .gallery-item-hover:not(.hide-hover)": {
+      "transform": "scale(0.9)"
+    },
+    "div.pro-gallery .gallery-item-container.invert-hover.hover-animation-slide-up .gallery-item-hover.force-hover, div.pro-gallery .gallery-item-container.invert-hover.hover-animation-slide-up .gallery-item-hover:not(.hide-hover)": {
+      "transform": "translateY(100%)"
+    },
+    "div.pro-gallery .gallery-item-container.invert-hover.hover-animation-slide-right .gallery-item-hover.force-hover, div.pro-gallery .gallery-item-container.invert-hover.hover-animation-slide-right .gallery-item-hover:not(.hide-hover)": {
+      "transform": "translateX(-100%)"
+    },
+    "div.pro-gallery .gallery-item-container.invert-hover.hover-animation-slide-left .gallery-item-hover.force-hover, div.pro-gallery .gallery-item-container.invert-hover.hover-animation-slide-left .gallery-item-hover:not(.hide-hover)": {
+      "transform": "translateX(0px)"
+    },
+    "div.pro-gallery .gallery-item-container.invert-hover.hover-animation-slide-down .gallery-item-hover.force-hover, div.pro-gallery .gallery-item-container.invert-hover.hover-animation-slide-down .gallery-item-hover:not(.hide-hover)": {
+      "transform": "translateY(0px)"
+    },
+    ".show-more-container button.show-more": {
+      "backgroundColor": "rgba(0, 0, 0, 0.1)"
+    },
+    ".nav-arrows-container": {
+      "opacity": "1"
+    },
+    "#comp-m7ypo66j .style-mj1ezac8__root": {
+      "backgroundColor": "rgb(0, 0, 0)",
+      "borderColor": "rgb(0, 0, 0)"
+    },
+    "#comp-m7ypo66j .style-mj1ezac8__root .StylableButton2545352419__label": {
+      "color": "rgb(255, 255, 255)"
+    },
+    "#comp-mkkznnr11 .style-mkkznnr5__root": {
+      "backgroundColor": "rgb(255, 255, 255)",
+      "borderColor": "rgb(29, 103, 205)"
+    },
+    "#comp-mkkznnr11 .style-mkkznnr5__root .StylableButton2545352419__label": {
+      "color": "rgb(40, 38, 38)"
+    },
+    "#comp-mkkznnr52 .style-mkkznnr56__root": {
+      "backgroundColor": "rgb(255, 255, 255)",
+      "borderColor": "rgb(29, 103, 205)"
+    },
+    "#comp-mkkznnr52 .style-mkkznnr56__root .StylableButton2545352419__label": {
+      "color": "rgb(40, 38, 38)"
+    },
+    "#comp-mkkznnr6 .style-mkkznnr64__root": {
+      "backgroundColor": "rgb(255, 255, 255)",
+      "borderColor": "rgb(29, 103, 205)"
+    },
+    "#comp-mkkznnr6 .style-mkkznnr64__root .StylableButton2545352419__label": {
+      "color": "rgb(40, 38, 38)"
+    },
+    "#comp-mkkznnrr .style-mkkznnrr4__root": {
+      "backgroundColor": "rgb(255, 255, 255)"
+    },
+    "#comp-mkkznnrr .style-mkkznnrr4__root .StylableButton2545352419__label": {
+      "color": "rgb(0, 0, 0)"
+    },
+    "#comp-mknqrbu4 .style-mknqrpzl__root": {
+      "backgroundColor": "rgb(0, 0, 0)",
+      "borderColor": "rgb(0, 0, 0)"
+    },
+    "#comp-mknqrbu4 .style-mknqrpzl__root .StylableButton2545352419__label": {
+      "color": "rgb(255, 255, 255)"
+    },
+    "#comp-m8bw9jsa .style-m9s3n2sf__root": {
+      "backgroundColor": "rgb(0, 0, 0)",
+      "borderColor": "rgb(0, 0, 0)"
+    },
+    "#comp-m8bw9jsa .style-m9s3n2sf__root .StylableButton2545352419__label": {
+      "color": "rgb(255, 255, 255)"
+    }
+  },
+  "cssVariables": {},
+  "externalFonts": [
+    "font-face: wf_03cbc78483fc4a3cb21c18905",
+    "font-face: wf_37334f6f60bf42efb8660e6f6",
+    "font-face: wf_83ec9debbf2a4cc28356e7cf2",
+    "font-face: wf_92ac610ed16a46cabed20026c",
+    "font-face: avenir-lt-w01_35-light1475496",
+    "font-face: avenir-lt-w01_35-light1475496",
+    "font-face: din-next-w01-light",
+    "font-face: din-next-w01-light",
+    "font-face: din-next-w01-light",
+    "font-face: eb garamond"
+  ],
+  "portSectionStyles": [
+    {
+      "index": 0,
+      "heading": "Site header / navigation (port into Navigation.astro)",
+      "background": "rgb(255, 255, 255)",
+      "elements": [
+        {
+          "tag": "div",
+          "cls": "LNYVZi",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "fontSize": "10px"
+        },
+        {
+          "tag": "div",
+          "cls": "comp-kybbg8dd",
+          "color": "rgb(0, 0, 0)",
+          "border": "8px solid rgb(0, 0, 0)",
+          "fontSize": "10px"
+        },
+        {
+          "tag": "a",
+          "cls": "apPOZK",
+          "color": "rgb(0, 0, 238)",
+          "fontSize": "10px"
+        },
+        {
+          "tag": "img",
+          "cls": "gRkIq0",
+          "color": "rgb(0, 0, 238)",
+          "fontSize": "10px"
+        },
+        {
+          "tag": "li",
+          "cls": "CSt_RJ",
+          "text": "AI HubMCP BridgeMCP ServicesAgent UIAI Shield",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "ownText": false,
+          "leading": "27px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "p",
+          "cls": "wGxoBM",
+          "text": "AI Hub",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "ownText": true,
+          "leading": "50px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "button",
+          "cls": "H4AHlN",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "13.3333px"
+        },
+        {
+          "tag": "svg",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(0, 0, 0)",
+          "width": 10,
+          "height": 10,
+          "viewBox": "0 0 16 11",
+          "fontSize": "13.3333px"
+        },
+        {
+          "tag": "li",
+          "text": "MCP Bridge",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "ownText": false,
+          "leading": "27px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "a",
+          "text": "MCP Bridge",
+          "color": "rgb(0, 0, 238)",
+          "fontSize": "18px",
+          "ownText": true,
+          "leading": "27px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551",
+          "textTransform": "none"
+        },
+        {
+          "tag": "li",
+          "text": "MCP Services",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "ownText": false,
+          "leading": "27px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "a",
+          "text": "MCP Services",
+          "color": "rgb(0, 0, 238)",
+          "fontSize": "18px",
+          "ownText": true,
+          "leading": "27px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551",
+          "textTransform": "none"
+        },
+        {
+          "tag": "li",
+          "text": "Agent UI",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "ownText": false,
+          "leading": "27px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "a",
+          "text": "Agent UI",
+          "color": "rgb(0, 0, 238)",
+          "fontSize": "18px",
+          "ownText": true,
+          "leading": "27px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551",
+          "textTransform": "none"
+        },
+        {
+          "tag": "li",
+          "text": "AI Shield",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "ownText": false,
+          "leading": "27px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "a",
+          "text": "AI Shield",
+          "color": "rgb(0, 0, 238)",
+          "fontSize": "18px",
+          "ownText": true,
+          "leading": "27px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551",
+          "textTransform": "none"
+        },
+        {
+          "tag": "li",
+          "cls": "CSt_RJ",
+          "text": "Platform",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "ownText": false,
+          "leading": "27px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "a",
+          "cls": "qMvpu5",
+          "text": "Platform",
+          "color": "rgb(0, 0, 238)",
+          "fontSize": "18px",
+          "ownText": false,
+          "leading": "27px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551",
+          "textTransform": "none"
+        },
+        {
+          "tag": "p",
+          "cls": "wGxoBM",
+          "text": "Platform",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "ownText": true,
+          "leading": "50px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "li",
+          "cls": "CSt_RJ",
+          "text": "SolutionsRetail BankingBusiness BankingLoan OriginationDigital AssetsIslamic Fin",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "ownText": false,
+          "leading": "27px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "p",
+          "cls": "wGxoBM",
+          "text": "Solutions",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "ownText": true,
+          "leading": "50px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "li",
+          "text": "Retail Banking",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "ownText": false,
+          "leading": "27px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "a",
+          "text": "Retail Banking",
+          "color": "rgb(0, 0, 238)",
+          "fontSize": "18px",
+          "ownText": true,
+          "leading": "27px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551",
+          "textTransform": "none"
+        },
+        {
+          "tag": "li",
+          "text": "Business Banking",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "ownText": false,
+          "leading": "27px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "a",
+          "text": "Business Banking",
+          "color": "rgb(0, 0, 238)",
+          "fontSize": "18px",
+          "ownText": true,
+          "leading": "27px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551",
+          "textTransform": "none"
+        },
+        {
+          "tag": "li",
+          "text": "Loan Origination",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "ownText": false,
+          "leading": "27px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "a",
+          "text": "Loan Origination",
+          "color": "rgb(0, 0, 238)",
+          "fontSize": "18px",
+          "ownText": true,
+          "leading": "27px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551",
+          "textTransform": "none"
+        },
+        {
+          "tag": "li",
+          "text": "Digital Assets",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "ownText": false,
+          "leading": "27px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "a",
+          "text": "Digital Assets",
+          "color": "rgb(0, 0, 238)",
+          "fontSize": "18px",
+          "ownText": true,
+          "leading": "27px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551",
+          "textTransform": "none"
+        },
+        {
+          "tag": "li",
+          "text": "Islamic Finance",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "ownText": false,
+          "leading": "27px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "a",
+          "text": "Islamic Finance",
+          "color": "rgb(0, 0, 238)",
+          "fontSize": "18px",
+          "ownText": true,
+          "leading": "27px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551",
+          "textTransform": "none"
+        },
+        {
+          "tag": "li",
+          "cls": "CSt_RJ",
+          "text": "Who we serveBanksCredit unionsLendersWealth managersMicrofinance",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "ownText": false,
+          "leading": "27px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "p",
+          "cls": "wGxoBM",
+          "text": "Who we serve",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "ownText": true,
+          "leading": "50px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "li",
+          "text": "Banks",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "ownText": false,
+          "leading": "27px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "a",
+          "text": "Banks",
+          "color": "rgb(0, 0, 238)",
+          "fontSize": "18px",
+          "ownText": true,
+          "leading": "27px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551",
+          "textTransform": "none"
+        },
+        {
+          "tag": "li",
+          "text": "Credit unions",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "ownText": false,
+          "leading": "27px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "a",
+          "text": "Credit unions",
+          "color": "rgb(0, 0, 238)",
+          "fontSize": "18px",
+          "ownText": true,
+          "leading": "27px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551",
+          "textTransform": "none"
+        },
+        {
+          "tag": "li",
+          "text": "Lenders",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "ownText": false,
+          "leading": "27px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "a",
+          "text": "Lenders",
+          "color": "rgb(0, 0, 238)",
+          "fontSize": "18px",
+          "ownText": true,
+          "leading": "27px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551",
+          "textTransform": "none"
+        },
+        {
+          "tag": "li",
+          "text": "Wealth managers",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "ownText": false,
+          "leading": "27px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "a",
+          "text": "Wealth managers",
+          "color": "rgb(0, 0, 238)",
+          "fontSize": "18px",
+          "ownText": true,
+          "leading": "27px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551",
+          "textTransform": "none"
+        },
+        {
+          "tag": "li",
+          "text": "Microfinance",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "ownText": false,
+          "leading": "27px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "a",
+          "text": "Microfinance",
+          "color": "rgb(0, 0, 238)",
+          "fontSize": "18px",
+          "ownText": true,
+          "leading": "27px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551",
+          "textTransform": "none"
+        },
+        {
+          "tag": "li",
+          "cls": "CSt_RJ",
+          "text": "Developers",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "ownText": false,
+          "leading": "27px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "a",
+          "cls": "qMvpu5",
+          "text": "Developers",
+          "color": "rgb(0, 0, 238)",
+          "fontSize": "18px",
+          "ownText": false,
+          "leading": "27px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551",
+          "textTransform": "none"
+        },
+        {
+          "tag": "p",
+          "cls": "wGxoBM",
+          "text": "Developers",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "ownText": true,
+          "leading": "50px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "li",
+          "cls": "CSt_RJ",
+          "text": "About",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "ownText": false,
+          "leading": "27px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "a",
+          "cls": "qMvpu5",
+          "text": "About",
+          "color": "rgb(0, 0, 238)",
+          "fontSize": "18px",
+          "ownText": false,
+          "leading": "27px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551",
+          "textTransform": "none"
+        },
+        {
+          "tag": "p",
+          "cls": "wGxoBM",
+          "text": "About",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "ownText": true,
+          "leading": "50px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "li",
+          "cls": "CSt_RJ",
+          "text": "Contact",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "ownText": false,
+          "leading": "27px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "a",
+          "cls": "qMvpu5",
+          "text": "Contact",
+          "color": "rgb(0, 0, 238)",
+          "fontSize": "18px",
+          "ownText": false,
+          "leading": "27px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551",
+          "textTransform": "none"
+        },
+        {
+          "tag": "p",
+          "cls": "wGxoBM",
+          "text": "Contact",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "ownText": true,
+          "leading": "50px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "heading": "AI-driven financial services are just beginning.",
+      "background": "rgb(255, 255, 255)",
+      "elements": [
+        {
+          "tag": "img",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "10px"
+        },
+        {
+          "tag": "h1",
+          "cls": "font_0",
+          "text": "AI-driven financial services are just beginning.",
+          "color": "rgb(23, 23, 23)",
+          "fontSize": "75px",
+          "fontWeight": "700",
+          "ownText": false,
+          "leading": "82.5px",
+          "fontFamily": "wfont_c79f9d_03cbc78483fc4a3cb21c18905add3f2d",
+          "textTransform": "none"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "AI-driven financial services are just beginning.",
+          "color": "rgb(23, 23, 23)",
+          "fontSize": "75px",
+          "ownText": true,
+          "leading": "82.5px",
+          "fontFamily": "wfont_277805_83ec9debbf2a4cc28356e7cf266bc22c"
+        },
+        {
+          "tag": "p",
+          "cls": "font_7",
+          "text": "Finpace helps institutions and fintech challengers move beyond digitizing legacy",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "ownText": true,
+          "leading": "27px",
+          "tracking": "0.9px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "a",
+          "cls": "StylableButton2545352419__root",
+          "text": "Talk to us",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(0, 0, 0)",
+          "border": "9px solid rgb(0, 0, 0)",
+          "fontSize": "10px",
+          "ownText": false,
+          "fontFamily": "Arial",
+          "textTransform": "none"
+        },
+        {
+          "tag": "span",
+          "cls": "StylableButton2545352419__label",
+          "text": "Talk to us",
+          "color": "rgb(255, 255, 255)",
+          "fontSize": "20px",
+          "ownText": true,
+          "tracking": "2px",
+          "fontFamily": "wfont_c79f9d_b7c1b5ecc22540718679c93c5a404a7d"
+        },
+        {
+          "tag": "svg",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(255, 255, 255)",
+          "viewBox": "0 0 60 60",
+          "fontSize": "10px"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "background": "rgb(255, 255, 255)",
+      "elements": [
+        {
+          "tag": "div",
+          "cls": "LNYVZi",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "fontSize": "10px"
+        },
+        {
+          "tag": "p",
+          "cls": "font_8",
+          "text": "Retail banking",
+          "color": "rgb(52, 51, 51)",
+          "fontSize": "40px",
+          "ownText": false,
+          "leading": "64px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "a",
+          "cls": "wixui-rich-text__text",
+          "text": "Retail banking",
+          "color": "rgb(52, 51, 51)",
+          "fontSize": "40px",
+          "ownText": false,
+          "leading": "64px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551",
+          "textTransform": "none"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "Retail banking",
+          "color": "rgb(40, 38, 38)",
+          "fontSize": "40px",
+          "ownText": true,
+          "leading": "64px",
+          "fontFamily": "wfont_c79f9d_03cbc78483fc4a3cb21c18905add3f2d"
+        },
+        {
+          "tag": "p",
+          "cls": "font_8",
+          "text": "Super app platform",
+          "color": "rgb(52, 51, 51)",
+          "fontSize": "40px",
+          "ownText": false,
+          "leading": "64px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "a",
+          "cls": "wixui-rich-text__text",
+          "text": "Super app platform",
+          "color": "rgb(52, 51, 51)",
+          "fontSize": "40px",
+          "ownText": false,
+          "leading": "64px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551",
+          "textTransform": "none"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "Super app platform",
+          "color": "rgb(40, 38, 38)",
+          "fontSize": "40px",
+          "ownText": true,
+          "leading": "64px",
+          "fontFamily": "wfont_c79f9d_03cbc78483fc4a3cb21c18905add3f2d"
+        },
+        {
+          "tag": "p",
+          "cls": "font_8",
+          "text": "Loan origination",
+          "color": "rgb(52, 51, 51)",
+          "fontSize": "40px",
+          "ownText": false,
+          "leading": "64px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "a",
+          "cls": "wixui-rich-text__text",
+          "text": "Loan origination",
+          "color": "rgb(52, 51, 51)",
+          "fontSize": "40px",
+          "ownText": false,
+          "leading": "64px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551",
+          "textTransform": "none"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "Loan origination",
+          "color": "rgb(40, 38, 38)",
+          "fontSize": "40px",
+          "ownText": true,
+          "leading": "64px",
+          "fontFamily": "wfont_c79f9d_03cbc78483fc4a3cb21c18905add3f2d"
+        },
+        {
+          "tag": "p",
+          "cls": "font_8",
+          "text": "Digital assets",
+          "color": "rgb(52, 51, 51)",
+          "fontSize": "40px",
+          "ownText": false,
+          "leading": "64px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "a",
+          "cls": "wixui-rich-text__text",
+          "text": "Digital assets",
+          "color": "rgb(52, 51, 51)",
+          "fontSize": "40px",
+          "ownText": false,
+          "leading": "64px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551",
+          "textTransform": "none"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "Digital assets",
+          "color": "rgb(40, 38, 38)",
+          "fontSize": "40px",
+          "ownText": true,
+          "leading": "64px",
+          "fontFamily": "wfont_c79f9d_03cbc78483fc4a3cb21c18905add3f2d"
+        },
+        {
+          "tag": "p",
+          "cls": "font_8",
+          "text": "Wealth management",
+          "color": "rgb(52, 51, 51)",
+          "fontSize": "40px",
+          "ownText": false,
+          "leading": "64px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "a",
+          "cls": "wixui-rich-text__text",
+          "text": "Wealth management",
+          "color": "rgb(52, 51, 51)",
+          "fontSize": "40px",
+          "ownText": false,
+          "leading": "64px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551",
+          "textTransform": "none"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "Wealth management",
+          "color": "rgb(40, 38, 38)",
+          "fontSize": "40px",
+          "ownText": true,
+          "leading": "64px",
+          "fontFamily": "wfont_c79f9d_03cbc78483fc4a3cb21c18905add3f2d"
+        },
+        {
+          "tag": "p",
+          "cls": "font_8",
+          "text": "Islamic finance",
+          "color": "rgb(52, 51, 51)",
+          "fontSize": "40px",
+          "ownText": false,
+          "leading": "64px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "a",
+          "cls": "wixui-rich-text__text",
+          "text": "Islamic finance",
+          "color": "rgb(52, 51, 51)",
+          "fontSize": "40px",
+          "ownText": false,
+          "leading": "64px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551",
+          "textTransform": "none"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "Islamic finance",
+          "color": "rgb(40, 38, 38)",
+          "fontSize": "40px",
+          "ownText": true,
+          "leading": "64px",
+          "fontFamily": "wfont_c79f9d_03cbc78483fc4a3cb21c18905add3f2d"
+        },
+        {
+          "tag": "p",
+          "cls": "font_8",
+          "text": "Lenders",
+          "color": "rgb(52, 51, 51)",
+          "fontSize": "40px",
+          "ownText": false,
+          "leading": "64px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "a",
+          "cls": "wixui-rich-text__text",
+          "text": "Lenders",
+          "color": "rgb(52, 51, 51)",
+          "fontSize": "40px",
+          "ownText": false,
+          "leading": "64px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551",
+          "textTransform": "none"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "Lenders",
+          "color": "rgb(40, 38, 38)",
+          "fontSize": "40px",
+          "ownText": true,
+          "leading": "64px",
+          "fontFamily": "wfont_c79f9d_03cbc78483fc4a3cb21c18905add3f2d"
+        },
+        {
+          "tag": "p",
+          "cls": "font_8",
+          "text": "Neobank for Africa",
+          "color": "rgb(52, 51, 51)",
+          "fontSize": "40px",
+          "ownText": false,
+          "leading": "64px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "a",
+          "cls": "wixui-rich-text__text",
+          "text": "Neobank for Africa",
+          "color": "rgb(52, 51, 51)",
+          "fontSize": "40px",
+          "ownText": false,
+          "leading": "64px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551",
+          "textTransform": "none"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "Neobank for Africa",
+          "color": "rgb(40, 38, 38)",
+          "fontSize": "40px",
+          "ownText": true,
+          "leading": "64px",
+          "fontFamily": "wfont_c79f9d_03cbc78483fc4a3cb21c18905add3f2d"
+        },
+        {
+          "tag": "p",
+          "cls": "font_8",
+          "text": "Microfinance",
+          "color": "rgb(52, 51, 51)",
+          "fontSize": "40px",
+          "ownText": false,
+          "leading": "64px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "a",
+          "cls": "wixui-rich-text__text",
+          "text": "Microfinance",
+          "color": "rgb(52, 51, 51)",
+          "fontSize": "40px",
+          "ownText": false,
+          "leading": "64px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551",
+          "textTransform": "none"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "Microfinance",
+          "color": "rgb(40, 38, 38)",
+          "fontSize": "40px",
+          "ownText": true,
+          "leading": "64px",
+          "fontFamily": "wfont_c79f9d_03cbc78483fc4a3cb21c18905add3f2d"
+        },
+        {
+          "tag": "p",
+          "cls": "font_8",
+          "text": "Credit unions",
+          "color": "rgb(52, 51, 51)",
+          "fontSize": "40px",
+          "ownText": false,
+          "leading": "64px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "a",
+          "cls": "wixui-rich-text__text",
+          "text": "Credit unions",
+          "color": "rgb(52, 51, 51)",
+          "fontSize": "40px",
+          "ownText": false,
+          "leading": "64px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551",
+          "textTransform": "none"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "Credit unions",
+          "color": "rgb(40, 38, 38)",
+          "fontSize": "40px",
+          "ownText": true,
+          "leading": "64px",
+          "fontFamily": "wfont_c79f9d_03cbc78483fc4a3cb21c18905add3f2d"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "background": "rgb(255, 255, 255)",
+      "elements": [
+        {
+          "tag": "img",
+          "cls": "gRkIq0",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "10px"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "heading": "Finpace supports institutions that need to advance their roadmap and modernize t",
+      "background": "rgb(255, 255, 255)",
+      "elements": [
+        {
+          "tag": "p",
+          "cls": "font_7",
+          "text": "Overview",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "20px",
+          "ownText": false,
+          "leading": "30px",
+          "tracking": "1px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "Overview",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "20px",
+          "ownText": true,
+          "leading": "30px",
+          "tracking": "1px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "h3",
+          "cls": "font_3",
+          "text": "Finpace supports institutions that need to advance their roadmap and modernize t",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "35px",
+          "ownText": false,
+          "leading": "49px",
+          "fontFamily": "wfont_277805_83ec9debbf2a4cc28356e7cf266bc22c",
+          "textTransform": "none"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "Finpace supports institutions that need to advance their roadmap and modernize t",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "35px",
+          "ownText": true,
+          "leading": "49px",
+          "fontFamily": "wfont_f4142c_bb03928f247b44d7a4ffb488910448ad"
+        },
+        {
+          "tag": "p",
+          "cls": "font_8",
+          "text": "We bring founder-led delivery and a unified banking approach, so change becomes ",
+          "color": "rgb(52, 51, 51)",
+          "fontSize": "18px",
+          "ownText": false,
+          "leading": "28.8px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "We bring founder-led delivery and a unified banking approach, so change becomes ",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "ownText": true,
+          "leading": "28.8px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "img",
+          "cls": "gRkIq0",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "10px"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "heading": "One platform. Every financial product.",
+      "background": "rgb(247, 247, 247)",
+      "elements": [
+        {
+          "tag": "div",
+          "cls": "LNYVZi",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(247, 247, 247)",
+          "fontSize": "10px"
+        },
+        {
+          "tag": "h3",
+          "cls": "font_3",
+          "text": "One platform. Every financial product.",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "35px",
+          "ownText": false,
+          "leading": "49px",
+          "fontFamily": "wfont_277805_83ec9debbf2a4cc28356e7cf266bc22c",
+          "textTransform": "none"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "One platform. Every financial product.",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "35px",
+          "ownText": true,
+          "leading": "49px",
+          "fontFamily": "wfont_f4142c_bb03928f247b44d7a4ffb488910448ad"
+        },
+        {
+          "tag": "p",
+          "cls": "font_8",
+          "text": "Finpace provides a unified technology foundation for banks, financial institutio",
+          "color": "rgb(52, 51, 51)",
+          "fontSize": "18px",
+          "ownText": false,
+          "leading": "28.8px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "Finpace provides a unified technology foundation for banks, financial institutio",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "ownText": true,
+          "leading": "28.8px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "img",
+          "cls": "gRkIq0",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "10px"
+        },
+        {
+          "tag": "h3",
+          "cls": "font_3",
+          "text": "Scale without rebuilding your foundation.",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "35px",
+          "ownText": false,
+          "leading": "49px",
+          "fontFamily": "wfont_277805_83ec9debbf2a4cc28356e7cf266bc22c",
+          "textTransform": "none"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "Scale without rebuilding your foundation.",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "35px",
+          "ownText": true,
+          "leading": "49px",
+          "fontFamily": "wfont_f4142c_bb03928f247b44d7a4ffb488910448ad"
+        },
+        {
+          "tag": "p",
+          "cls": "font_8",
+          "text": "Finpace enables institutions to launch new propositions, enter new markets and s",
+          "color": "rgb(52, 51, 51)",
+          "fontSize": "18px",
+          "ownText": false,
+          "leading": "28.8px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "Finpace enables institutions to launch new propositions, enter new markets and s",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "ownText": true,
+          "leading": "28.8px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "h3",
+          "cls": "font_3",
+          "text": "Technology built around your institution.",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "35px",
+          "ownText": false,
+          "leading": "49px",
+          "fontFamily": "wfont_277805_83ec9debbf2a4cc28356e7cf266bc22c",
+          "textTransform": "none"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "Technology built around your institution.",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "35px",
+          "ownText": true,
+          "leading": "49px",
+          "fontFamily": "wfont_f4142c_bb03928f247b44d7a4ffb488910448ad"
+        },
+        {
+          "tag": "p",
+          "cls": "font_8",
+          "text": "Finpace fits into the institution’s existing architecture and operating model. T",
+          "color": "rgb(52, 51, 51)",
+          "fontSize": "18px",
+          "ownText": false,
+          "leading": "28.8px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "Finpace fits into the institution’s existing architecture and operating model. T",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "ownText": true,
+          "leading": "28.8px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "heading": "One platform for modern finance",
+      "background": "rgb(255, 255, 255)",
+      "elements": [
+        {
+          "tag": "h3",
+          "cls": "font_3",
+          "text": "One platform for modern finance",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "35px",
+          "ownText": false,
+          "leading": "49px",
+          "fontFamily": "wfont_277805_83ec9debbf2a4cc28356e7cf266bc22c",
+          "textTransform": "none"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "One platform for modern finance",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "35px",
+          "ownText": true,
+          "leading": "49px",
+          "fontFamily": "wfont_f4142c_bb03928f247b44d7a4ffb488910448ad"
+        },
+        {
+          "tag": "img",
+          "cls": "gRkIq0",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "10px"
+        },
+        {
+          "tag": "h3",
+          "cls": "font_3",
+          "text": "Neobanks",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "27px",
+          "ownText": false,
+          "leading": "37.8px",
+          "fontFamily": "wfont_277805_83ec9debbf2a4cc28356e7cf266bc22c",
+          "textTransform": "none"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "Neobanks",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "27px",
+          "ownText": true,
+          "leading": "37.8px",
+          "fontFamily": "wfont_f4142c_bb03928f247b44d7a4ffb488910448ad"
+        },
+        {
+          "tag": "p",
+          "cls": "font_8",
+          "text": "Launch differentiated digital financial products without assembling the technolo",
+          "color": "rgb(52, 51, 51)",
+          "fontSize": "18px",
+          "ownText": false,
+          "leading": "28.8px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "Launch differentiated digital financial products without assembling the technolo",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "ownText": true,
+          "leading": "28.8px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "h3",
+          "cls": "font_3",
+          "text": "Microfinance",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "27px",
+          "ownText": false,
+          "leading": "37.8px",
+          "fontFamily": "wfont_277805_83ec9debbf2a4cc28356e7cf266bc22c",
+          "textTransform": "none"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "Microfinance",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "27px",
+          "ownText": true,
+          "leading": "37.8px",
+          "fontFamily": "wfont_f4142c_bb03928f247b44d7a4ffb488910448ad"
+        },
+        {
+          "tag": "p",
+          "cls": "font_8",
+          "text": "Digitise the complete lending lifecycle, from customer onboarding and credit ass",
+          "color": "rgb(52, 51, 51)",
+          "fontSize": "18px",
+          "ownText": false,
+          "leading": "28.8px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "Digitise the complete lending lifecycle, from customer onboarding and credit ass",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "ownText": true,
+          "leading": "28.8px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "heading": "Halcyon, The AI Native Core for Modern Banking",
+      "background": "rgb(247, 247, 247)",
+      "elements": [
+        {
+          "tag": "div",
+          "cls": "LNYVZi",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(247, 247, 247)",
+          "fontSize": "10px"
+        },
+        {
+          "tag": "p",
+          "cls": "font_7",
+          "text": "Embrace the New Era",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "19px",
+          "ownText": false,
+          "leading": "28.5px",
+          "tracking": "0.95px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "Embrace the New Era",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "19px",
+          "ownText": true,
+          "leading": "28.5px",
+          "tracking": "0.95px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "h3",
+          "cls": "font_3",
+          "text": "Halcyon, The AI Native Core for Modern Banking",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "35px",
+          "ownText": false,
+          "leading": "49px",
+          "fontFamily": "wfont_277805_83ec9debbf2a4cc28356e7cf266bc22c",
+          "textTransform": "none"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "Halcyon, The AI Native Core for Modern Banking",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "35px",
+          "ownText": true,
+          "leading": "49px",
+          "fontFamily": "wfont_277805_83ec9debbf2a4cc28356e7cf266bc22c"
+        },
+        {
+          "tag": "p",
+          "cls": "font_7",
+          "text": "Halcyon represents a new operating model for banking systems. It places an AI la",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "ownText": true,
+          "leading": "27px",
+          "tracking": "0.9px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "p",
+          "cls": "font_7",
+          "text": "​",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "ownText": false,
+          "leading": "27px",
+          "tracking": "0.9px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "span",
+          "cls": "wixGuard",
+          "text": "​",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "ownText": true,
+          "leading": "27px",
+          "tracking": "0.9px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "p",
+          "cls": "font_7",
+          "text": "Instead of hard coding every new capability into a rigid backend, Halcyon enable",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "ownText": true,
+          "leading": "27px",
+          "tracking": "0.9px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "p",
+          "cls": "font_7",
+          "text": "Welcome to banking that understands context, adapts in real time, and improves c",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "ownText": true,
+          "leading": "27px",
+          "tracking": "0.9px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "img",
+          "cls": "gRkIq0",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "10px"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "background": "rgb(255, 255, 255)",
+      "elements": [
+        {
+          "tag": "div",
+          "cls": "LNYVZi",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "fontSize": "10px"
+        },
+        {
+          "tag": "div",
+          "cls": "jv9xi4",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(239, 239, 239)",
+          "borderRadius": "20px",
+          "fontSize": "10px"
+        },
+        {
+          "tag": "button",
+          "cls": "StylableButton2545352419__root",
+          "text": "Core",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(239, 239, 239)",
+          "borderRadius": "60px",
+          "fontSize": "13.3333px",
+          "ownText": false,
+          "fontFamily": "Arial",
+          "textTransform": "none"
+        },
+        {
+          "tag": "span",
+          "cls": "StylableButton2545352419__label",
+          "text": "Core",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "16px",
+          "ownText": true,
+          "tracking": "0.8px",
+          "fontFamily": "wfont_c79f9d_c147c9b52b264e0a9010651af4711b8c"
+        },
+        {
+          "tag": "svg",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(255, 255, 255)",
+          "viewBox": "0 0 60 60",
+          "fontSize": "13.3333px"
+        },
+        {
+          "tag": "button",
+          "cls": "StylableButton2545352419__root",
+          "text": "Lending Engine",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(239, 239, 239)",
+          "borderRadius": "60px",
+          "fontSize": "13.3333px",
+          "ownText": false,
+          "fontFamily": "Arial",
+          "textTransform": "none"
+        },
+        {
+          "tag": "span",
+          "cls": "StylableButton2545352419__label",
+          "text": "Lending Engine",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "16px",
+          "ownText": true,
+          "tracking": "0.8px",
+          "fontFamily": "wfont_c79f9d_c147c9b52b264e0a9010651af4711b8c"
+        },
+        {
+          "tag": "button",
+          "cls": "StylableButton2545352419__root",
+          "text": "Orchestration",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "borderRadius": "60px",
+          "fontSize": "13.3333px",
+          "ownText": false,
+          "fontFamily": "Arial",
+          "textTransform": "none"
+        },
+        {
+          "tag": "span",
+          "cls": "StylableButton2545352419__label",
+          "text": "Orchestration",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "16px",
+          "ownText": true,
+          "tracking": "0.8px",
+          "fontFamily": "wfont_c79f9d_c147c9b52b264e0a9010651af4711b8c"
+        },
+        {
+          "tag": "button",
+          "cls": "eranmg",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "13.3333px"
+        },
+        {
+          "tag": "p",
+          "cls": "font_8",
+          "text": "Payment Orchestration",
+          "color": "rgb(52, 51, 51)",
+          "fontSize": "40px",
+          "ownText": false,
+          "leading": "64px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "Payment Orchestration",
+          "color": "rgb(40, 38, 38)",
+          "fontSize": "40px",
+          "ownText": true,
+          "leading": "64px",
+          "fontFamily": "wfont_277805_83ec9debbf2a4cc28356e7cf266bc22c"
+        },
+        {
+          "tag": "p",
+          "cls": "font_8",
+          "text": "Next-generation payment orchestration for modern rails and real-time operations.",
+          "color": "rgb(52, 51, 51)",
+          "fontSize": "25px",
+          "ownText": false,
+          "leading": "40px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "Next-generation payment orchestration for modern rails and real-time operations.",
+          "color": "rgb(40, 38, 38)",
+          "fontSize": "25px",
+          "ownText": true,
+          "leading": "40px",
+          "fontFamily": "wfont_c79f9d_03cbc78483fc4a3cb21c18905add3f2d"
+        },
+        {
+          "tag": "p",
+          "cls": "font_7",
+          "text": "Finpace provides is a modern orchestration engine built to connect and run payme",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "ownText": true,
+          "leading": "27px",
+          "tracking": "0.9px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "li",
+          "cls": "wixui-rich-text__text",
+          "text": "Multi-rail integration. Connect to local payment systems, instant payment rails,",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "fontWeight": "700",
+          "ownText": false,
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "p",
+          "cls": "font_7",
+          "text": "Multi-rail integration. Connect to local payment systems, instant payment rails,",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "ownText": false,
+          "leading": "27px",
+          "tracking": "0.9px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "Multi-rail integration. Connect to local payment systems, instant payment rails,",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "fontWeight": "700",
+          "ownText": true,
+          "leading": "27px",
+          "tracking": "0.9px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "Connect to local payment systems, instant payment rails, mobile money, and open ",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "ownText": true,
+          "leading": "27px",
+          "tracking": "0.9px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "li",
+          "cls": "wixui-rich-text__text",
+          "text": "Smart routing and orchestration. Configure routing logic and workflows to optimi",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "fontWeight": "700",
+          "ownText": false,
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "p",
+          "cls": "font_7",
+          "text": "Smart routing and orchestration. Configure routing logic and workflows to optimi",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "ownText": false,
+          "leading": "27px",
+          "tracking": "0.9px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "Smart routing and orchestration. Configure routing logic and workflows to optimi",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "fontWeight": "700",
+          "ownText": true,
+          "leading": "27px",
+          "tracking": "0.9px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "Configure routing logic and workflows to optimize success rates, cost, latency, ",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "ownText": true,
+          "leading": "27px",
+          "tracking": "0.9px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "li",
+          "cls": "wixui-rich-text__text",
+          "text": "Real-time transaction monitoring. End-to-end visibility across payment lifecycle",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "fontWeight": "700",
+          "ownText": false,
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "p",
+          "cls": "font_7",
+          "text": "Real-time transaction monitoring. End-to-end visibility across payment lifecycle",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "ownText": false,
+          "leading": "27px",
+          "tracking": "0.9px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "Real-time transaction monitoring. End-to-end visibility across payment lifecycle",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "fontWeight": "700",
+          "ownText": true,
+          "leading": "27px",
+          "tracking": "0.9px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "End-to-end visibility across payment lifecycles with operational telemetry, aler",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "ownText": true,
+          "leading": "27px",
+          "tracking": "0.9px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "li",
+          "cls": "wixui-rich-text__text",
+          "text": "Fee and pricing management. Centralized fee calculation, pricing rules, and tran",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "fontWeight": "700",
+          "ownText": false,
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "p",
+          "cls": "font_7",
+          "text": "Fee and pricing management. Centralized fee calculation, pricing rules, and tran",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "ownText": false,
+          "leading": "27px",
+          "tracking": "0.9px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "Fee and pricing management. Centralized fee calculation, pricing rules, and tran",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "fontWeight": "700",
+          "ownText": true,
+          "leading": "27px",
+          "tracking": "0.9px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "Centralized fee calculation, pricing rules, and transparent cost attribution acr",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "ownText": true,
+          "leading": "27px",
+          "tracking": "0.9px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "li",
+          "cls": "wixui-rich-text__text",
+          "text": "Cross-border and multi-currency support. Support multi-currency flows and cross-",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "fontWeight": "700",
+          "ownText": false,
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "p",
+          "cls": "font_7",
+          "text": "Cross-border and multi-currency support. Support multi-currency flows and cross-",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "ownText": false,
+          "leading": "27px",
+          "tracking": "0.9px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "Cross-border and multi-currency support. Support multi-currency flows and cross-",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "fontWeight": "700",
+          "ownText": true,
+          "leading": "27px",
+          "tracking": "0.9px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "Support multi-currency flows and cross-border use cases with configurable FX and",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "ownText": true,
+          "leading": "27px",
+          "tracking": "0.9px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "li",
+          "cls": "wixui-rich-text__text",
+          "text": "Enterprise-grade deployment. Multi-tenant, cloud-native scalability with API-fir",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "fontWeight": "700",
+          "ownText": false,
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "p",
+          "cls": "font_7",
+          "text": "Enterprise-grade deployment. Multi-tenant, cloud-native scalability with API-fir",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "ownText": false,
+          "leading": "27px",
+          "tracking": "0.9px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "Enterprise-grade deployment. Multi-tenant, cloud-native scalability with API-fir",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "fontWeight": "700",
+          "ownText": true,
+          "leading": "27px",
+          "tracking": "0.9px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "Multi-tenant, cloud-native scalability with API-first integration patterns and I",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "ownText": true,
+          "leading": "27px",
+          "tracking": "0.9px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "button",
+          "cls": "StylableButton2545352419__root",
+          "text": "Read More",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(255, 255, 255, 0)",
+          "border": "1px solid rgb(255, 255, 255)",
+          "fontSize": "13.3333px",
+          "ownText": false,
+          "fontFamily": "Arial",
+          "textTransform": "none"
+        },
+        {
+          "tag": "span",
+          "cls": "StylableButton2545352419__label",
+          "text": "Read More",
+          "color": "rgb(255, 255, 255)",
+          "fontSize": "18px",
+          "ownText": true,
+          "fontFamily": "playfair display"
+        },
+        {
+          "tag": "p",
+          "cls": "font_8",
+          "text": "Loan Origination",
+          "color": "rgb(52, 51, 51)",
+          "fontSize": "40px",
+          "ownText": false,
+          "leading": "64px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "Loan Origination",
+          "color": "rgb(40, 38, 38)",
+          "fontSize": "40px",
+          "ownText": true,
+          "leading": "64px",
+          "fontFamily": "wfont_277805_83ec9debbf2a4cc28356e7cf266bc22c"
+        },
+        {
+          "tag": "p",
+          "cls": "font_8",
+          "text": "A high-performance loan platform engineered for mass origination and servicing.",
+          "color": "rgb(52, 51, 51)",
+          "fontSize": "25px",
+          "ownText": false,
+          "leading": "40px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "A high-performance loan platform engineered for mass origination and servicing.",
+          "color": "rgb(40, 38, 38)",
+          "fontSize": "25px",
+          "ownText": true,
+          "leading": "40px",
+          "fontFamily": "wfont_c79f9d_03cbc78483fc4a3cb21c18905add3f2d"
+        },
+        {
+          "tag": "p",
+          "cls": "font_7",
+          "text": "Finpace provides an enterprise-grade loan management system designed to run larg",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "ownText": true,
+          "leading": "27px",
+          "tracking": "0.9px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "li",
+          "cls": "wixui-rich-text__text",
+          "text": "High-volume loan origination. Process large application volumes with configurabl",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "fontWeight": "700",
+          "ownText": false,
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "p",
+          "cls": "font_7",
+          "text": "High-volume loan origination. Process large application volumes with configurabl",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "ownText": false,
+          "leading": "27px",
+          "tracking": "0.9px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "High-volume loan origination. Process large application volumes with configurabl",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "fontWeight": "700",
+          "ownText": true,
+          "leading": "27px",
+          "tracking": "0.9px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "Process large application volumes with configurable, multi-step verification and",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "ownText": true,
+          "leading": "27px",
+          "tracking": "0.9px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "li",
+          "cls": "wixui-rich-text__text",
+          "text": "Flexible product configuration. Support BNPL and installment products with down ",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "fontWeight": "700",
+          "ownText": false,
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "p",
+          "cls": "font_7",
+          "text": "Flexible product configuration. Support BNPL and installment products with down ",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "ownText": false,
+          "leading": "27px",
+          "tracking": "0.9px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "Flexible product configuration. Support BNPL and installment products with down ",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "fontWeight": "700",
+          "ownText": true,
+          "leading": "27px",
+          "tracking": "0.9px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "Support BNPL and installment products with down payments, variable schedules, fe",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "ownText": true,
+          "leading": "27px",
+          "tracking": "0.9px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "li",
+          "cls": "wixui-rich-text__text",
+          "text": "Mass loan servicing. Manage millions of active loans concurrently with automated",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "fontWeight": "700",
+          "ownText": false,
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "p",
+          "cls": "font_7",
+          "text": "Mass loan servicing. Manage millions of active loans concurrently with automated",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "ownText": false,
+          "leading": "27px",
+          "tracking": "0.9px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "Mass loan servicing. Manage millions of active loans concurrently with automated",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "fontWeight": "700",
+          "ownText": true,
+          "leading": "27px",
+          "tracking": "0.9px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "Manage millions of active loans concurrently with automated billing, payment pro",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "ownText": true,
+          "leading": "27px",
+          "tracking": "0.9px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "li",
+          "cls": "wixui-rich-text__text",
+          "text": "Batch operations and statements. Run scheduled batch jobs for statements, accrua",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "fontWeight": "700",
+          "ownText": false,
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "p",
+          "cls": "font_7",
+          "text": "Batch operations and statements. Run scheduled batch jobs for statements, accrua",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "ownText": false,
+          "leading": "27px",
+          "tracking": "0.9px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "heading": "\"",
+      "background": "rgb(34, 34, 34)",
+      "elements": [
+        {
+          "tag": "div",
+          "cls": "LNYVZi",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(34, 34, 34)",
+          "fontSize": "10px"
+        },
+        {
+          "tag": "h3",
+          "cls": "font_3",
+          "text": "\"",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "250px",
+          "ownText": false,
+          "leading": "350px",
+          "fontFamily": "wfont_277805_83ec9debbf2a4cc28356e7cf266bc22c",
+          "textTransform": "none"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "\"",
+          "color": "rgb(97, 255, 218)",
+          "fontSize": "250px",
+          "ownText": true,
+          "leading": "350px",
+          "fontFamily": "bree-w01-thin-oblique"
+        },
+        {
+          "tag": "h3",
+          "cls": "font_3",
+          "text": "Finpace exists to give financial institutions across Africa and the Middle East ",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "35px",
+          "ownText": false,
+          "leading": "49px",
+          "fontFamily": "wfont_277805_83ec9debbf2a4cc28356e7cf266bc22c",
+          "textTransform": "none"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "Finpace exists to give financial institutions across Africa and the Middle East ",
+          "color": "rgb(255, 255, 255)",
+          "fontSize": "35px",
+          "ownText": true,
+          "leading": "49px",
+          "fontFamily": "wfont_277805_83ec9debbf2a4cc28356e7cf266bc22c"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "heading": "The agentic bank: How conversational interfaces are replacing legacy UX",
+      "background": "rgb(255, 255, 255)",
+      "elements": [
+        {
+          "tag": "p",
+          "cls": "font_7",
+          "text": "Start building for what's next",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "19px",
+          "ownText": false,
+          "leading": "28.5px",
+          "tracking": "0.95px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "Start building for what's next",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "19px",
+          "ownText": true,
+          "leading": "28.5px",
+          "tracking": "0.95px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "h3",
+          "cls": "font_3",
+          "text": "The agentic bank: How conversational interfaces are replacing legacy UX",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "35px",
+          "ownText": false,
+          "leading": "49px",
+          "fontFamily": "wfont_277805_83ec9debbf2a4cc28356e7cf266bc22c",
+          "textTransform": "none"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "The agentic bank: How conversational interfaces are replacing legacy UX",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "35px",
+          "ownText": true,
+          "leading": "49px",
+          "fontFamily": "wfont_277805_83ec9debbf2a4cc28356e7cf266bc22c"
+        },
+        {
+          "tag": "p",
+          "cls": "font_7",
+          "text": "Download the whitepaper to understand how agentic, conversational interfaces are",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "18px",
+          "ownText": true,
+          "leading": "27px",
+          "tracking": "0.9px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "img",
+          "cls": "gRkIq0",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "10px"
+        },
+        {
+          "tag": "a",
+          "cls": "StylableButton2545352419__root",
+          "text": "Get your copy",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(97, 255, 218)",
+          "fontSize": "10px",
+          "ownText": false,
+          "fontFamily": "Arial",
+          "textTransform": "none"
+        },
+        {
+          "tag": "span",
+          "cls": "StylableButton2545352419__label",
+          "text": "Get your copy",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "20px",
+          "ownText": true,
+          "tracking": "2px",
+          "fontFamily": "wfont_c79f9d_b7c1b5ecc22540718679c93c5a404a7d"
+        },
+        {
+          "tag": "svg",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(255, 255, 255)",
+          "viewBox": "0 0 60 60",
+          "fontSize": "10px"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "heading": "What's new?",
+      "background": "rgb(255, 255, 255)",
+      "elements": [
+        {
+          "tag": "h3",
+          "cls": "font_3",
+          "text": "What's new?",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "35px",
+          "ownText": false,
+          "leading": "49px",
+          "fontFamily": "wfont_277805_83ec9debbf2a4cc28356e7cf266bc22c",
+          "textTransform": "none"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "What's new?",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "35px",
+          "ownText": true,
+          "leading": "49px",
+          "fontFamily": "wfont_277805_83ec9debbf2a4cc28356e7cf266bc22c"
+        },
+        {
+          "tag": "div",
+          "cls": "c3VDPV",
+          "text": "Communication Experience and the future of digital designThe biggest fintech in ",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(255, 255, 255, 0)",
+          "fontSize": "10px",
+          "ownText": false,
+          "fontFamily": "Arial"
+        },
+        {
+          "tag": "div",
+          "cls": "gallery-item-container",
+          "text": "Communication Experience and the future of digital design",
+          "color": "rgb(0, 0, 0)",
+          "border": "1px solid rgba(232, 230, 230, 0.75)",
+          "fontSize": "11px",
+          "ownText": false,
+          "widgetId": "4ff16492-73fd-4621-99fa-c81abde14c6b",
+          "fontFamily": "HelveticaNeueW01-45Ligh"
+        },
+        {
+          "tag": "img",
+          "cls": "gallery-item-visible",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "11px"
+        },
+        {
+          "tag": "div",
+          "cls": "RiOfiW",
+          "text": "Communication Experience and the future of digital design",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "fontSize": "11px",
+          "ownText": false,
+          "widgetId": "4ff16492-73fd-4621-99fa-c81abde14c6b",
+          "fontFamily": "HelveticaNeueW01-45Ligh"
+        },
+        {
+          "tag": "a",
+          "cls": "O16KGI",
+          "text": "Communication Experience and the future of digital design",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "14px",
+          "ownText": false,
+          "widgetId": "4ff16492-73fd-4621-99fa-c81abde14c6b",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551",
+          "textTransform": "none"
+        },
+        {
+          "tag": "h2",
+          "cls": "bD0vt9",
+          "text": "Communication Experience and the future of digital design",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "22px",
+          "ownText": true,
+          "widgetId": "4ff16492-73fd-4621-99fa-c81abde14c6b",
+          "leading": "30.8px",
+          "fontFamily": "wfont_c79f9d_03cbc78483fc4a3cb21c18905add3f2d",
+          "textTransform": "none"
+        },
+        {
+          "tag": "div",
+          "cls": "gallery-item-container",
+          "text": "The biggest fintech in 2030 will be an AI tool",
+          "color": "rgb(0, 0, 0)",
+          "border": "1px solid rgba(232, 230, 230, 0.75)",
+          "fontSize": "11px",
+          "ownText": false,
+          "widgetId": "227397c4-0cee-4a02-8fb9-c671d04f3e78",
+          "fontFamily": "HelveticaNeueW01-45Ligh"
+        },
+        {
+          "tag": "div",
+          "cls": "RiOfiW",
+          "text": "The biggest fintech in 2030 will be an AI tool",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "fontSize": "11px",
+          "ownText": false,
+          "widgetId": "227397c4-0cee-4a02-8fb9-c671d04f3e78",
+          "fontFamily": "HelveticaNeueW01-45Ligh"
+        },
+        {
+          "tag": "a",
+          "cls": "O16KGI",
+          "text": "The biggest fintech in 2030 will be an AI tool",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "14px",
+          "ownText": false,
+          "widgetId": "227397c4-0cee-4a02-8fb9-c671d04f3e78",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551",
+          "textTransform": "none"
+        },
+        {
+          "tag": "h2",
+          "cls": "bD0vt9",
+          "text": "The biggest fintech in 2030 will be an AI tool",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "22px",
+          "ownText": true,
+          "widgetId": "227397c4-0cee-4a02-8fb9-c671d04f3e78",
+          "leading": "30.8px",
+          "fontFamily": "wfont_c79f9d_03cbc78483fc4a3cb21c18905add3f2d",
+          "textTransform": "none"
+        },
+        {
+          "tag": "div",
+          "cls": "gallery-item-container",
+          "text": "MCP for Agent-Access Banking",
+          "color": "rgb(0, 0, 0)",
+          "border": "1px solid rgba(232, 230, 230, 0.75)",
+          "fontSize": "11px",
+          "ownText": false,
+          "widgetId": "88e30d3d-0947-4055-9a01-bd1939fa53d9",
+          "fontFamily": "HelveticaNeueW01-45Ligh"
+        },
+        {
+          "tag": "div",
+          "cls": "RiOfiW",
+          "text": "MCP for Agent-Access Banking",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "fontSize": "11px",
+          "ownText": false,
+          "widgetId": "88e30d3d-0947-4055-9a01-bd1939fa53d9",
+          "fontFamily": "HelveticaNeueW01-45Ligh"
+        },
+        {
+          "tag": "a",
+          "cls": "O16KGI",
+          "text": "MCP for Agent-Access Banking",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "14px",
+          "ownText": false,
+          "widgetId": "88e30d3d-0947-4055-9a01-bd1939fa53d9",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551",
+          "textTransform": "none"
+        },
+        {
+          "tag": "h2",
+          "cls": "bD0vt9",
+          "text": "MCP for Agent-Access Banking",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "22px",
+          "ownText": true,
+          "widgetId": "88e30d3d-0947-4055-9a01-bd1939fa53d9",
+          "leading": "30.8px",
+          "fontFamily": "wfont_c79f9d_03cbc78483fc4a3cb21c18905add3f2d",
+          "textTransform": "none"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "background": "rgb(97, 255, 218)",
+      "elements": [
+        {
+          "tag": "div",
+          "cls": "LNYVZi",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(97, 255, 218)",
+          "fontSize": "10px"
+        },
+        {
+          "tag": "p",
+          "cls": "font_8",
+          "text": "Let's Chat",
+          "color": "rgb(52, 51, 51)",
+          "fontSize": "55px",
+          "ownText": false,
+          "leading": "88px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "span",
+          "cls": "color_37",
+          "text": "Let's Chat",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "55px",
+          "ownText": true,
+          "leading": "88px",
+          "fontFamily": "wfont_277805_83ec9debbf2a4cc28356e7cf266bc22c"
+        },
+        {
+          "tag": "p",
+          "cls": "font_8",
+          "text": "Whether you're looking to build, explore digital strategy options, see Halcyon i",
+          "color": "rgb(52, 51, 51)",
+          "fontSize": "20px",
+          "ownText": false,
+          "leading": "32px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "span",
+          "cls": "color_37",
+          "text": "Whether you're looking to build, explore digital strategy options, see Halcyon i",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "20px",
+          "ownText": true,
+          "leading": "32px",
+          "fontFamily": "wfont_c79f9d_03cbc78483fc4a3cb21c18905add3f2d"
+        },
+        {
+          "tag": "p",
+          "cls": "font_8",
+          "text": "No pressure. No hassle. Just great conversations.",
+          "color": "rgb(52, 51, 51)",
+          "fontSize": "20px",
+          "ownText": false,
+          "leading": "32px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "span",
+          "cls": "color_37",
+          "text": "No pressure. No hassle. Just great conversations.",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "20px",
+          "ownText": true,
+          "leading": "32px",
+          "fontFamily": "wfont_c79f9d_03cbc78483fc4a3cb21c18905add3f2d"
+        },
+        {
+          "tag": "a",
+          "cls": "StylableButton2545352419__root",
+          "text": "Talk to us",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(0, 0, 0)",
+          "border": "9px solid rgb(0, 0, 0)",
+          "fontSize": "10px",
+          "ownText": false,
+          "fontFamily": "Arial",
+          "textTransform": "none"
+        },
+        {
+          "tag": "span",
+          "cls": "StylableButton2545352419__label",
+          "text": "Talk to us",
+          "color": "rgb(255, 255, 255)",
+          "fontSize": "20px",
+          "ownText": true,
+          "tracking": "2px",
+          "fontFamily": "wfont_f4142c_bb03928f247b44d7a4ffb488910448ad"
+        },
+        {
+          "tag": "svg",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(255, 255, 255)",
+          "viewBox": "0 0 60 60",
+          "fontSize": "10px"
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "heading": "Site footer (port into Footer.astro)",
+      "background": "rgb(255, 255, 255)",
+      "elements": [
+        {
+          "tag": "div",
+          "cls": "LNYVZi",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "fontSize": "10px"
+        },
+        {
+          "tag": "p",
+          "cls": "font_7",
+          "text": "UAE",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "20px",
+          "ownText": false,
+          "leading": "30px",
+          "tracking": "1px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "UAE",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "20px",
+          "ownText": true,
+          "leading": "30px",
+          "tracking": "1px",
+          "fontFamily": "wfont_277805_83ec9debbf2a4cc28356e7cf266bc22c"
+        },
+        {
+          "tag": "p",
+          "cls": "font_7",
+          "text": "One Central, Dubai World Trade Centre Sheikh Zayed Road Dubai, United Arab Emira",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "16px",
+          "ownText": false,
+          "leading": "24px",
+          "tracking": "0.8px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "a",
+          "cls": "wixui-rich-text__text",
+          "text": "One Central, Dubai World Trade Centre Sheikh Zayed Road Dubai, United Arab Emira",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "16px",
+          "ownText": true,
+          "leading": "24px",
+          "tracking": "0.8px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551",
+          "textTransform": "none"
+        },
+        {
+          "tag": "p",
+          "cls": "font_7",
+          "text": "Hot Links",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "20px",
+          "ownText": false,
+          "leading": "30px",
+          "tracking": "1px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "Hot Links",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "20px",
+          "ownText": true,
+          "leading": "30px",
+          "tracking": "1px",
+          "fontFamily": "wfont_277805_83ec9debbf2a4cc28356e7cf266bc22c"
+        },
+        {
+          "tag": "p",
+          "cls": "font_7",
+          "text": "About Halcyon",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "14px",
+          "ownText": false,
+          "leading": "21px",
+          "tracking": "0.7px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "a",
+          "cls": "wixui-rich-text__text",
+          "text": "About Halcyon",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "14px",
+          "ownText": true,
+          "leading": "21px",
+          "tracking": "0.7px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551",
+          "textTransform": "none"
+        },
+        {
+          "tag": "p",
+          "cls": "font_7",
+          "text": "Blog",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "14px",
+          "ownText": false,
+          "leading": "21px",
+          "tracking": "0.7px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "a",
+          "cls": "wixui-rich-text__text",
+          "text": "Blog",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "14px",
+          "ownText": true,
+          "leading": "21px",
+          "tracking": "0.7px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551",
+          "textTransform": "none"
+        },
+        {
+          "tag": "p",
+          "cls": "font_7",
+          "text": "Neobank software in Egypt",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "14px",
+          "ownText": false,
+          "leading": "21px",
+          "tracking": "0.7px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "a",
+          "cls": "wixui-rich-text__text",
+          "text": "Neobank software in Egypt",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "14px",
+          "ownText": false,
+          "leading": "21px",
+          "tracking": "0.7px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551",
+          "textTransform": "none"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "Neobank software in Egypt",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "14px",
+          "ownText": true,
+          "leading": "21px",
+          "tracking": "0.7px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "p",
+          "cls": "font_7",
+          "text": "Neobank software in KSA​",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "14px",
+          "ownText": false,
+          "leading": "21px",
+          "tracking": "0.7px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "a",
+          "cls": "wixui-rich-text__text",
+          "text": "Neobank software in KSA",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "14px",
+          "ownText": false,
+          "leading": "21px",
+          "tracking": "0.7px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551",
+          "textTransform": "none"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "Neobank software in KSA",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "14px",
+          "ownText": true,
+          "leading": "21px",
+          "tracking": "0.7px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "​",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "14px",
+          "ownText": true,
+          "leading": "21px",
+          "tracking": "0.7px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "p",
+          "cls": "font_7",
+          "text": "​",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "14px",
+          "ownText": false,
+          "leading": "21px",
+          "tracking": "0.7px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "p",
+          "cls": "font_7",
+          "text": "Neobank on existing core",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "14px",
+          "ownText": false,
+          "leading": "21px",
+          "tracking": "0.7px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "a",
+          "cls": "wixui-rich-text__text",
+          "text": "Neobank on existing core",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "14px",
+          "ownText": false,
+          "leading": "21px",
+          "tracking": "0.7px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551",
+          "textTransform": "none"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "Neobank on existing core",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "14px",
+          "ownText": true,
+          "leading": "21px",
+          "tracking": "0.7px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "p",
+          "cls": "font_7",
+          "text": "Youth banking platform",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "14px",
+          "ownText": false,
+          "leading": "21px",
+          "tracking": "0.7px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "a",
+          "cls": "wixui-rich-text__text",
+          "text": "Youth banking platform",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "14px",
+          "ownText": false,
+          "leading": "21px",
+          "tracking": "0.7px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551",
+          "textTransform": "none"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "Youth banking platform",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "14px",
+          "ownText": true,
+          "leading": "21px",
+          "tracking": "0.7px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "span",
+          "cls": "wixGuard",
+          "text": "​",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "14px",
+          "ownText": true,
+          "leading": "21px",
+          "tracking": "0.7px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "p",
+          "cls": "font_7",
+          "text": "MCP for banks",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "14px",
+          "ownText": false,
+          "leading": "21px",
+          "tracking": "0.7px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "a",
+          "cls": "wixui-rich-text__text",
+          "text": "MCP for banks",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "14px",
+          "ownText": true,
+          "leading": "21px",
+          "tracking": "0.7px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551",
+          "textTransform": "none"
+        },
+        {
+          "tag": "p",
+          "cls": "font_7",
+          "text": "KENYA",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "20px",
+          "ownText": false,
+          "leading": "30px",
+          "tracking": "1px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "KENYA",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "20px",
+          "ownText": true,
+          "leading": "30px",
+          "tracking": "1px",
+          "fontFamily": "wfont_277805_83ec9debbf2a4cc28356e7cf266bc22c"
+        },
+        {
+          "tag": "p",
+          "cls": "font_7",
+          "text": "Oracle Tower, 13th Floor, Delta Corner, Chiromo Road, Westlands, Nairobi, 97104",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "16px",
+          "ownText": false,
+          "leading": "24px",
+          "tracking": "0.8px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "a",
+          "cls": "wixui-rich-text__text",
+          "text": "Oracle Tower, 13th Floor, Delta Corner, Chiromo Road, Westlands, Nairobi, 97104",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "16px",
+          "ownText": true,
+          "leading": "24px",
+          "tracking": "0.8px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551",
+          "textTransform": "none"
+        },
+        {
+          "tag": "p",
+          "cls": "font_7",
+          "text": "The Legal Bits",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "20px",
+          "ownText": false,
+          "leading": "30px",
+          "tracking": "1px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "The Legal Bits",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "20px",
+          "ownText": true,
+          "leading": "30px",
+          "tracking": "1px",
+          "fontFamily": "wfont_277805_83ec9debbf2a4cc28356e7cf266bc22c"
+        },
+        {
+          "tag": "p",
+          "cls": "font_7",
+          "text": "Privacy policy",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "14px",
+          "ownText": false,
+          "leading": "21px",
+          "tracking": "0.7px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "a",
+          "cls": "wixui-rich-text__text",
+          "text": "Privacy policy",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "14px",
+          "ownText": true,
+          "leading": "21px",
+          "tracking": "0.7px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551",
+          "textTransform": "none"
+        },
+        {
+          "tag": "p",
+          "cls": "font_7",
+          "text": "Terms & Conditions",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "14px",
+          "ownText": false,
+          "leading": "21px",
+          "tracking": "0.7px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "a",
+          "cls": "wixui-rich-text__text",
+          "text": "Terms & Conditions",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "14px",
+          "ownText": true,
+          "leading": "21px",
+          "tracking": "0.7px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551",
+          "textTransform": "none"
+        },
+        {
+          "tag": "p",
+          "cls": "font_7",
+          "text": "Modern Slavery",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "14px",
+          "ownText": false,
+          "leading": "21px",
+          "tracking": "0.7px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "a",
+          "cls": "wixui-rich-text__text",
+          "text": "Modern Slavery",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "14px",
+          "ownText": true,
+          "leading": "21px",
+          "tracking": "0.7px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551",
+          "textTransform": "none"
+        },
+        {
+          "tag": "p",
+          "cls": "font_7",
+          "text": "ETHIOPIA",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "20px",
+          "ownText": false,
+          "leading": "30px",
+          "tracking": "1px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "ETHIOPIA",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "20px",
+          "ownText": true,
+          "leading": "30px",
+          "tracking": "1px",
+          "fontFamily": "wfont_277805_83ec9debbf2a4cc28356e7cf266bc22c"
+        },
+        {
+          "tag": "p",
+          "cls": "font_7",
+          "text": "Airport Road, Africa Insurance Building, 5th Floor, Addis Ababa, Ethiopia",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "16px",
+          "ownText": false,
+          "leading": "24px",
+          "tracking": "0.8px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "a",
+          "cls": "wixui-rich-text__text",
+          "text": "Airport Road, Africa Insurance Building, 5th Floor, Addis Ababa, Ethiopia",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "16px",
+          "ownText": true,
+          "leading": "24px",
+          "tracking": "0.8px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551",
+          "textTransform": "none"
+        },
+        {
+          "tag": "p",
+          "cls": "font_7",
+          "text": "Subscribe to newsletter",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "20px",
+          "ownText": false,
+          "leading": "30px",
+          "tracking": "1px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "Subscribe to newsletter",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "20px",
+          "ownText": true,
+          "leading": "30px",
+          "tracking": "1px",
+          "fontFamily": "wfont_277805_83ec9debbf2a4cc28356e7cf266bc22c"
+        },
+        {
+          "tag": "div",
+          "cls": "sN4uTVR",
+          "text": "Email*Subscribe",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "fontSize": "10px",
+          "ownText": false,
+          "fontFamily": "Arial"
+        },
+        {
+          "tag": "span",
+          "cls": "sHbjjkq",
+          "text": "*",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "14px",
+          "ownText": true,
+          "leading": "17px",
+          "fontFamily": "georgia"
+        },
+        {
+          "tag": "div",
+          "cls": "siLSxkt",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "border": "2px solid rgb(0, 0, 0)",
+          "fontSize": "16px"
+        },
+        {
+          "tag": "button",
+          "cls": "sSDugAA",
+          "text": "Subscribe",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(255, 255, 255, 0)",
+          "border": "2px solid rgb(0, 0, 0)",
+          "fontSize": "16px",
+          "ownText": false,
+          "leading": "20.8px",
+          "fontFamily": "avenir-lt-w01_35-light1475496",
+          "textTransform": "none"
+        },
+        {
+          "tag": "span",
+          "cls": "sxIoeeE",
+          "text": "Subscribe",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "16px",
+          "ownText": true,
+          "leading": "19.2px",
+          "fontFamily": "avenir-lt-w01_35-light1475496"
+        },
+        {
+          "tag": "p",
+          "cls": "font_7",
+          "text": "© 2026 Finpace Technology. All rights reserved.",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "15px",
+          "ownText": false,
+          "leading": "22.5px",
+          "tracking": "0.75px",
+          "fontFamily": "wfont_be7047_92ac610ed16a46cabed20026cdc7e551"
+        },
+        {
+          "tag": "span",
+          "cls": "wixui-rich-text__text",
+          "text": "© 2026 Finpace Technology. All rights reserved.",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "15px",
+          "ownText": true,
+          "leading": "22.5px",
+          "tracking": "0.75px",
+          "fontFamily": "wfont_c79f9d_37334f6f60bf42efb8660e6f67646722"
+        },
+        {
+          "tag": "img",
+          "cls": "gRkIq0",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "10px"
+        }
+      ]
+    }
+  ],
+  "imageTreatments": [],
+  "renderedSurfaces": [
+    {
+      "selector": "#img_comp-m7yqvl75",
+      "mediaKind": "img",
+      "image": "https://static.wixstatic.com/media/89a094_c729192d21fb4c978a70accc249152f4~mv2.gif",
+      "baseColor": "rgba(0, 0, 0, 0)",
+      "backgroundImage": "none",
+      "backgroundSize": "auto",
+      "backgroundPosition": "0px 0px",
+      "layers": [],
+      "observation": "no-additional-layer-observed"
+    },
+    {
+      "selector": "#img_comp-msr8i53v",
+      "mediaKind": "img",
+      "image": "https://static.wixstatic.com/media/89a094_0d33eec2810246bda5ed35769d0a3c9c~mv2.png/v1/fill/w_452,h_280,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/unified-platform.png",
+      "baseColor": "rgba(0, 0, 0, 0)",
+      "backgroundImage": "none",
+      "backgroundSize": "auto",
+      "backgroundPosition": "0px 0px",
+      "layers": [],
+      "observation": "no-additional-layer-observed"
+    },
+    {
+      "selector": "#img_comp-msr8km3p",
+      "mediaKind": "img",
+      "image": "https://static.wixstatic.com/media/89a094_fa7f38ef7da6482dbec2ce5279b17476~mv2.png/v1/fill/w_380,h_235,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/global-scale.png",
+      "baseColor": "rgba(0, 0, 0, 0)",
+      "backgroundImage": "none",
+      "backgroundSize": "auto",
+      "backgroundPosition": "0px 0px",
+      "layers": [],
+      "observation": "no-additional-layer-observed"
+    },
+    {
+      "selector": "#img_comp-msr8nmyy4",
+      "mediaKind": "img",
+      "image": "https://static.wixstatic.com/media/89a094_4d643251a1a54817abed2e53b48891fc~mv2.png/v1/fill/w_380,h_235,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/core-customizations.png",
+      "baseColor": "rgba(0, 0, 0, 0)",
+      "backgroundImage": "none",
+      "backgroundSize": "auto",
+      "backgroundPosition": "0px 0px",
+      "layers": [],
+      "observation": "no-additional-layer-observed"
+    },
+    {
+      "selector": "#img_comp-msr9dqii",
+      "mediaKind": "img",
+      "image": "https://static.wixstatic.com/media/89a094_6e0adbe96b73434b92e46bb5db5d70af~mv2.png/v1/fill/w_380,h_235,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/finpace-neobanks.png",
+      "baseColor": "rgba(0, 0, 0, 0)",
+      "backgroundImage": "none",
+      "backgroundSize": "auto",
+      "backgroundPosition": "0px 0px",
+      "layers": [],
+      "observation": "no-additional-layer-observed"
+    },
+    {
+      "selector": "#img_comp-msr9dvh3",
+      "mediaKind": "img",
+      "image": "https://static.wixstatic.com/media/89a094_4c9ed7ae1eed4373ba63443d2b9b5153~mv2.png/v1/fill/w_380,h_235,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/finpace_microfinance.png",
+      "baseColor": "rgba(0, 0, 0, 0)",
+      "backgroundImage": "none",
+      "backgroundSize": "auto",
+      "backgroundPosition": "0px 0px",
+      "layers": [],
+      "observation": "no-additional-layer-observed"
+    },
+    {
+      "selector": "#img_comp-m88qetwr",
+      "mediaKind": "img",
+      "image": "https://static.wixstatic.com/media/89a094_678269a83d6f4dcc9b7e003c0a323d18~mv2.png/v1/crop/x_34,y_0,w_1185,h_1254/fill/w_398,h_421,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/finpace_architecture.png",
+      "baseColor": "rgba(0, 0, 0, 0)",
+      "backgroundImage": "none",
+      "backgroundSize": "auto",
+      "backgroundPosition": "0px 0px",
+      "layers": [],
+      "observation": "no-additional-layer-observed"
+    },
+    {
+      "selector": "#img_comp-mknqqb95",
+      "mediaKind": "img",
+      "image": "https://static.wixstatic.com/media/89a094_22c4b65dcbce4b88bfa17ed1183d7583~mv2.png/v1/crop/x_436,y_0,w_2127,h_2250/fill/w_398,h_421,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/conversational-ui-ai.png",
+      "baseColor": "rgba(0, 0, 0, 0)",
+      "backgroundImage": "none",
+      "backgroundSize": "auto",
+      "backgroundPosition": "0px 0px",
+      "layers": [],
+      "observation": "no-additional-layer-observed"
+    },
+    {
+      "selector": "[id=\"item-wrapper-4ff16492-73fd-4621-99fa-c81abde14c6b\"] > div:nth-of-type(1) > picture:nth-of-type(1) > img:nth-of-type(1)",
+      "mediaKind": "img",
+      "image": "https://static.wixstatic.com/media/89a094_ee94cf884acb4847868f15f5c08f9060~mv2.png/v1/fill/w_319,h_192,fp_0.50_0.50,q_95,enc_avif,quality_auto/89a094_ee94cf884acb4847868f15f5c08f9060~mv2.png",
+      "baseColor": "rgba(0, 0, 0, 0)",
+      "backgroundImage": "none",
+      "backgroundSize": "cover",
+      "backgroundPosition": "50% 50%",
+      "layers": [],
+      "observation": "no-additional-layer-observed"
+    },
+    {
+      "selector": "[id=\"item-wrapper-227397c4-0cee-4a02-8fb9-c671d04f3e78\"] > div:nth-of-type(1) > picture:nth-of-type(1) > img:nth-of-type(1)",
+      "mediaKind": "img",
+      "image": "https://static.wixstatic.com/media/89a094_25f419cec7f14c61b292351fbe74981a~mv2.png/v1/fill/w_319,h_192,fp_0.50_0.50,q_95,enc_avif,quality_auto/89a094_25f419cec7f14c61b292351fbe74981a~mv2.png",
+      "baseColor": "rgba(0, 0, 0, 0)",
+      "backgroundImage": "none",
+      "backgroundSize": "cover",
+      "backgroundPosition": "50% 50%",
+      "layers": [],
+      "observation": "no-additional-layer-observed"
+    },
+    {
+      "selector": "[id=\"item-wrapper-88e30d3d-0947-4055-9a01-bd1939fa53d9\"] > div:nth-of-type(1) > picture:nth-of-type(1) > img:nth-of-type(1)",
+      "mediaKind": "img",
+      "image": "https://static.wixstatic.com/media/89a094_bcc05c3be731477faf5b5af7c8f5517d~mv2.png/v1/fill/w_318,h_191,fp_0.50_0.50,q_95,enc_avif,quality_auto/89a094_bcc05c3be731477faf5b5af7c8f5517d~mv2.png",
+      "baseColor": "rgba(0, 0, 0, 0)",
+      "backgroundImage": "none",
+      "backgroundSize": "cover",
+      "backgroundPosition": "50% 50%",
+      "layers": [],
+      "observation": "no-additional-layer-observed"
+    }
+  ],
+  "floatingOverlays": [],
+  "positionedOverlays": [],
+  "captureViewport": 1920,
+  "hiddenImages": [],
+  "elementorStylesheets": []
+}
