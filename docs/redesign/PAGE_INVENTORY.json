@@ -1,0 +1,199 @@
+{
+  "project": "Finpace website redesign",
+  "recorded_on": "2026-12-17",
+  "baseline_commit": "186e381b5634092eeca74adda2a4d3249df57d6d",
+  "canonical_origin": "https://www.finpace.tech",
+  "source_repository": "https://github.com/abrany-tech/finpace",
+  "note": "Source inventory, not a live HTTP audit. Preserve existing URLs. Confirm generated article IDs, draft filtering and all existing sitemap URLs in the build before release.",
+  "static_html_pages": [
+    {
+      "route": "/10-top-platforms-for-microfinance-2026",
+      "source": "src/pages/10-top-platforms-for-microfinance-2026.astro"
+    },
+    {
+      "route": "/about",
+      "source": "src/pages/about.astro"
+    },
+    {
+      "route": "/agent-ui",
+      "source": "src/pages/agent-ui.astro"
+    },
+    {
+      "route": "/ai-islamic-finance-microloans-africa",
+      "source": "src/pages/ai-islamic-finance-microloans-africa.astro"
+    },
+    {
+      "route": "/ai-shield",
+      "source": "src/pages/ai-shield.astro"
+    },
+    {
+      "route": "/banks",
+      "source": "src/pages/banks.astro"
+    },
+    {
+      "route": "/blog",
+      "source": "src/pages/blog.astro"
+    },
+    {
+      "route": "/business-banking",
+      "source": "src/pages/business-banking.astro"
+    },
+    {
+      "route": "/check-payments",
+      "source": "src/pages/check-payments.astro"
+    },
+    {
+      "route": "/clients",
+      "source": "src/pages/clients.astro"
+    },
+    {
+      "route": "/contact",
+      "source": "src/pages/contact.astro"
+    },
+    {
+      "route": "/core-banking-software-saudi-arabia",
+      "source": "src/pages/core-banking-software-saudi-arabia.astro"
+    },
+    {
+      "route": "/credit-unions",
+      "source": "src/pages/credit-unions.astro"
+    },
+    {
+      "route": "/crypto-fiat-payments-infrastructure",
+      "source": "src/pages/crypto-fiat-payments-infrastructure.astro"
+    },
+    {
+      "route": "/digital-assets",
+      "source": "src/pages/digital-assets.astro"
+    },
+    {
+      "route": "/digital-banking-software-egypt",
+      "source": "src/pages/digital-banking-software-egypt.astro"
+    },
+    {
+      "route": "/halcyon",
+      "source": "src/pages/halcyon.astro"
+    },
+    {
+      "route": "/",
+      "source": "src/pages/index.astro"
+    },
+    {
+      "route": "/intelligent-financial-inclusion-africa",
+      "source": "src/pages/intelligent-financial-inclusion-africa.astro"
+    },
+    {
+      "route": "/islamic-banking",
+      "source": "src/pages/islamic-banking.astro"
+    },
+    {
+      "route": "/ksa-wallet-business-retail",
+      "source": "src/pages/ksa-wallet-business-retail.astro"
+    },
+    {
+      "route": "/lebanon-neobank-software",
+      "source": "src/pages/lebanon-neobank-software.astro"
+    },
+    {
+      "route": "/lenders",
+      "source": "src/pages/lenders.astro"
+    },
+    {
+      "route": "/loan-origination",
+      "source": "src/pages/loan-origination.astro"
+    },
+    {
+      "route": "/mcp-in-banking",
+      "source": "src/pages/mcp-in-banking.astro"
+    },
+    {
+      "route": "/mcp-services-financial-institutions",
+      "source": "src/pages/mcp-services-financial-institutions.astro"
+    },
+    {
+      "route": "/mcp",
+      "source": "src/pages/mcp.astro"
+    },
+    {
+      "route": "/microfinance-banking-software",
+      "source": "src/pages/microfinance-banking-software.astro"
+    },
+    {
+      "route": "/microfinance",
+      "source": "src/pages/microfinance.astro"
+    },
+    {
+      "route": "/modern-slavery",
+      "source": "src/pages/modern-slavery.astro"
+    },
+    {
+      "route": "/neobank-existing-core",
+      "source": "src/pages/neobank-existing-core.astro"
+    },
+    {
+      "route": "/neobank-software-africa",
+      "source": "src/pages/neobank-software-africa.astro"
+    },
+    {
+      "route": "/privacy-policy",
+      "source": "src/pages/privacy-policy.astro"
+    },
+    {
+      "route": "/retail-bank",
+      "source": "src/pages/retail-bank.astro"
+    },
+    {
+      "route": "/super-app-platform-africa",
+      "source": "src/pages/super-app-platform-africa.astro"
+    },
+    {
+      "route": "/terms-and-conditions",
+      "source": "src/pages/terms-and-conditions.astro"
+    },
+    {
+      "route": "/wealth",
+      "source": "src/pages/wealth.astro"
+    },
+    {
+      "route": "/youth-banking-platform",
+      "source": "src/pages/youth-banking-platform.astro"
+    }
+  ],
+  "not_found_page": "src/pages/404.astro",
+  "dynamic_templates": [
+    {
+      "source": "src/pages/post/[slug].astro",
+      "route_pattern": "/post/[slug]",
+      "generation": "Non-draft blog collection entries; params.slug = entry.id."
+    }
+  ],
+  "generated_endpoints": [
+    {
+      "route": "/llms.txt",
+      "source": "src/pages/llms.txt.ts"
+    },
+    {
+      "route": "/robots.txt",
+      "source": "src/pages/robots.txt.ts"
+    },
+    {
+      "route": "/sitemap.xml",
+      "source": "src/pages/sitemap.xml.ts"
+    }
+  ],
+  "article_sources": [
+    "src/content/blog/agentic-ux-in-banking-how-finpace-brings-intelligence-to-everyday-interactions.mdx",
+    "src/content/blog/artificial-intelligence-in-islamic-finance.mdx",
+    "src/content/blog/communication-experience-and-the-future-of-digital-design.mdx",
+    "src/content/blog/finpace-brings-a-sharia-compliant-bnpl-foundation-to-ksa-and-the-uae.mdx",
+    "src/content/blog/inside-the-core-p-1-the-lending-engine.mdx",
+    "src/content/blog/inside-the-core-p-2-origination-to-servicing-without-the-gap.mdx",
+    "src/content/blog/inside-the-core-p-3-configurable-lending-products-without-forking-the-loan-book.mdx",
+    "src/content/blog/inside-the-core-p-4-modernizing-microfinance-core-operations.mdx",
+    "src/content/blog/mcp-for-agent-access-banking.mdx",
+    "src/content/blog/mcp-the-next-standard-for-financial-connectivity-beyond-apis.mdx",
+    "src/content/blog/multi-country-financial-services-in-africa.mdx",
+    "src/content/blog/one-intelligent-app-how-agentic-ui-can-cut-banking-costs-while-expanding-services.mdx",
+    "src/content/blog/the-biggest-fintech-in-2030-will-be-an-ai-tool.mdx"
+  ]
+}
